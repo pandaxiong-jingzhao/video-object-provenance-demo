@@ -1,0 +1,41 @@
+研究组会演示素材说明
+
+本包供非商业研究与教学交流。解压全部文件后，使用支持 H.264 的 Chrome 或 Edge 打开 index.html 。演示和讲稿可以离线查看。链接至论文和数据集主页时需要联网。视频画面使用原始公开样例，身份与时间以发布者标注为准。标框、图注、中文提示和事件清单是对原始材料的整理。
+
+1. Assembly101 / Sener et al.，项目 https://assembly-101.github.io/ 。两段 25 秒双机位样片沿用前次组会处理版本，10 帧/秒。样片中摄像机时间戳与本演示从零开始计时的片内秒数不同。
+2. OmniST / Cheryl Lam, Yihong Sun, Bharath Hariharan，https://huggingface.co/datasets/ch3ryllam/OmniST ，原序列 0KDMdYww4VE 与 swap_earbuds。保留帧序、重设为 15 帧/秒、缩小、按方向校正、去音轨。帧号从 0 开始。作者项目的 MIT 许可原文附后。
+3. HD-EPIC 团队 / University of Bristol，https://hd-epic.github.io/site/ ，https://data.bris.ac.uk/data/dataset/3cqb5b81wk2dc2379fx1mrxh47 。按 Creative Commons Attribution-NonCommercial 4.0 International 提供，https://creativecommons.org/licenses/by-nc/4.0/ 。从数据集发布版 MP4 按时间节选、去音轨、从原 30 帧/秒每 3 帧取 1 帧、缩放至 512 × 512、编码、摘取关键帧并添加图注。片段为研究展示所需的窗口，不包含完整长视频。各作者未为本研究背书。
+
+HD-EPIC 选段（起点含，终点不含）
+take-bowls.mp4    P03-20240216-205923    05:34–05:49
+take-jug.mp4    P03-20240216-205923    06:21–06:42
+take-board.mp4    P03-20240216-205923    06:52–07:02
+return-bowls.mp4    P03-20240216-205923    07:30–07:38
+return-board.mp4    P03-20240216-205923    08:07–08:17
+return-jug.mp4    P03-20240216-205923    08:26–08:45
+board-from.mp4    P06-20240511-102207    01:45–01:52
+board-sink.mp4    P06-20240511-102207    17:07–17:13
+board-back.mp4    P06-20240511-102207    30:59–31:06
+adjust-board.mp4    P03-20240216-205923    08:18–08:26
+
+MIT License
+
+Copyright (c) 2026 Cheryl Lam
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

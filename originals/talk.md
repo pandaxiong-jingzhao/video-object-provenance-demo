@@ -1,49 +1,64 @@
-# 原来那件，回来了吗？从视频中找出未归位的原件
+# 原来那件，回来了吗？视频中的未归位原件检索
 
-**收工时，只知道用过这个器材箱，说不出漏了什么。能否让系统找出还在外面的原件，直接给出取走和最后移动它们的录像？**
+[组会演示](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/)　[下载离线版（解压后打开 index.html）](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/offline.zip)　[实验读表](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#results)　[逐件清点](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#kitchen)
 
-[整页演示](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/)　[输入输出](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#taskview)　[耳机纠错](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#ear)　[逐行读表](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#results)　[动态清单](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#kitchen)　[原片导览](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#movie)
+## 01　从追一只轮子，到清点整辆车
 
-## 01　输入什么，返回什么？
+老师，上次的小车实验还在继续。当时给定一只已经拆下的轮子，往前查它原来是哪一只。
 
-**输入**　来源参考图或圈定的容器、一段录像和带时限的请求。例如“从 05:32 到 08:26，从这台洗碗机取出的东西，哪些还没放回？”
+![玩具车的同一次录制，左为俯视查询，右为侧视候选](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/toy.jpg)
 
-**输出**　刨丝器、大碗、咖啡壶。每件附取出和最后移动的片段、最后记录到的地点。只移动一次就共用一个片段。已收齐则清单为空，身份不明的单列待核实。
+先看[第 20 秒右下角的 Q](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-overhead~20)，再看[第 2 秒的四个候选](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-side~2)。外观最像桌上的 A。假设桌上两只一直没交换，才能把 A、B 暂时排除。车上的 C、D 仍然分不清。
 
-## 02　为什么从一只轮子扩展到整套清点？
+查阅拆装跟踪和跨视频关联研究后，我们保留了追踪原件的思路，把问题往前推了一步。**只给一辆车，能否从维修录像里找出所有拆过、但还没装回的原件？** 这次用户连要找哪一件、要找几件都不知道。
 
-![换胎时，原轮 A 留在地上，装上的是 B](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/wheel.jpg)
+## 02　车轮装上了，为什么还要找？
 
-上次指定[玩具车的一只轮子](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/)查来源，最后还剩两只候选。这次只指定整辆车，让系统自己查哪些原件没装回去。看这段真实换胎录像，左图手里的 A 仍在右图左下角，车上装的是 B。换胎很正常，但若设备各有校准记录，同型号补齐也值得追查原件。
+![OmniST 真实换胎案例，原轮在地上，另一只装上车](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/wheel.jpg)
 
-## 03　验证一　能纠正一次认错吗？
+| 操作 | 作者标注帧 | 物体编号 | 看哪里 |
+| --- | --- | --- | --- |
+| [拆下原轮](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-wheel~50) | 50–99 | 5 | 左图双手拿着的橙框 A |
+| [装上另一只](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-wheel~230) | 230–295 | 4 | 右图车轴是蓝框 B，左下角仍有 A |
 
-![同一时刻，桌上有 A，手里有 B](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/ear.jpg)
+这是另一段真实换胎录像。问“有没有装上轮子”，答案是有。问“原轮回来了吗”，答案是没有。正常换胎完全合理。对按编号借出、单独校准的仪器，同型号补齐后仍要找回原件。
 
-先看左图盒子右边的 A，再看右图手中的 B。只比外观，程序把两只认成一只，误报已齐。让程序复查右侧桌面，发现 A 和 B 同时在场，便撤销匹配，找回第 50–74 帧 A 的取出片段。若桌面被挡住，保留取出记录，归还状态改为待核实。
+## 03　输入和输出是什么？
 
-## 04　验证二　能稳定地找全吗？
+**输入**　来源参考图或圈定的容器、一段视频和带时限的文字请求。比如“05:32 到 08:26，从这台洗碗机拿出去的东西，哪些还没放回来？”
 
-16 段录像，每段选一个来源，在最后一次放入后核对。**10 段没收齐，6 段已收齐。** 本轮已给动作和物体区域，只测清单能否找对。
+**输出**　刨丝器、大碗、咖啡壶。每件附取出片段、最后移动片段和最后记录到的地点。只动一次可共用片段。收齐则清单为空，证据不足的单列待核实。
 
-| 判断办法 | 整份找对 ↑ | 漏报未齐 ↓ | 误报缺件 ↓ | 找错或漏选 ↓ |
+## 04　验证一　认错了，能回查吗？
+
+![第 110 帧，蓝框 B 在手里，橙框 A 在桌上](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/ear.jpg)
+
+[先看右侧的 A](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~85)，再看[放入时手里的 B](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~110)。只比外观，程序误报已齐。回查桌面，发现 A 和 B 同时出现，便撤销匹配，恢复[第 50–74 帧的取出记录](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~50)。若右侧被遮挡，只能暂缓判断。
+
+## 05　验证二　能稳定找全吗？
+
+16 段录像，每段选一个来源，最后一次放入后计分。按标注，**10 段没齐，6 段已齐**。这轮给了取放事件和物体区域，只测原件匹配与取出片段选择。
+
+| 判断办法 | 整份找对 ↑ | 没齐却报齐 ↓ | 误报缺件 ↓ | 找错或漏选 ↓ |
 | --- | --- | --- | --- | --- |
 | 放入就划掉 | 6/16 | 9/10 | 0/6 | 1/16 |
 | 只比外观 | 8/16 | 1/10 | 5/6 | 2/16 |
 | 外观＋回看原位 | 9/16 | 0/10 | 5/6 | 2/16 |
 | 只按次数猜 | 13/16 | 2/10 | 0/6 | 1/16 |
 
-看第三行。16 段里 9 段全对，10 段未齐中 0 段被报成已齐，6 段已齐中有 5 段让人白找。另 2 段知道有遗漏，却找错或没找全。**9＋0＋5＋2＝16。**
+第三行的 16 段中，9 段全对，0 段把未齐报成已齐，5 段已经齐了却让人白找，另 2 段发现有遗漏却找错或漏选。**9＋0＋5＋2＝16。**
 
-- 放一件就划掉一件，10 段未齐中有 9 段会让人提前停止寻找。
-- 比较中间两行。加上原位复查，从 8 段对到 9 段，只纠正了耳机一例。
-- 不看画面，按相同出入次数下其他录像的常见答案猜，竟然对 13 段，却漏掉换表带和换积木两段。当前题目有规律可猜。
+放一件就划掉一件，10 段未齐里会漏掉 9 段。回查让外观匹配从 8 段答对到 9 段，只纠正了耳机一例。仅按次数猜也能对 13 段，偏偏漏了换表带和换积木。可见样本中有捷径。
 
-## 05　验证三　同一段录像，为什么清单会越变越短？
+## 06　验证三　同一段录像，为什么清单会缩短？
 
-从 05:32 开始记。取到机外就加入清单，同一件回到这台机器里才划掉。按动作完成时更新。机内挪动不算取出，从灶台来的奶锅也不能抵消任何一件。
+05:32 起，取出一件就记下，同一件放回这台机器才划掉。按动作结束更新。奶锅从灶台来，不能抵消其他物品。
 
-![按 HD-EPIC 移动标注回放六件原物的去向](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/checklist.gif)
+![实拍片段，白碗、砧板、咖啡壶正在归位](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/kitchen.jpg)
+
+看三处。[07:31 看两只碗](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-bowls~451)，[08:08 看白色绿边砧板](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-board~488)，[08:27 看最后三件](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-jug~507)。最后一段注意右手的黑柄咖啡壶。
+
+![由真实移动标注生成的清单回放](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/checklist.gif)
 
 | 暂停看清单 | 本次变化 | 此时仍要找的原物 |
 | --- | --- | --- |
@@ -52,36 +67,32 @@
 | 08:26 | 砧板放回，剩 3 件 | 刨丝器、大碗、咖啡壶 |
 | 08:43 | 其余 3 件放回 | 无，清单为空 |
 
-**现场看三段，共约半分钟。** [07:31–07:37 看双手把两只碗放进碗架](https://youtu.be/ksIwSq7DgNk?t=451)。[08:08–08:16 看右手白色绿边的砧板](https://youtu.be/ksIwSq7DgNk?t=488)。[08:27–08:44 看最后三件，留意黑柄咖啡壶](https://youtu.be/ksIwSq7DgNk?t=507)。
+07:30 应返回砧板的取出录像，08:26 它已经归位，同一段就该退出结果。**后续发生的事会改变早先片段的检索价值。** 这段厨房录像独立于上面 16 题。
 
-07:30 应该搜到砧板的取出片段，08:26 它已归位，这段就应退出结果。**后续画面改变了早先片段是否相关。** 厨房例子用 HD-EPIC 标注回放，未计入 16 段。
+## 07　接下来验证什么？
 
-## 06　下一步要验证什么？
-
-[OmniST](https://arxiv.org/abs/2611.26269) 已测拆装跟踪，[RePin](https://arxiv.org/abs/2612.01173) 已测从一次使用找到指定物品。我们只给来源，让系统自己找全清单，逐件提供证据。借鉴 DeepImageSearch 的上下文检索和 VHop 的多步检索，先找取出、再查归还，遇到冲突再补看。
-
-下一组让次数、路线和位置尽量一致，只改放回哪一件。比较完整跟踪后查表和按需回看，检查谁找得全、误报少、看得省。现有证据支持继续做对照，尚未证明全球首创。
+借鉴 DeepImageSearch 用历史判断相关性，借鉴 VHop 分步检索。让系统从来源发现目标，逐件找证据，有冲突再回看。下一组控制次数、路线和位置，只改放回哪一件，比较按需检索与完整跟踪后查表谁找得准、看得少。
 
 ## 备查一　每件物品具体在哪几秒？
 
-[打开 HD-EPIC 原片 P03-20240216-205923](https://youtu.be/ksIwSq7DgNk?t=332)。全长约 24 分 23 秒。下表点击时间会从动作开始附近播放，看到区间右端即可暂停。起点向下、终点向上取整到秒，清单用原始小数秒计算。
+HD-EPIC 的 P03-20240216-205923 全长约 24 分 23 秒。这里按动作截取，所有时码均对应原片。点击时间跳到相应操作，区间显示向外取整到秒，清单按小数秒计算。
 
 | 从洗碗机取出的原物 | 取出片段 | 放到了哪儿 | 同一件放回片段 |
 | --- | --- | --- | --- |
-| 白碗 | [05:36–05:44](https://youtu.be/ksIwSq7DgNk?t=336) | 台面 1 | [07:32–07:35](https://youtu.be/ksIwSq7DgNk?t=452) |
-| 刨丝器 | [05:38–05:44](https://youtu.be/ksIwSq7DgNk?t=338) | 台面 2 | [08:31–08:33](https://youtu.be/ksIwSq7DgNk?t=511) |
-| 大碗 | [05:44–05:48](https://youtu.be/ksIwSq7DgNk?t=344) | 台面 3 | [08:27–08:37](https://youtu.be/ksIwSq7DgNk?t=507) |
-| 咖啡壶 | [06:22–06:29](https://youtu.be/ksIwSq7DgNk?t=382) | 台面 1 | [08:33–08:43](https://youtu.be/ksIwSq7DgNk?t=513) |
-| 小碗 | [06:30–06:36](https://youtu.be/ksIwSq7DgNk?t=390) | 台面 1 | [07:34–07:37](https://youtu.be/ksIwSq7DgNk?t=454) |
-| 砧板 | [06:53–07:01](https://youtu.be/ksIwSq7DgNk?t=413) | 台面 2 | [08:08–08:15](https://youtu.be/ksIwSq7DgNk?t=488) |
+| 白碗 | [05:36–05:44](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-bowls~336) | 台面 1 | [07:32–07:35](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-bowls~452) |
+| 刨丝器 | [05:38–05:44](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-bowls~338) | 台面 2 | [08:31–08:33](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-jug~511) |
+| 大碗 | [05:44–05:48](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-bowls~344) | 台面 3 | [08:27–08:37](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-jug~507) |
+| 咖啡壶 | [06:22–06:29](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-jug~382) | 台面 1 | [08:33–08:43](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-jug~513) |
+| 小碗 | [06:30–06:36](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-jug~390) | 台面 1 | [07:34–07:37](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-bowls~454) |
+| 砧板 | [06:53–07:01](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-board~413) | 台面 2 | [08:08–08:15](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-board~488) |
 
-容易看错的两处。[06:40 左右进入洗碗机的奶锅](https://youtu.be/ksIwSq7DgNk?t=397) 从灶台来，不能划掉六件中的任何一件。[08:19–08:26 的砧板调整](https://youtu.be/ksIwSq7DgNk?t=499) 起点和终点都在机内，所以 08:26 仍只剩三件。最后三项动作有重叠，完成顺序是刨丝器约 08:32.7、大碗约 08:36.0、咖啡壶约 08:42.7。
+容易看错的两处。[06:40 左右进入洗碗机的奶锅](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-jug~397) 从灶台来，不能划掉六件中的任何一件。[08:19–08:26 的砧板调整](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-adjust-board~499) 起点和终点都在机内，所以 08:26 仍只剩三件。最后三项动作有重叠，完成顺序是刨丝器约 08:32.7、大碗约 08:36.0、咖啡壶约 08:42.7。
 
 ## 备查二　怎样读懂四种结果？
 
-假设拿走两支探头甲和乙，只有乙回来。系统只列甲才全对。返回空清单会让人误以为已齐。只列乙或两支都列，属于找错或漏选。若甲乙其实都回来却仍报缺甲，属于误报缺件。表里“漏报未齐”就是把还有东西在外的录像误报为收齐。
+假设拿走两支探头甲和乙，只有乙回来。系统只列甲才全对。返回空清单会让人误以为已齐。只列乙或两支都列，属于找错或漏选。若甲乙其实都回来却仍报缺甲，属于误报缺件。
 
-| 判断办法 | 整份找对 ↑ | 漏报未齐 ↓ | 误报缺件 ↓ | 找错或漏选 ↓ |
+| 判断办法 | 整份找对 ↑ | 没齐却报齐 ↓ | 误报缺件 ↓ | 找错或漏选 ↓ |
 | --- | --- | --- | --- | --- |
 | 放入就划掉 | 6/16 | 9/10 | 0/6 | 1/16 |
 | 只比外观 | 8/16 | 1/10 | 5/6 | 2/16 |
@@ -122,13 +133,17 @@
 
 ## 备查三　实际验证到了哪一步？
 
-**两段证据怎样用？** 在另一段录像中，砧板甲在 [01:46](https://youtu.be/CfD8JwSTawk?t=106) 从微波炉上方被拿到台面，[17:09](https://youtu.be/CfD8JwSTawk?t=1029) 又被移至水槽。[31:00](https://youtu.be/CfD8JwSTawk?t=1860) 回去的是乙。问截至 31:05 原砧板去哪了，应返回前两段，第三段用来排除误认。水槽是最后记录到的位置。
+**两段证据怎样用？** 这是 P06 的另一间厨房，和 P03 的白色绿边砧板分开看。
+
+![三段真实片段中的木砧板甲和蓝色砧板乙](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/boards.jpg)
+
+木砧板甲在 [01:46](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-board-from~106) 从微波炉上方被拿到台面，[17:09](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-board-sink~1029) 又被移至水槽。[31:00](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-board-back~1860) 放回的是蓝砧板乙。问截至 31:05 原砧板去哪了，应返回前两段，第三段排除误认。水槽是最后记录到的位置。
 
 - **上次的轮子**。第 20 秒给出桌上的 Q，追查第 2 秒。A、B 对应桌上 W1、W2，C、D 对应车上 W3、W4。外观先选 A。只有假设桌上两只没有交换，才可排除 A、B。C、D 仍未决。两个机位属于同一次录制。
 - **本次的输入边界**。目标任务从参考图、文字和原始视频开始。目前用 OmniST 已选事件、裁剪和来源，按每段一个主体核对未归位的取出片段。换胎单独说明概念，耳机计入 16 段。完整的文本理解、自动找动作和去向检索尚未端到端测试。
 - **回查与撤证**。真实图像补查改对耳机一例。另在 20 个主体上模拟撤回 30 条身份判断，23 次仍需核实，7 次其他线索足够。模拟中由作者标注提供身份依据，不能当作 23 次自动纠错。
 - **是否必须看图**。另用 HD-EPIC 构造 50 个多物问题。已知类别、动作起止和地点后，按相同地点连接最近一次移动就能找对 50 份清单，加上最后移动片段能对 46 份。这些题都非空，仍缺少收齐和困难替换对照。
-- **能否声称首创**。截至 2026 年 12 月 14 日，已核对的研究中未确认完全相同的组合评测。部分检索请求失败。“未知清单的证据片段检索”和“同路线替换与逐件证据更新”是拟验证差异。若完整跟踪后查表已能同成本解决，应收窄为应用评测。
+- **是否已有同类研究**。截至 2026 年 12 月 14 日，已核对的研究中未确认完全相同的组合评测。部分检索请求失败。“未知清单的证据片段检索”和“同路线替换与逐件证据更新”是拟验证差异。若完整跟踪后查表已能同成本解决，应收窄为应用评测。
 
 ## 备查四　论文、数据集与方法对照
 
@@ -179,5 +194,7 @@
 研究视觉依据不足时能否回答不知道。
 
 **数据出处**　[OmniST 拆装标注与实拍帧](https://huggingface.co/datasets/ch3ryllam/OmniST) · [HD-EPIC 移动与身份标注](https://github.com/hd-epic/hd-epic-annotations/tree/9a47a428a90d83a2fd5d87356afe97bef5649989/scene-and-object-movements) · [DISBench](https://github.com/RUC-NLPIR/DeepImageSearch/tree/main/DISBench)
+
+**素材说明**　小车取自 Assembly101 双机位样片。厨房录像来自 [HD-EPIC 团队](https://hd-epic.github.io/site/)，按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 用于非商业研究展示，已截取、缩小、降帧和静音。OmniST 录像已转为静音演示版。各片播放键按演示版帧率定位，原动作判断依据发布的身份标注。
 
 换胎序列 0KDMdYww4VE，A、B 对应作者编号 5、4。耳机序列 swap_earbuds，A、B 对应 1、2。框线与清单图用于讲解。各段编号独立。
