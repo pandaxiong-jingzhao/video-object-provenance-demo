@@ -3,7 +3,7 @@
 本包供非商业研究与教学交流。解压全部文件后，使用支持 H.264 的 Chrome 或 Edge 打开 index.html 。演示和讲稿可以离线查看。链接至论文和数据集主页时需要联网。视频画面使用原始公开样例，身份与时间以发布者标注为准。标框、图注、中文提示和事件清单是对原始材料的整理。
 
 1. Assembly101 / Sener et al.，项目 https://assembly-101.github.io/ 。两段 25 秒双机位样片沿用前次组会处理版本，10 帧/秒。样片中摄像机时间戳与本演示从零开始计时的片内秒数不同。
-2. OmniST / Cheryl Lam, Yihong Sun, Bharath Hariharan，https://huggingface.co/datasets/ch3ryllam/OmniST ，原序列 0KDMdYww4VE 与 swap_earbuds。保留帧序、重设为 15 帧/秒、缩小、按方向校正、去音轨。帧号从 0 开始。作者项目的 MIT 许可原文附后。
+2. OmniST / Cheryl Lam, Yihong Sun, Bharath Hariharan，https://huggingface.co/datasets/ch3ryllam/OmniST ，包括换胎序列 0KDMdYww4VE 和以下 16 段实拍题。保留解码帧序、重设为 15 帧/秒、缩小、按方向校正、去音轨。帧号从 0 开始。作者项目的 MIT 许可原文附后。
 3. HD-EPIC 团队 / University of Bristol，https://hd-epic.github.io/site/ ，https://data.bris.ac.uk/data/dataset/3cqb5b81wk2dc2379fx1mrxh47 。按 Creative Commons Attribution-NonCommercial 4.0 International 提供，https://creativecommons.org/licenses/by-nc/4.0/ 。从数据集发布版 MP4 按时间节选、去音轨、从原 30 帧/秒每 3 帧取 1 帧、缩放至 512 × 512、编码、摘取关键帧并添加图注。片段为研究展示所需的窗口，不包含完整长视频。各作者未为本研究背书。
 
 HD-EPIC 选段（起点含，终点不含）
@@ -17,6 +17,24 @@ board-from.mp4    P06-20240511-102207    01:45–01:52
 board-sink.mp4    P06-20240511-102207    17:07–17:13
 board-back.mp4    P06-20240511-102207    30:59–31:06
 adjust-board.mp4    P03-20240216-205923    08:18–08:26
+
+OmniST 题号、展示文件、原序列名与计分截止帧。截图取自动作中或前后的观测帧，亮度可能与 MP4 不同。
+01   case01.mp4   swap_muscle_gun   74
+02   case02.mp4   earbuds_complex_1   189
+03   earbuds.mp4   swap_earbuds   121
+04   case04.mp4   tZ2uVfYOiO4   203
+05   case05.mp4   add_blender_ball   216
+06   case06.mp4   swap_marker_caps   279
+07   case07.mp4   toothbrush   142
+08   case08.mp4   earbuds_complex_2   186
+09   case09.mp4   lego_minifigures   239
+10   case10.mp4   pour_protein_powder   253
+11   case11.mp4   swap_phonecase   434
+12   case12.mp4   watch   229
+13   case13.mp4   swap_sunglasses   328
+14   case14.mp4   iclicker_2   248
+15   case15.mp4   swap_pen_core   177
+16   case16.mp4   iclicker_3   199
 
 MIT License
 
