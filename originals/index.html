@@ -1,5 +1,5 @@
 <!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>未归位原件检索｜从视频里找出还没放回的原物</title><meta name="description" content="从小车、耳机和洗碗机三个实例，看懂原件清单、检索证据与误报。">
+<title>未归位原件检索｜从视频里找出还没放回的原物</title><meta name="description" content="从小车、耳机和洗碗机三个实例，看懂原件待找名单、检索证据与误报。">
 <style>
 *{box-sizing:border-box} [hidden]{display:none!important}
 :root{--ink:#152f42;--grey:#506678;--green:#006453;--rule:#d7e3e6;--orange:#94420e;--dark:#143d51}
@@ -42,12 +42,12 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 @media(max-width:780px){.chips{grid-template-columns:repeat(2,minmax(0,1fr))}.chips a{font-size:.86em}.photoline img.hero{width:740px;max-width:none;max-height:none}.photoline{border-right:2px solid #bfd9da}.photoline:before{content:"左右滑动查看整组图片";display:block;color:var(--grey);font-size:.86em;padding-bottom:5px}#cases select{font-size:14px}#notion th,#notion td{font-size:13px}}
 </style></head><body><main><div class="top"><a class="offline" href="offline.zip" download>下载离线演示</a><div class="tabs"><button type="button" data-g="page" data-j="0" aria-pressed="true">车轮与任务</button><button type="button" data-g="page" data-j="1" aria-pressed="false">耳机纠错</button><button type="button" data-g="page" data-j="2" aria-pressed="false">16 道实拍题</button><button type="button" data-g="page" data-j="3" aria-pressed="false">实验成绩</button><button type="button" data-g="page" data-j="4" aria-pressed="false">洗碗机</button><button type="button" data-g="page" data-j="5" aria-pressed="false">研究定位</button><button type="button" data-g="page" data-j="6" aria-pressed="false">Notion 讲稿</button></div></div><div id="stage"><section id="toy" class="slide"><div class="kicker">01　研究起点　·　Assembly101 双机位实拍</div><h1>从追踪一只轮子，到清点全车原件</h1><p>先看左图第 20 秒橙框里的 Q。右图回到第 2 秒，A、B 在桌上，C、D 在车上。外观最像 A。</p><img class="hero" alt="第 20 秒 Q 与第 2 秒的四个候选" src="toy.jpg"><div class="row"><div class="tabs"><a class="cue" href="#v-overhead~20">看俯视 20 秒</a><a class="cue" href="#v-side~2">看侧视 2 秒</a></div><small>同一次录制的两个机位。点击片段即可定位、慢放或逐帧查看。</small></div><div class="call "><b>只能缩小范围，还不能确定是哪一只。</b><div>如果桌上两只始终没交换，可以排除 A、B，仍剩 C、D。下一步把身份核验用在整辆车上，查哪些原件拆下后还没装回。</div></div></section><section id="wheel" class="slide" hidden><div class="kicker">02　研究问题　·　从单个零件追溯到整套清点</div><h1>新轮装上了，拆下的原轮仍在地上</h1>
 <p>这是另一段真实汽车录像。现在只指定车辆，问<strong>哪些拆下的原件还没装回</strong>。无需提前指定要追查哪只轮子。</p><img class="hero" alt="左右对比，橙色 A 是原轮，蓝色 B 是后来装上的轮子" src="wheel.jpg"><div class="call "><b>看左图的双手，再看右图左下角。</b><div>A 被拆下后留在地上。车轴上装的是 B。正常换胎没有问题。若旧轮要送检，仍需找出 A。只数车轮会漏掉它。</div></div><div class="row"><small>OmniST 真实换胎录像　·　两帧同一辆车，A、B 对应作者编号 5、4。</small><button id="task">看输入与输出</button></div><div class="tabs"><a class="cue" href="#v-wheel~50">拆下 5 号轮 · 50–99 帧</a><a class="cue" href="#v-wheel~230">装上 4 号轮 · 230–295 帧</a><a class="cue" href="#v-wheel~295">暂停看地上的原轮</a></div></section><section id="taskview" class="slide" hidden><div class="kicker">03　任务定义　·　输入、输出和验证范围</div><h1>指定设备和时间，返回未归位原件与证据</h1>
-<p><b>输入</b>　提供录像、圈定的手表和一句请求。“清点这块手表从开始到第 229 帧，列出拆下后还没装回的原件。”</p><img class="hero" alt="深色原表带在桌上，手里是装了浅色带的手表" src="watch-end.jpg"><div class="tabs"><a class="cue" href="#v-case12~17">取下第一截 · 17–37 帧</a><a class="cue" href="#v-case12~90">取下第二截 · 90–96 帧</a><a class="cue" href="#v-case12~229">暂停看桌面 · 229 帧</a></div><div class="call "><b>输出两截深色表带，附上各自的拆下片段。</b><div>最后看到它们在桌面左上方。若原件后来又移动过，还要给出最后一次移动片段。原件全部放回就交空清单，证据不够则单列待核实。</div></div><details><summary>另一个实例 · 木砧板最后一次移动到了水槽</summary><div class="slabs"><div><b>① 取出片段</b><p>01:46　木砧板甲从微波炉上方移到台面。</p><a class="cue" href="#v-board-from~106">看甲离开 ↗</a></div>
+<p><b>输入</b>　提供录像、圈定的手表和一句请求。“清点这块手表从开始到第 229 帧，列出拆下后还没装回的原件。”</p><img class="hero" alt="深色原表带在桌上，手里是装了浅色带的手表" src="watch-end.jpg"><div class="tabs"><a class="cue" href="#v-case12~17">取下第一截 · 17–37 帧</a><a class="cue" href="#v-case12~90">取下第二截 · 90–96 帧</a><a class="cue" href="#v-case12~229">暂停看桌面 · 229 帧</a></div><div class="call "><b>输出两截深色表带，附上各自的拆下片段。</b><div>最后看到它们在桌面左上方。若原件后来又移动过，还要给出最后一次移动片段。原件全部放回就交空待找名单，证据不够则单列待核实。</div></div><details><summary>另一个实例 · 木砧板最后一次移动到了水槽</summary><div class="slabs"><div><b>① 取出片段</b><p>01:46　木砧板甲从微波炉上方移到台面。</p><a class="cue" href="#v-board-from~106">看甲离开 ↗</a></div>
 <div><b>② 最后移动</b><p>17:09　甲被移到水槽。只看取出会找错地方。</p><a class="cue" href="#v-board-sink~1029">看甲去哪 ↗</a></div>
-<div><b>③ 排除误认</b><p>31:00　蓝色砧板乙移回原处，甲仍应在清单上。</p><a class="cue" href="#v-board-back~1860">看乙回去 ↗</a></div></div><div class="call "><b>截至 31:05，返回甲，附上①和②。</b><div>③用于核对归还。若只有一次移动，两个证据可以共用一个片段。最后去向仅指录像中的最后记录。</div></div></details><small>以上为目标任务。16 题已给动作和物品小图，只测能否选对取出片段。</small></section><section id="ear" class="slide" hidden><div class="kicker">04　验证一　·　OmniST 耳机替换录像</div><h1>回看桌面，纠正了耳机已经归还的误判</h1><div class="tabs"><button type="button" data-g="ear" data-j="0" aria-pressed="true">① 只看局部</button><button type="button" data-g="ear" data-j="1" aria-pressed="false">② 展开现场</button><button type="button" data-g="ear" data-j="2" aria-pressed="false">③ 模拟遮挡</button></div><div data-s="ear" data-j="0"><div class="pairs"><img src="crops.jpg" alt="两张局部图，取出的耳机和手里放入的耳机"><div><h2>只看两张局部图</h2><p>第 50–74 帧，从手里的白盒取出一只耳机。第 110–121 帧，手又放进去一只。</p><p>CLIP 给出 0.938 的外观相似度。它衡量看起来有多像，不能当成同一件的概率。</p></div></div><div class="call warn"><b>第一次判断给出了空清单。</b><div>程序把取出与放入配成一对，认为原耳机已回盒。现在点「② 展开现场」，尤其留意手的右边。</div></div></div><div data-s="ear" data-j="1" hidden><img class="hero" alt="第 110 帧手里的蓝框 B 与桌面橙框 A 同时出现" src="ear.jpg"><div class="call "><b>撤销这次错误匹配，恢复 A 的取出片段。</b><div>第 110 帧两件同时出现。回看右侧原位置找到相似图块，作者的物品编号也确认 A 与 B 不同。应返回第 50–74 帧，最后可见线索是桌面右侧。</div></div></div><div data-s="ear" data-j="2" hidden><div class="slabs"><div><b>保留</b><p>第 50–74 帧，A 的确从盒子里取出。</p></div><div><b>撤去</b><p>假设桌面被遮住，看不清放回的是不是 A。</p></div><div><b>更新</b><p>把 A 放进待核实栏。不能直接说已经收齐，也不能肯定还在外面。</p></div></div><div class="call "><b>回查能修正判断，但不能保证正确。</b><div>另用作者标注模拟 30 次拿掉一条身份线索，23 次还有待核实项，7 次靠其他线索仍能确定。</div></div></div><div class="tabs"><a class="cue" href="#v-earbuds~50">看取出动作</a><a class="cue" href="#v-earbuds~85">看原位置</a><a class="cue" href="#v-earbuds~110">暂停看同时出现的两只</a></div><small>OmniST · swap_earbuds　前两步回放计算结果，第三步模拟缺证。橙、蓝框为讲解标记。</small><details><summary>程序在原位置复查图像的具体步骤</summary>用第 85 帧的原耳机图块，在第 110 帧原位置上下左右 12 像素内查找，排除和手中物体重合的区域。灰度匹配分 0.881 超过 0.80，取消这次匹配。门槛换成 0.90 就改不对。背景相似、遮挡或机位改变都可能导致失败。</details></section><section id="cases" class="slide" hidden><div class="kicker">05　验证二　·　OmniST 真实拆装录像</div><h1>换上新零件后，仍要找出拆下原件的录像</h1>
-<div class="row"><div class="tabs"><a class="cue" href="#case12">手表 · 返回两段</a><a class="cue" href="#case02">耳机盒 · 空清单</a><a class="cue" href="#case04">卷笔刀 · 返回一段</a></div>
+<div><b>③ 排除误认</b><p>31:00　蓝色砧板乙移回原处，甲仍应在待找名单上。</p><a class="cue" href="#v-board-back~1860">看乙回去 ↗</a></div></div><div class="call "><b>截至 31:05，返回甲，附上①和②。</b><div>③用于核对归还。若只有一次移动，两个证据可以共用一个片段。最后去向仅指录像中的最后记录。</div></div></details><small>以上为目标任务。16 题已给动作和物品小图，只测能否选对取出片段。</small></section><section id="ear" class="slide" hidden><div class="kicker">04　验证一　·　OmniST 耳机替换录像</div><h1>回看桌面，纠正了耳机已经归还的误判</h1><div class="tabs"><button type="button" data-g="ear" data-j="0" aria-pressed="true">① 只看局部</button><button type="button" data-g="ear" data-j="1" aria-pressed="false">② 展开现场</button><button type="button" data-g="ear" data-j="2" aria-pressed="false">③ 模拟遮挡</button></div><div data-s="ear" data-j="0"><div class="pairs"><img src="crops.jpg" alt="两张局部图，取出的耳机和手里放入的耳机"><div><h2>只看两张局部图</h2><p>第 50–74 帧，从手里的白盒取出一只耳机。第 110–121 帧，手又放进去一只。</p><p>CLIP 给出 0.938 的外观相似度。它衡量看起来有多像，不能当成同一件的概率。</p></div></div><div class="call warn"><b>程序误以为原耳机已经放回。</b><div>它因此没有返回 A 的拆卸录像。现在点「② 看第 110 帧」，留意手里和桌面是否同时有耳机。</div></div></div><div data-s="ear" data-j="1" hidden><img class="hero" alt="第 110 帧手里的蓝框 B 与桌面橙框 A 同时出现" src="ear.jpg"><div class="call "><b>撤销这次错误匹配，恢复 A 的取出片段。</b><div>第 110 帧两件同时出现。回看右侧原位置找到相似图块，作者的物品编号也确认 A 与 B 不同。应返回第 50–74 帧，最后可见线索是桌面右侧。</div></div></div><div data-s="ear" data-j="2" hidden><div class="slabs"><div><b>保留</b><p>第 50–74 帧，A 的确从盒子里取出。</p></div><div><b>撤去</b><p>假设桌面被遮住，看不清放回的是不是 A。</p></div><div><b>更新</b><p>把 A 放进待核实栏。不能直接说已经收齐，也不能肯定还在外面。</p></div></div><div class="call "><b>看不清原位置时，证据不足，应标记待核实。</b><div>另用作者编号模拟拿掉身份线索 30 次。23 次信息不足，7 次有其他线索。这个模拟不是模型自动纠错。</div></div></div><div class="tabs"><a class="cue" href="#v-earbuds~50">看取出动作</a><a class="cue" href="#v-earbuds~85">看原位置</a><a class="cue" href="#v-earbuds~110">暂停看同时出现的两只</a></div><small>OmniST · swap_earbuds　前两步回放计算结果，第三步模拟缺证。橙、蓝框为讲解标记。</small><details><summary>程序在原位置复查图像的具体步骤</summary>用第 85 帧的原耳机图块，在第 110 帧原位置上下左右 12 像素内查找，排除和手中物体重合的区域。灰度匹配分 0.881 超过 0.80，取消这次匹配。门槛换成 0.90 就改不对。背景相似、遮挡或机位改变都可能导致失败。</details></section><section id="cases" class="slide" hidden><div class="kicker">05　验证二　·　OmniST 真实拆装录像</div><h1>换上新零件后，仍要找出拆下原件的录像</h1>
+<div class="row"><div class="tabs"><a class="cue" href="#case12">手表 · 返回两段</a><a class="cue" href="#case02">耳机盒 · 无需找回</a><a class="cue" href="#case04">卷笔刀 · 返回一段</a></div>
 <label>全部 16 题　<select id="chooseCase"><option value="case01">01　筋膜枪</option><option value="case02">02　耳机盒甲</option><option value="case03">03　换耳机</option><option value="case04">04　电动卷笔刀</option><option value="case05">05　摇摇杯</option><option value="case06">06　蓝色记号笔</option><option value="case07">07　电动牙刷</option><option value="case08">08　耳机盒乙</option><option value="case09">09　积木人偶</option><option value="case10">10　蛋白粉罐</option><option value="case11">11　手机</option><option value="case12">12　手表</option><option value="case13">13　眼镜盒</option><option value="case14">14　耳机盒丙</option><option value="case15">15　黑笔</option><option value="case16">16　遥控器</option></select></label></div>
-<p class="sub">从左向右看。橙框是取出，蓝框是装入。同号是同一件。图下分别标动作范围与截图帧号。</p><div data-s="sample" data-j="0"><p><b>第 01 题</b>　只查筋膜枪。截至第 74 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="盯住右手的黑球。装第二个球头时，原球头还在桌上。" src="case01.jpg"></div><div class="tabs"><a class="cue" href="#v-case01~17">取出 原球头</a><a class="cue" href="#v-case01~59">装入 另一球头</a><a class="cue" href="#v-case01~74">暂停清点 · 74 帧</a></div><div class="call "><b>应返回 原球头（17–20 帧）</b><div>盯住右手的黑球。装第二个球头时，原球头还在桌上。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+<p class="sub">从左向右看。橙框是取出，蓝框是装入。同号是同一件。图下分别标动作范围与截图帧号。</p><div data-s="sample" data-j="0"><p><b>第 01 题</b>　只查筋膜枪。截至第 74 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="盯住右手的黑球。装第二个球头时，原球头还在桌上。" src="case01.jpg"></div><div class="tabs"><a class="cue" href="#v-case01~17">取出 原球头</a><a class="cue" href="#v-case01~59">装入 另一球头</a><a class="cue" href="#v-case01~74">暂停清点 · 74 帧</a></div><div class="call "><b>还需要找：原球头（17–20 帧）</b><div>盯住右手的黑球。装第二个球头时，原球头还在桌上。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -57,27 +57,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>漏掉全部未归还原件</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>原球头（17–20 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>原球头（17–20 帧）</td>
-<td>清单全对</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>原球头（17–20 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　swap_muscle_gun。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="1" hidden><p><b>第 02 题</b>　只查手里的白色耳机盒。截至第 189 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只查下方手里的白盒。两只耳机先后取出，又按原顺序放了回去。" src="case02.jpg"></div><div class="tabs"><a class="cue" href="#v-case02~48">取出 耳机甲</a><a class="cue" href="#v-case02~93">取出 耳机乙</a><a class="cue" href="#v-case02~156">装入 耳机甲</a><a class="cue" href="#v-case02~183">装入 耳机乙</a><a class="cue" href="#v-case02~189">暂停清点 · 189 帧</a></div><div class="call "><b>应返回空清单，原件都回来了</b><div>只查下方手里的白盒。两只耳机先后取出，又按原顺序放了回去。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　swap_muscle_gun。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="1" hidden><p><b>第 02 题</b>　只查手里的白色耳机盒。截至第 189 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只查下方手里的白盒。两只耳机先后取出，又按原顺序放了回去。" src="case02.jpg"></div><div class="tabs"><a class="cue" href="#v-case02~48">取出 耳机甲</a><a class="cue" href="#v-case02~93">取出 耳机乙</a><a class="cue" href="#v-case02~156">装入 耳机甲</a><a class="cue" href="#v-case02~183">装入 耳机乙</a><a class="cue" href="#v-case02~189">暂停清点 · 189 帧</a></div><div class="call "><b>要找的原件都已回到设备；不需要返回拆卸录像。</b><div>只查下方手里的白盒。两只耳机先后取出，又按原顺序放了回去。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -87,27 +82,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>耳机甲（48–54 帧）、耳机乙（93–102 帧）</td>
-<td>已放全却报缺</td>
+<td>原件已归还却误报缺件</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>耳机甲（48–54 帧）、耳机乙（93–102 帧）</td>
-<td>已放全却报缺</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>原件已归还却误报缺件</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　earbuds_complex_1。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="2" hidden><p><b>第 03 题</b>　只查画面下方的白色耳机盒。截至第 121 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看第 110 帧手的右边。原耳机还在桌面上，手里拿的是另一只。" src="case03.jpg"></div><div class="tabs"><a class="cue" href="#v-earbuds~50">取出 原耳机</a><a class="cue" href="#v-earbuds~110">装入 另一耳机</a><a class="cue" href="#v-earbuds~121">暂停清点 · 121 帧</a></div><div class="call "><b>应返回 原耳机（50–74 帧）</b><div>看第 110 帧手的右边。原耳机还在桌面上，手里拿的是另一只。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　earbuds_complex_1。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="2" hidden><p><b>第 03 题</b>　只查画面下方的白色耳机盒。截至第 121 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看第 110 帧手的右边。原耳机还在桌面上，手里拿的是另一只。" src="case03.jpg"></div><div class="tabs"><a class="cue" href="#v-earbuds~50">取出 原耳机</a><a class="cue" href="#v-earbuds~110">装入 另一耳机</a><a class="cue" href="#v-earbuds~121">暂停清点 · 121 帧</a></div><div class="call "><b>还需要找：原耳机（50–74 帧）</b><div>看第 110 帧手的右边。原耳机还在桌面上，手里拿的是另一只。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -117,27 +107,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>漏掉全部未归还原件</td>
 </tr>
 <tr>
-<td>只比外观</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只比物品外观</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>漏掉全部未归还原件</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>原耳机（50–74 帧）</td>
-<td>清单全对</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>原耳机（50–74 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　swap_earbuds。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="3" hidden><p><b>第 04 题</b>　只查电动卷笔刀。截至第 203 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看黄色桌面。先取下顶端圆环，再取下透明碎屑盒。装回碎屑盒时，圆环留在机器左侧。" src="case04.jpg"></div><div class="tabs"><a class="cue" href="#v-case04~12">取出 圆环</a><a class="cue" href="#v-case04~69">取出 碎屑盒</a><a class="cue" href="#v-case04~153">装入 碎屑盒</a><a class="cue" href="#v-case04~203">暂停清点 · 203 帧</a></div><div class="call "><b>应返回 圆环（12–28 帧）</b><div>看黄色桌面。先取下顶端圆环，再取下透明碎屑盒。装回碎屑盒时，圆环留在机器左侧。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　swap_earbuds。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="3" hidden><p><b>第 04 题</b>　只查电动卷笔刀。截至第 203 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看黄色桌面。先取下顶端圆环，再取下透明碎屑盒。装回碎屑盒时，圆环留在机器左侧。" src="case04.jpg"></div><div class="tabs"><a class="cue" href="#v-case04~12">取出 圆环</a><a class="cue" href="#v-case04~69">取出 碎屑盒</a><a class="cue" href="#v-case04~153">装入 碎屑盒</a><a class="cue" href="#v-case04~203">暂停清点 · 203 帧</a></div><div class="call "><b>还需要找：圆环（12–28 帧）</b><div>看黄色桌面。先取下顶端圆环，再取下透明碎屑盒。装回碎屑盒时，圆环留在机器左侧。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -147,27 +132,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
+<td>只看取出和放入的先后</td>
 <td>碎屑盒（69–86 帧）</td>
-<td>发现缺件但选错</td>
+<td>只找对一部分，仍有漏报或多报</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>圆环（12–28 帧）、碎屑盒（69–86 帧）</td>
-<td>发现缺件但选错</td>
+<td>只找对一部分，仍有漏报或多报</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>圆环（12–28 帧）、碎屑盒（69–86 帧）</td>
-<td>发现缺件但选错</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>圆环（12–28 帧）、碎屑盒（69–86 帧）</td>
-<td>发现缺件但选错</td>
+<td>只找对一部分，仍有漏报或多报</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　tZ2uVfYOiO4。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="4" hidden><p><b>第 05 题</b>　只查摇摇杯。截至第 216 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只核对吸管和杯盖。这两件都归位了。额外加入的搅拌球不在本题取出清单里。" src="case05.jpg"></div><div class="tabs"><a class="cue" href="#v-case05~11">取出 吸管</a><a class="cue" href="#v-case05~47">取出 杯盖</a><a class="cue" href="#v-case05~136">装入 杯盖</a><a class="cue" href="#v-case05~196">装入 吸管</a><a class="cue" href="#v-case05~216">暂停清点 · 216 帧</a></div><div class="call "><b>应返回空清单，原件都回来了</b><div>只核对吸管和杯盖。这两件都归位了。额外加入的搅拌球不在本题取出清单里。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　tZ2uVfYOiO4。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="4" hidden><p><b>第 05 题</b>　只查摇摇杯。截至第 216 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只核对吸管和杯盖。这两件都归位了。额外加入的搅拌球不在本题取出清单里。" src="case05.jpg"></div><div class="tabs"><a class="cue" href="#v-case05~11">取出 吸管</a><a class="cue" href="#v-case05~47">取出 杯盖</a><a class="cue" href="#v-case05~136">装入 杯盖</a><a class="cue" href="#v-case05~196">装入 吸管</a><a class="cue" href="#v-case05~216">暂停清点 · 216 帧</a></div><div class="call "><b>要找的原件都已回到设备；不需要返回拆卸录像。</b><div>只核对吸管和杯盖。这两件都归位了。额外加入的搅拌球不在本题取出清单里。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -177,27 +157,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>吸管（11–21 帧）、杯盖（47–81 帧）</td>
-<td>已放全却报缺</td>
+<td>原件已归还却误报缺件</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>吸管（11–21 帧）、杯盖（47–81 帧）</td>
-<td>已放全却报缺</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>原件已归还却误报缺件</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　add_blender_ball。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="5" hidden><p><b>第 06 题</b>　只查蓝色记号笔。截至第 279 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只查蓝色笔。蓝帽被取下，最后套上了黑帽。蓝帽套在别的笔上也不算回到蓝笔。" src="case06.jpg"></div><div class="tabs"><a class="cue" href="#v-case06~45">取出 蓝笔帽</a><a class="cue" href="#v-case06~261">装入 黑笔帽</a><a class="cue" href="#v-case06~279">暂停清点 · 279 帧</a></div><div class="call "><b>应返回 蓝笔帽（45–57 帧）</b><div>只查蓝色笔。蓝帽被取下，最后套上了黑帽。蓝帽套在别的笔上也不算回到蓝笔。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　add_blender_ball。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="5" hidden><p><b>第 06 题</b>　只查蓝色记号笔。截至第 279 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只查蓝色笔。蓝帽被取下，最后套上了黑帽。蓝帽套在别的笔上也不算回到蓝笔。" src="case06.jpg"></div><div class="tabs"><a class="cue" href="#v-case06~45">取出 蓝笔帽</a><a class="cue" href="#v-case06~261">装入 黑笔帽</a><a class="cue" href="#v-case06~279">暂停清点 · 279 帧</a></div><div class="call "><b>还需要找：蓝笔帽（45–57 帧）</b><div>只查蓝色笔。蓝帽被取下，最后套上了黑帽。蓝帽套在别的笔上也不算回到蓝笔。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -207,27 +182,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>漏掉全部未归还原件</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>蓝笔帽（45–57 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>蓝笔帽（45–57 帧）</td>
-<td>清单全对</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>蓝笔帽（45–57 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　swap_marker_caps。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="6" hidden><p><b>第 07 题</b>　只查电动牙刷。截至第 142 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看洗手池右侧，原刷头已经放下，手里拿起另一支刷头。" src="case07.jpg"></div><div class="tabs"><a class="cue" href="#v-case07~43">取出 原刷头</a><a class="cue" href="#v-case07~120">装入 另一刷头</a><a class="cue" href="#v-case07~142">暂停清点 · 142 帧</a></div><div class="call "><b>应返回 原刷头（43–48 帧）</b><div>看洗手池右侧，原刷头已经放下，手里拿起另一支刷头。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　swap_marker_caps。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="6" hidden><p><b>第 07 题</b>　只查电动牙刷。截至第 142 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看洗手池右侧，原刷头已经放下，手里拿起另一支刷头。" src="case07.jpg"></div><div class="tabs"><a class="cue" href="#v-case07~43">取出 原刷头</a><a class="cue" href="#v-case07~120">装入 另一刷头</a><a class="cue" href="#v-case07~142">暂停清点 · 142 帧</a></div><div class="call "><b>还需要找：原刷头（43–48 帧）</b><div>看洗手池右侧，原刷头已经放下，手里拿起另一支刷头。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -237,27 +207,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>漏掉全部未归还原件</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>原刷头（43–48 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>原刷头（43–48 帧）</td>
-<td>清单全对</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>原刷头（43–48 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　toothbrush。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="7" hidden><p><b>第 08 题</b>　只查手里的白色耳机盒。截至第 186 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只看下方手里的白盒。先取出的耳机最后放回，顺序反过来也算两只都回来了。" src="case08.jpg"></div><div class="tabs"><a class="cue" href="#v-case08~38">取出 耳机甲</a><a class="cue" href="#v-case08~72">取出 耳机乙</a><a class="cue" href="#v-case08~136">装入 耳机乙</a><a class="cue" href="#v-case08~171">装入 耳机甲</a><a class="cue" href="#v-case08~186">暂停清点 · 186 帧</a></div><div class="call "><b>应返回空清单，原件都回来了</b><div>只看下方手里的白盒。先取出的耳机最后放回，顺序反过来也算两只都回来了。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　toothbrush。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="7" hidden><p><b>第 08 题</b>　只查手里的白色耳机盒。截至第 186 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只看下方手里的白盒。先取出的耳机最后放回，顺序反过来也算两只都回来了。" src="case08.jpg"></div><div class="tabs"><a class="cue" href="#v-case08~38">取出 耳机甲</a><a class="cue" href="#v-case08~72">取出 耳机乙</a><a class="cue" href="#v-case08~136">装入 耳机乙</a><a class="cue" href="#v-case08~171">装入 耳机甲</a><a class="cue" href="#v-case08~186">暂停清点 · 186 帧</a></div><div class="call "><b>要找的原件都已回到设备；不需要返回拆卸录像。</b><div>只看下方手里的白盒。先取出的耳机最后放回，顺序反过来也算两只都回来了。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -267,27 +232,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>只比外观</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>只比物品外观</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
-<td>空清单</td>
-<td>清单全对</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>比外观后再看原位置</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>答案完全正确</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　earbuds_complex_2。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="8" hidden><p><b>第 09 题</b>　只查绿色身体的积木人偶。截至第 239 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只清点绿色身体的积木人偶。蓝色外套和头部都换了。两个头都呈黄色，需按物体编号核对。" src="case09.jpg"></div><div class="tabs"><a class="cue" href="#v-case09~96">取出 蓝色外套</a><a class="cue" href="#v-case09~121">取出 黄色头部</a><a class="cue" href="#v-case09~188">装入 另一头部</a><a class="cue" href="#v-case09~226">装入 黄色外套</a><a class="cue" href="#v-case09~239">暂停清点 · 239 帧</a></div><div class="call "><b>应返回 蓝色外套（96–104 帧）、黄色头部（121–135 帧）</b><div>只清点绿色身体的积木人偶。蓝色外套和头部都换了。两个头都呈黄色，需按物体编号核对。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　earbuds_complex_2。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="8" hidden><p><b>第 09 题</b>　只查绿色身体的积木人偶。截至第 239 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只清点绿色身体的积木人偶。蓝色外套和头部都换了。两个头都呈黄色，需按物体编号核对。" src="case09.jpg"></div><div class="tabs"><a class="cue" href="#v-case09~96">取出 蓝色外套</a><a class="cue" href="#v-case09~121">取出 黄色头部</a><a class="cue" href="#v-case09~188">装入 另一头部</a><a class="cue" href="#v-case09~226">装入 黄色外套</a><a class="cue" href="#v-case09~239">暂停清点 · 239 帧</a></div><div class="call "><b>还需要找：蓝色外套（96–104 帧）、黄色头部（121–135 帧）</b><div>只清点绿色身体的积木人偶。蓝色外套和头部都换了。两个头都呈黄色，需按物体编号核对。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -297,27 +257,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>漏掉全部未归还原件</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>蓝色外套（96–104 帧）</td>
-<td>发现缺件但选错</td>
+<td>只找对一部分，仍有漏报或多报</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>蓝色外套（96–104 帧）</td>
-<td>发现缺件但选错</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只找对一部分，仍有漏报或多报</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　lego_minifigures。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="9" hidden><p><b>第 10 题</b>　只查蛋白粉罐。截至第 253 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看黑色量勺和黑色罐盖。量勺落回罐内，随后盖好原来的盖子。" src="case10.jpg"></div><div class="tabs"><a class="cue" href="#v-case10~8">取出 罐盖</a><a class="cue" href="#v-case10~63">取出 量勺</a><a class="cue" href="#v-case10~188">装入 量勺</a><a class="cue" href="#v-case10~216">装入 罐盖</a><a class="cue" href="#v-case10~253">暂停清点 · 253 帧</a></div><div class="call "><b>应返回空清单，原件都回来了</b><div>看黑色量勺和黑色罐盖。量勺落回罐内，随后盖好原来的盖子。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　lego_minifigures。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="9" hidden><p><b>第 10 题</b>　只查蛋白粉罐。截至第 253 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看黑色量勺和黑色罐盖。量勺落回罐内，随后盖好原来的盖子。" src="case10.jpg"></div><div class="tabs"><a class="cue" href="#v-case10~8">取出 罐盖</a><a class="cue" href="#v-case10~63">取出 量勺</a><a class="cue" href="#v-case10~188">装入 量勺</a><a class="cue" href="#v-case10~216">装入 罐盖</a><a class="cue" href="#v-case10~253">暂停清点 · 253 帧</a></div><div class="call "><b>要找的原件都已回到设备；不需要返回拆卸录像。</b><div>看黑色量勺和黑色罐盖。量勺落回罐内，随后盖好原来的盖子。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -327,27 +282,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>罐盖（8–32 帧）、量勺（63–73 帧）</td>
-<td>已放全却报缺</td>
+<td>原件已归还却误报缺件</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>罐盖（8–32 帧）、量勺（63–73 帧）</td>
-<td>已放全却报缺</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>原件已归还却误报缺件</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　pour_protein_powder。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="10" hidden><p><b>第 11 题</b>　只查最先拆壳的手机。截至第 434 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只跟着先拆壳的手机看。原来的亮面壳给了另一部手机，这部装上了黑色壳。" src="case11.jpg"></div><div class="tabs"><a class="cue" href="#v-case11~100">取出 原手机壳</a><a class="cue" href="#v-case11~405">装入 另一手机壳</a><a class="cue" href="#v-case11~434">暂停清点 · 434 帧</a></div><div class="call "><b>应返回 原手机壳（100–124 帧）</b><div>只跟着先拆壳的手机看。原来的亮面壳给了另一部手机，这部装上了黑色壳。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　pour_protein_powder。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="10" hidden><p><b>第 11 题</b>　只查最先拆壳的手机。截至第 434 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只跟着先拆壳的手机看。原来的亮面壳给了另一部手机，这部装上了黑色壳。" src="case11.jpg"></div><div class="tabs"><a class="cue" href="#v-case11~100">取出 原手机壳</a><a class="cue" href="#v-case11~405">装入 另一手机壳</a><a class="cue" href="#v-case11~434">暂停清点 · 434 帧</a></div><div class="call "><b>还需要找：原手机壳（100–124 帧）</b><div>只跟着先拆壳的手机看。原来的亮面壳给了另一部手机，这部装上了黑色壳。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -357,27 +307,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>漏掉全部未归还原件</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>原手机壳（100–124 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>原手机壳（100–124 帧）</td>
-<td>清单全对</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>原手机壳（100–124 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　swap_phonecase。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="11" hidden><p><b>第 12 题</b>　只查手表。截至第 229 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看第三格左边，两截深色带都在桌上。手拿的是浅色带。最后手表戴得上，两截原表带都没装回。" src="case12.jpg"></div><div class="tabs"><a class="cue" href="#v-case12~17">取出 深色带甲</a><a class="cue" href="#v-case12~90">取出 深色带乙</a><a class="cue" href="#v-case12~155">装入 浅色带甲</a><a class="cue" href="#v-case12~208">装入 浅色带乙</a><a class="cue" href="#v-case12~229">暂停清点 · 229 帧</a></div><div class="call "><b>应返回 深色带甲（17–37 帧）、深色带乙（90–96 帧）</b><div>看第三格左边，两截深色带都在桌上。手拿的是浅色带。最后手表戴得上，两截原表带都没装回。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　swap_phonecase。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="11" hidden><p><b>第 12 题</b>　只查手表。截至第 229 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看第三格左边，两截深色带都在桌上。手拿的是浅色带。最后手表戴得上，两截原表带都没装回。" src="case12.jpg"></div><div class="tabs"><a class="cue" href="#v-case12~17">取出 深色带甲</a><a class="cue" href="#v-case12~90">取出 深色带乙</a><a class="cue" href="#v-case12~155">装入 浅色带甲</a><a class="cue" href="#v-case12~208">装入 浅色带乙</a><a class="cue" href="#v-case12~229">暂停清点 · 229 帧</a></div><div class="call "><b>还需要找：深色带甲（17–37 帧）、深色带乙（90–96 帧）</b><div>看第三格左边，两截深色带都在桌上。手拿的是浅色带。最后手表戴得上，两截原表带都没装回。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -387,27 +332,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>漏掉全部未归还原件</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>深色带甲（17–37 帧）、深色带乙（90–96 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>深色带甲（17–37 帧）、深色带乙（90–96 帧）</td>
-<td>清单全对</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>答案完全正确</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　watch。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="12" hidden><p><b>第 13 题</b>　只查最先打开的眼镜盒。截至第 328 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只核对第一个眼镜盒里的太阳镜。原眼镜去了另一个盒子，装入第一盒的是另一副。" src="case13.jpg"></div><div class="tabs"><a class="cue" href="#v-case13~60">取出 原太阳镜</a><a class="cue" href="#v-case13~306">装入 另一太阳镜</a><a class="cue" href="#v-case13~328">暂停清点 · 328 帧</a></div><div class="call "><b>应返回 原太阳镜（60–68 帧）</b><div>只核对第一个眼镜盒里的太阳镜。原眼镜去了另一个盒子，装入第一盒的是另一副。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　watch。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="12" hidden><p><b>第 13 题</b>　只查最先打开的眼镜盒。截至第 328 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只核对第一个眼镜盒里的太阳镜。原眼镜去了另一个盒子，装入第一盒的是另一副。" src="case13.jpg"></div><div class="tabs"><a class="cue" href="#v-case13~60">取出 原太阳镜</a><a class="cue" href="#v-case13~306">装入 另一太阳镜</a><a class="cue" href="#v-case13~328">暂停清点 · 328 帧</a></div><div class="call "><b>还需要找：原太阳镜（60–68 帧）</b><div>只核对第一个眼镜盒里的太阳镜。原眼镜去了另一个盒子，装入第一盒的是另一副。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -417,27 +357,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>漏掉全部未归还原件</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>原太阳镜（60–68 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>原太阳镜（60–68 帧）</td>
-<td>清单全对</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>原太阳镜（60–68 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　swap_sunglasses。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="13" hidden><p><b>第 14 题</b>　只查画面下方的耳机盒。截至第 248 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看画面下方的白盒。只查盒中的左右耳机，上方的遥控器与本题无关。" src="case14.jpg"></div><div class="tabs"><a class="cue" href="#v-case14~72">取出 左耳机</a><a class="cue" href="#v-case14~133">取出 右耳机</a><a class="cue" href="#v-case14~188">装入 右耳机</a><a class="cue" href="#v-case14~241">装入 左耳机</a><a class="cue" href="#v-case14~248">暂停清点 · 248 帧</a></div><div class="call "><b>应返回空清单，原件都回来了</b><div>看画面下方的白盒。只查盒中的左右耳机，上方的遥控器与本题无关。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　swap_sunglasses。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="13" hidden><p><b>第 14 题</b>　只查画面下方的耳机盒。截至第 248 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看画面下方的白盒。只查盒中的左右耳机，上方的遥控器与本题无关。" src="case14.jpg"></div><div class="tabs"><a class="cue" href="#v-case14~72">取出 左耳机</a><a class="cue" href="#v-case14~133">取出 右耳机</a><a class="cue" href="#v-case14~188">装入 右耳机</a><a class="cue" href="#v-case14~241">装入 左耳机</a><a class="cue" href="#v-case14~248">暂停清点 · 248 帧</a></div><div class="call "><b>要找的原件都已回到设备；不需要返回拆卸录像。</b><div>看画面下方的白盒。只查盒中的左右耳机，上方的遥控器与本题无关。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -447,27 +382,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>左耳机（72–78 帧）、右耳机（133–138 帧）</td>
-<td>已放全却报缺</td>
+<td>原件已归还却误报缺件</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>左耳机（72–78 帧）、右耳机（133–138 帧）</td>
-<td>已放全却报缺</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>原件已归还却误报缺件</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　iclicker_2。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="14" hidden><p><b>第 15 题</b>　只查黑笔。截至第 177 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看桌面上的黑色细杆。拆下的笔芯留在桌上，笔里换进了另一支。" src="case15.jpg"></div><div class="tabs"><a class="cue" href="#v-case15~138">取出 原笔芯</a><a class="cue" href="#v-case15~171">装入 另一笔芯</a><a class="cue" href="#v-case15~177">暂停清点 · 177 帧</a></div><div class="call "><b>应返回 原笔芯（138–143 帧）</b><div>看桌面上的黑色细杆。拆下的笔芯留在桌上，笔里换进了另一支。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　iclicker_2。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="14" hidden><p><b>第 15 题</b>　只查黑笔。截至第 177 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="看桌面上的黑色细杆。拆下的笔芯留在桌上，笔里换进了另一支。" src="case15.jpg"></div><div class="tabs"><a class="cue" href="#v-case15~138">取出 原笔芯</a><a class="cue" href="#v-case15~171">装入 另一笔芯</a><a class="cue" href="#v-case15~177">暂停清点 · 177 帧</a></div><div class="call "><b>还需要找：原笔芯（138–143 帧）</b><div>看桌面上的黑色细杆。拆下的笔芯留在桌上，笔里换进了另一支。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -477,27 +407,22 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>没放全却报齐</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>漏掉全部未归还原件</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>原笔芯（138–143 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>原笔芯（138–143 帧）</td>
-<td>清单全对</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>原笔芯（138–143 帧）</td>
-<td>清单全对</td>
+<td>答案完全正确</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　swap_pen_core。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="15" hidden><p><b>第 16 题</b>　只查遥控器。截至第 199 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只核对电池盖和取出的那节电池。先放回电池，再装回同一个盖子。" src="case16.jpg"></div><div class="tabs"><a class="cue" href="#v-case16~20">取出 电池盖</a><a class="cue" href="#v-case16~63">取出 电池</a><a class="cue" href="#v-case16~136">装入 电池</a><a class="cue" href="#v-case16~178">装入 电池盖</a><a class="cue" href="#v-case16~199">暂停清点 · 199 帧</a></div><div class="call "><b>应返回空清单，原件都回来了</b><div>只核对电池盖和取出的那节电池。先放回电池，再装回同一个盖子。</div></div><details><summary>四种办法各自选出的片段</summary><table>
+</table><small>OmniST 录像编号　swap_pen_core。作者编号仅在本段有效，供核对答案。</small></details></div><div data-s="sample" data-j="15" hidden><p><b>第 16 题</b>　只查遥控器。截至第 199 帧，找出没放回原件的取出片段。</p><div class="photoline"><img class="hero" alt="只核对电池盖和取出的那节电池。先放回电池，再装回同一个盖子。" src="case16.jpg"></div><div class="tabs"><a class="cue" href="#v-case16~20">取出 电池盖</a><a class="cue" href="#v-case16~63">取出 电池</a><a class="cue" href="#v-case16~136">装入 电池</a><a class="cue" href="#v-case16~178">装入 电池盖</a><a class="cue" href="#v-case16~199">暂停清点 · 199 帧</a></div><div class="call "><b>要找的原件都已回到设备；不需要返回拆卸录像。</b><div>只核对电池盖和取出的那节电池。先放回电池，再装回同一个盖子。</div></div><details><summary>三种办法各自返回的片段</summary><table>
 <thead>
 <tr>
 <th>判断办法</th>
@@ -507,32 +432,58 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>只看取出和放入的先后</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
+<td>答案完全正确</td>
 </tr>
 <tr>
-<td>只比外观</td>
+<td>只比物品外观</td>
 <td>电池盖（20–34 帧）、电池（63–94 帧）</td>
-<td>已放全却报缺</td>
+<td>原件已归还却误报缺件</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
+<td>比外观后再看原位置</td>
 <td>电池盖（20–34 帧）、电池（63–94 帧）</td>
-<td>已放全却报缺</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>空清单</td>
-<td>清单全对</td>
+<td>原件已归还却误报缺件</td>
 </tr>
 </tbody>
-</table><small>OmniST 录像编号　iclicker_3。作者编号仅在本段有效，供核对答案。</small></details></div><div class="row"><a href="#results">查看 16 题成绩 →</a><a href="#notion">回到 Notion 讲稿</a></div></section><section id="results" class="slide" hidden><div class="kicker">05　验证二　·　每道题都要找对整份清单</div><h1>16 道实拍题，外观匹配加复查答对 9 题</h1>
-<p>每段只查一台设备。给程序取放动作和物品小图，让它选出仍未归位原件的取出片段。<strong>10 题有原件未回，6 题全部放回。</strong> 用作者编号核对，多选、少选都算错。</p><div class="tabs"><button type="button" data-g="rule" data-j="0" aria-pressed="true">按顺序划掉</button><button type="button" data-g="rule" data-j="1" aria-pressed="false">只比外观</button><button type="button" data-g="rule" data-j="2" aria-pressed="false">外观＋复查原位</button><button type="button" data-g="rule" data-j="3" aria-pressed="false">只按次数猜</button></div><div data-s="rule" data-j="0"><div class="ribbon"><div class=""><strong>6 题</strong>清单全对</div><div class="bad"><strong>9 题</strong>没放全却报齐</div><div class="bad"><strong>0 题</strong>已放全却报缺</div><div class="bad"><strong>1 题</strong>发现缺件但选错</div></div><div class="call "><b>6 ＋ 9 ＋ 0 ＋ 1 ＝ 16 题</b><div>每放入一件，就划掉最早取出的那件。换表带时，新表带把两截原表带都抵消了。10 题有原件未回，这样做漏掉其中 9 题。</div></div><div class="chips"><a class="y1" href="#case01">01 筋膜枪 · 没齐却报齐</a><a class="y0" href="#case02">02 耳机盒甲 · 全对</a><a class="y1" href="#case03">03 换耳机 · 没齐却报齐</a><a class="y3" href="#case04">04 电动卷笔刀 · 选错</a><a class="y0" href="#case05">05 摇摇杯 · 全对</a><a class="y1" href="#case06">06 蓝色记号笔 · 没齐却报齐</a><a class="y1" href="#case07">07 电动牙刷 · 没齐却报齐</a><a class="y0" href="#case08">08 耳机盒乙 · 全对</a><a class="y1" href="#case09">09 积木人偶 · 没齐却报齐</a><a class="y0" href="#case10">10 蛋白粉罐 · 全对</a><a class="y1" href="#case11">11 手机 · 没齐却报齐</a><a class="y1" href="#case12">12 手表 · 没齐却报齐</a><a class="y1" href="#case13">13 眼镜盒 · 没齐却报齐</a><a class="y0" href="#case14">14 耳机盒丙 · 全对</a><a class="y1" href="#case15">15 黑笔 · 没齐却报齐</a><a class="y0" href="#case16">16 遥控器 · 全对</a></div></div><div data-s="rule" data-j="1" hidden><div class="ribbon"><div class=""><strong>8 题</strong>清单全对</div><div class="bad"><strong>1 题</strong>没放全却报齐</div><div class="bad"><strong>5 题</strong>已放全却报缺</div><div class="bad"><strong>2 题</strong>发现缺件但选错</div></div><div class="call "><b>8 ＋ 1 ＋ 5 ＋ 2 ＝ 16 题</b><div>只比较物品小图，换耳机这题会认错。程序把另一只耳机当成原来的，报告已齐。</div></div><div class="chips"><a class="y0" href="#case01">01 筋膜枪 · 全对</a><a class="y2" href="#case02">02 耳机盒甲 · 已齐却报缺</a><a class="y1" href="#case03">03 换耳机 · 没齐却报齐</a><a class="y3" href="#case04">04 电动卷笔刀 · 选错</a><a class="y2" href="#case05">05 摇摇杯 · 已齐却报缺</a><a class="y0" href="#case06">06 蓝色记号笔 · 全对</a><a class="y0" href="#case07">07 电动牙刷 · 全对</a><a class="y0" href="#case08">08 耳机盒乙 · 全对</a><a class="y3" href="#case09">09 积木人偶 · 选错</a><a class="y2" href="#case10">10 蛋白粉罐 · 已齐却报缺</a><a class="y0" href="#case11">11 手机 · 全对</a><a class="y0" href="#case12">12 手表 · 全对</a><a class="y0" href="#case13">13 眼镜盒 · 全对</a><a class="y2" href="#case14">14 耳机盒丙 · 已齐却报缺</a><a class="y0" href="#case15">15 黑笔 · 全对</a><a class="y2" href="#case16">16 遥控器 · 已齐却报缺</a></div></div><div data-s="rule" data-j="2" hidden><div class="ribbon"><div class=""><strong>9 题</strong>清单全对</div><div class="bad"><strong>0 题</strong>没放全却报齐</div><div class="bad"><strong>5 题</strong>已放全却报缺</div><div class="bad"><strong>2 题</strong>发现缺件但选错</div></div><div class="call "><b>9 ＋ 0 ＋ 5 ＋ 2 ＝ 16 题</b><div>只改对了第 03 题。第 02 题原耳机全部回盒仍报缺，第 04 题多选了碎屑盒，第 09 题漏了头部。</div></div><div class="chips"><a class="y0" href="#case01">01 筋膜枪 · 全对</a><a class="y2" href="#case02">02 耳机盒甲 · 已齐却报缺</a><a class="y0" href="#case03">03 换耳机 · 全对</a><a class="y3" href="#case04">04 电动卷笔刀 · 选错</a><a class="y2" href="#case05">05 摇摇杯 · 已齐却报缺</a><a class="y0" href="#case06">06 蓝色记号笔 · 全对</a><a class="y0" href="#case07">07 电动牙刷 · 全对</a><a class="y0" href="#case08">08 耳机盒乙 · 全对</a><a class="y3" href="#case09">09 积木人偶 · 选错</a><a class="y2" href="#case10">10 蛋白粉罐 · 已齐却报缺</a><a class="y0" href="#case11">11 手机 · 全对</a><a class="y0" href="#case12">12 手表 · 全对</a><a class="y0" href="#case13">13 眼镜盒 · 全对</a><a class="y2" href="#case14">14 耳机盒丙 · 已齐却报缺</a><a class="y0" href="#case15">15 黑笔 · 全对</a><a class="y2" href="#case16">16 遥控器 · 已齐却报缺</a></div></div><div data-s="rule" data-j="3" hidden><div class="ribbon"><div class=""><strong>13 题</strong>清单全对</div><div class="bad"><strong>2 题</strong>没放全却报齐</div><div class="bad"><strong>0 题</strong>已放全却报缺</div><div class="bad"><strong>1 题</strong>发现缺件但选错</div></div><div class="call "><b>13 ＋ 2 ＋ 0 ＋ 1 ＝ 16 题</b><div>7 题一出一入恰好都换了物品，另有 6 题两出两入恰好都归位。按次数猜对 13 题，却漏了换表带和换积木。</div></div><div class="chips"><a class="y0" href="#case01">01 筋膜枪 · 全对</a><a class="y0" href="#case02">02 耳机盒甲 · 全对</a><a class="y0" href="#case03">03 换耳机 · 全对</a><a class="y3" href="#case04">04 电动卷笔刀 · 选错</a><a class="y0" href="#case05">05 摇摇杯 · 全对</a><a class="y0" href="#case06">06 蓝色记号笔 · 全对</a><a class="y0" href="#case07">07 电动牙刷 · 全对</a><a class="y0" href="#case08">08 耳机盒乙 · 全对</a><a class="y1" href="#case09">09 积木人偶 · 没齐却报齐</a><a class="y0" href="#case10">10 蛋白粉罐 · 全对</a><a class="y0" href="#case11">11 手机 · 全对</a><a class="y1" href="#case12">12 手表 · 没齐却报齐</a><a class="y0" href="#case13">13 眼镜盒 · 全对</a><a class="y0" href="#case14">14 耳机盒丙 · 全对</a><a class="y0" href="#case15">15 黑笔 · 全对</a><a class="y0" href="#case16">16 遥控器 · 全对</a></div></div><p class="sub">点题名回放实拍，再展开“四种办法各自选出的片段”核对程序答案。</p><details><summary>16 道题的出题过程、判分例子与全部办法</summary><h3>从原录像到一道检索题</h3>
-<p>从先前抽取的 18 段 OmniST 拆装录像中，沿用这次评分的 16 段。每段只指定一台设备或一个容器，只核对选定的一组部件。换胎、玩具车和厨房录像单独讲解，换耳机计入第 03 题。</p>
-<p>以<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case12">第 12 题手表</a>为例。程序拿到四个动作的起止帧、取出或装入的方向，以及对应的物品小图。前两段拆下表带，是可返回的候选。后两段装上表带，用来核对原件是否回来。到第 229 帧结算一次。原表带编号为 3、4，装入的是 2、1，所以前两段都该返回。作者编号用来评分，程序匹配时看不到。</p>
-<h3>逐题查看取出、装回和答案</h3>
-<p>点题名看带框实拍图，点物品名回放对应动作。编号只在同一段录像内有效。最后一列只列需要找出的片段。空清单表示本题核对的原件都已归位。</p>
+</table><small>OmniST 录像编号　iclicker_3。作者编号仅在本段有效，供核对答案。</small></details></div><div class="row"><a href="#results">查看 16 题成绩 →</a><a href="#notion">回到 Notion 讲稿</a></div></section><section id="results" class="slide" hidden><div class="kicker">05　验证二　·　三种简单规则在 16 道录像题里的表现</div><h1>逐题核对：系统返回的取出录像对不对</h1>
+<p>本轮先给程序整理好的取出、装入动作和物品小图。10 道录像题确实还有原件没回，6 道题核对的原件都已回来。系统要返回“还没回来的那些原件”各自被取出时的录像。作者提供的物品编号只用于最后核对答案，程序看不到。</p><div class="call "><b>四种结果各是什么意思</b><div><p><b>先把“清单”说清楚</b>　这里说的清单就是“待找原件名单”，只列出系统判断还没回到指定设备、需要人去找的原件。每一项对应一个原件和它被取出时的录像。比如手表题要返回两截深色表带各自的取出录像。完全收齐时，清单为空，正确答案是“没有待找原件”，也就是不返回任何取出录像。这不是没答题，也不是没有录像。</p><div class="slabs"><div><b>答案完全正确</b><p>该返回的取出录像一段不少，不该返回的也没有。例：手表题准确返回两截原表带。</p></div><div><b>未归还物品全漏掉</b><p>实际还有原件没回来，系统却说“没有待找原件”，一段录像也不返回。例：换耳机题把原耳机 A 误认为已经回来。</p></div><div><b>已经收齐却还报缺件</b><p>原件实际都回来了，系统仍返回取出录像，让人白找。例：耳机盒甲的两只原耳机都回盒，系统仍说有耳机没回来。</p></div><div><b>只找对一部分</b><p>真实答案里有要找的物品，系统也返回了录像，但仍有遗漏或多余。例：卷笔刀只需找圆环，系统却把已回去的碎屑盒也报出来。</p></div></div><p>为什么分成四种？先看正确答案是不是有要找的物品，再看系统给的录像对不对。这样能分别统计全对、把未归还物品全漏掉、已经收齐却误报、以及只找对一部分。四种情况互不重叠，每题只落入一种。</p></div></div><div class="tabs"><button type="button" data-g="rule" data-j="0" aria-pressed="true">只看取出和放入的先后</button><button type="button" data-g="rule" data-j="1" aria-pressed="false">只比物品外观</button><button type="button" data-g="rule" data-j="2" aria-pressed="false">比外观后再看原位置</button></div><div data-s="rule" data-j="0"><div class="ribbon"><div class=""><strong>6 题</strong>答案完全正确</div><div class="bad"><strong>9 题</strong>未归还物品全漏掉</div><div class="bad"><strong>0 题</strong>已经收齐却还报缺件</div><div class="bad"><strong>1 题</strong>只找对一部分</div></div><div class="call "><b>四项相加：6 ＋ 9 ＋ 0 ＋ 1 ＝ 16 题</b><div><b>怎么做：</b> 每看到一次装入，就把最早拿出来的原件当成已回来，从待找名单里删掉，不管放进去的到底是不是它。比如 A 先拿出、B 后拿出，后来放进去的是 B，这条规则还是先删 A。<br><b>为什么试：</b> 检查“先拿出的先装回”这个最简单的猜法是否够用。结果有 9 道确实未齐的题，被它错答成“没有待找原件”。</div></div><div class="chips"><a class="y1" href="#case01">01 筋膜枪 · 全漏</a><a class="y0" href="#case02">02 耳机盒甲 · 全对</a><a class="y1" href="#case03">03 换耳机 · 全漏</a><a class="y3" href="#case04">04 电动卷笔刀 · 部分有错</a><a class="y0" href="#case05">05 摇摇杯 · 全对</a><a class="y1" href="#case06">06 蓝色记号笔 · 全漏</a><a class="y1" href="#case07">07 电动牙刷 · 全漏</a><a class="y0" href="#case08">08 耳机盒乙 · 全对</a><a class="y1" href="#case09">09 积木人偶 · 全漏</a><a class="y0" href="#case10">10 蛋白粉罐 · 全对</a><a class="y1" href="#case11">11 手机 · 全漏</a><a class="y1" href="#case12">12 手表 · 全漏</a><a class="y1" href="#case13">13 眼镜盒 · 全漏</a><a class="y0" href="#case14">14 耳机盒丙 · 全对</a><a class="y1" href="#case15">15 黑笔 · 全漏</a><a class="y0" href="#case16">16 遥控器 · 全对</a></div></div><div data-s="rule" data-j="1" hidden><div class="ribbon"><div class=""><strong>8 题</strong>答案完全正确</div><div class="bad"><strong>1 题</strong>未归还物品全漏掉</div><div class="bad"><strong>5 题</strong>已经收齐却还报缺件</div><div class="bad"><strong>2 题</strong>只找对一部分</div></div><div class="call "><b>四项相加：8 ＋ 1 ＋ 5 ＋ 2 ＝ 16 题</b><div><b>怎么做：</b> 用已训练好的 CLIP 图片模型比较拿出物和放入物的小图，把最像的一对配起来。<br><b>为什么试：</b> 检查只靠外观能不能认出同一个原件。比如换耳机录像里，手里的 B 看起来像桌上的 A，模型便错把 B 当成 A。外观分数只代表看起来像，不是同一物品的概率。本轮没有训练这个模型。</div></div><div class="chips"><a class="y0" href="#case01">01 筋膜枪 · 全对</a><a class="y2" href="#case02">02 耳机盒甲 · 收齐仍误报</a><a class="y1" href="#case03">03 换耳机 · 全漏</a><a class="y3" href="#case04">04 电动卷笔刀 · 部分有错</a><a class="y2" href="#case05">05 摇摇杯 · 收齐仍误报</a><a class="y0" href="#case06">06 蓝色记号笔 · 全对</a><a class="y0" href="#case07">07 电动牙刷 · 全对</a><a class="y0" href="#case08">08 耳机盒乙 · 全对</a><a class="y3" href="#case09">09 积木人偶 · 部分有错</a><a class="y2" href="#case10">10 蛋白粉罐 · 收齐仍误报</a><a class="y0" href="#case11">11 手机 · 全对</a><a class="y0" href="#case12">12 手表 · 全对</a><a class="y0" href="#case13">13 眼镜盒 · 全对</a><a class="y2" href="#case14">14 耳机盒丙 · 收齐仍误报</a><a class="y0" href="#case15">15 黑笔 · 全对</a><a class="y2" href="#case16">16 遥控器 · 收齐仍误报</a></div></div><div data-s="rule" data-j="2" hidden><div class="ribbon"><div class=""><strong>9 题</strong>答案完全正确</div><div class="bad"><strong>0 题</strong>未归还物品全漏掉</div><div class="bad"><strong>5 题</strong>已经收齐却还报缺件</div><div class="bad"><strong>2 题</strong>只找对一部分</div></div><div class="call "><b>四项相加：9 ＋ 0 ＋ 5 ＋ 2 ＝ 16 题</b><div><b>怎么做：</b> 外观配对后，回看原件被拿出时所在的位置。若放入之后原处还能看到原件，就撤销配对。<br><b>为什么试：</b> 检查多看一眼现场能不能发现拿另一件同款替换。它只把本批换耳机题改对，局部图片检查也可能被遮挡、镜头移动和背景相似影响。</div></div><div class="chips"><a class="y0" href="#case01">01 筋膜枪 · 全对</a><a class="y2" href="#case02">02 耳机盒甲 · 收齐仍误报</a><a class="y0" href="#case03">03 换耳机 · 全对</a><a class="y3" href="#case04">04 电动卷笔刀 · 部分有错</a><a class="y2" href="#case05">05 摇摇杯 · 收齐仍误报</a><a class="y0" href="#case06">06 蓝色记号笔 · 全对</a><a class="y0" href="#case07">07 电动牙刷 · 全对</a><a class="y0" href="#case08">08 耳机盒乙 · 全对</a><a class="y3" href="#case09">09 积木人偶 · 部分有错</a><a class="y2" href="#case10">10 蛋白粉罐 · 收齐仍误报</a><a class="y0" href="#case11">11 手机 · 全对</a><a class="y0" href="#case12">12 手表 · 全对</a><a class="y0" href="#case13">13 眼镜盒 · 全对</a><a class="y2" href="#case14">14 耳机盒丙 · 收齐仍误报</a><a class="y0" href="#case15">15 黑笔 · 全对</a><a class="y2" href="#case16">16 遥控器 · 收齐仍误报</a></div></div><p class="sub">点击题号可看实拍录像和该办法返回的片段。</p><div class="call "><b>按取出和装入数量猜：13/16（只作出题检查）</b><div>本批有 7 题是一件取出、一件装入，而且 7 题都换成了别的物品；另有 8 题是两件取出、两件装入，其中 6 题两件都回来了。这个检查先看了同一批其他录像的正确答案，再模仿出现最多的答案，相当于考试时先偷看同一张试卷其他题的答案。因此 13/16 不是公平的比较成绩，也不是模型成绩，只提醒我们数量可能泄露答案。</div></div><details><summary>查看正确答案、四种结果的定义和其他简单参照</summary><h3>题目如何从录像中构造？</h3>
+<p>从 OmniST 先前选出的录像中，抽出 16 段。每段只指定一个设备，再核对事先选定的部件。例如<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case12">第 12 题手表</a>拆下两截深色表带，换上浅色表带，暂停在第 229 帧时原表带还留在桌上。正确答案是两截原表带对应的两段拆卸视频。</p>
+<p>程序收到各个取出和装入动作的时间及小图，并选择尚未归还的取出片段。作者的物体编号只用来制作正确答案和评分，程序看不到。</p>
+<h3>每题的实拍图应该怎么读？</h3>
+<table>
+<thead>
+<tr>
+<th>图上标记</th>
+<th>代表什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>橙色框</td>
+<td>从指定设备拆下或拿出的物品</td>
+</tr>
+<tr>
+<td>蓝色框</td>
+<td>后来装入设备的物品</td>
+</tr>
+<tr>
+<td>动作帧</td>
+<td>动作实际发生的起止范围</td>
+</tr>
+<tr>
+<td>图帧</td>
+<td>为了看清物品，额外选出的一张录像画面</td>
+</tr>
+<tr>
+<td>物体编号</td>
+<td>同一段录像中作者标注的物品身份。编号相同才是同一件，只用于核对答案</td>
+</tr>
+</tbody>
+</table>
+<p>图帧可能拍在动作进行中，动作帧才代表整段动作时间。点击题名看标框图，点击物品名称播放取出或装入动作。</p>
+<h3>16 道题的正确答案</h3>
 <table>
 <thead>
 <tr>
@@ -553,7 +504,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case02">02 耳机盒甲</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~48">耳机甲 4号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~93">耳机乙 3号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~156">耳机甲 4号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~183">耳机乙 3号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 <tr>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case03">03 换耳机</a></td>
@@ -571,7 +522,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case05">05 摇摇杯</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~11">吸管 3号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~47">杯盖 4号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~136">杯盖 4号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~196">吸管 3号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 <tr>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case06">06 蓝色记号笔</a></td>
@@ -589,7 +540,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case08">08 耳机盒乙</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~38">耳机甲 3号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~72">耳机乙 4号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~136">耳机乙 4号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~171">耳机甲 3号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 <tr>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case09">09 积木人偶</a></td>
@@ -601,7 +552,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case10">10 蛋白粉罐</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~8">罐盖 3号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~63">量勺 4号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~188">量勺 4号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~216">罐盖 3号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 <tr>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case11">11 手机</a></td>
@@ -625,7 +576,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case14">14 耳机盒丙</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~72">左耳机 2号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~133">右耳机 1号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~188">右耳机 1号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~241">左耳机 2号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 <tr>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case15">15 黑笔</a></td>
@@ -637,180 +588,158 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case16">16 遥控器</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~20">电池盖 2号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~63">电池 1号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~136">电池 1号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~178">电池盖 2号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 </tbody>
 </table>
-<h3>每道题只记在下面一栏</h3>
+<p>“没有待找原件”表示这道题里核对的部件全部回到指定设备，所以不返回拆卸视频。该返回的取出录像一个不少、不该返回的一个没有，才算答对。</p>
+<h3>四种计分结果分别是什么意思</h3>
 <table>
 <thead>
 <tr>
-<th>成绩表里的列名</th>
-<th>对照标准答案</th>
-<th>真实例子</th>
+<th>结果名称</th>
+<th>具体意思</th>
+<th>实例</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>清单全对</td>
-<td>不多一件，也不少一件</td>
-<td>第 12 题，外观加复查找到了两截原表带</td>
+<td>完全正确</td>
+<td>该找的拆卸录像都找到了，多余的录像一段也没有。</td>
+<td>手表题必须返回两截深色原表带的拆卸录像。</td>
 </tr>
 <tr>
-<td>没放全却报齐</td>
-<td>有原件没回，却报全回</td>
-<td>第 03 题，只看外观把另一只耳机当成原耳机</td>
+<td>漏掉所有还没回来的原件</td>
+<td>录像里有原件没回来，程序却回答“没有东西要找”，一个拆卸片段也没给。</td>
+<td>换耳机题里，桌上的原耳机 A 仍在，程序却把手里的 B 当成 A 已经回来。</td>
 </tr>
 <tr>
-<td>已放全却报缺</td>
-<td>原件全回了，却还报有东西没回</td>
-<td>第 02 题，两只都已放回，外观加复查仍列两只</td>
+<td>东西已经回来，程序还叫人去找</td>
+<td>指定原件都回到设备了，程序仍返回拆卸录像，造成白找。</td>
+<td>耳机盒甲的两只原耳机都回盒了，程序却仍报有耳机缺失。</td>
 </tr>
 <tr>
-<td>发现缺件但选错</td>
-<td>确实有原件没回，但多选、少选或选错了</td>
-<td>第 04 题多选碎屑盒，第 09 题少选头部</td>
+<td>找对一部分，但还有多报或漏报</td>
+<td>有些拆卸录像选对了，但还漏掉一件或多报一件。</td>
+<td>卷笔刀题正确答案只有圆环，程序还把已经装回的碎屑盒也报出来。</td>
 </tr>
 </tbody>
 </table>
-<h3>同一批题，改变判断办法后的成绩</h3>
+<p>每题只会计入其中一种结果。以两件原表带为例，如果程序只返回一段拆卸视频，就叫“找对一部分但仍有漏报”：一段找对了，另一段还没找出来。</p>
+<h3>三种参照办法分别在检查什么？</h3>
+<p>“对照办法”就是给同一道题用的简单参照做法，像先用几把简单尺子量一遍，方便看新线索有没有帮助。这里依次检查动作先后、物品外观和原处现场：</p>
 <table>
 <thead>
 <tr>
-<th>判断办法（每行 16 题）</th>
-<th>清单全对</th>
-<th>没放全却报齐</th>
-<th>已放全却报缺</th>
-<th>发现缺件但选错</th>
+<th>对照办法</th>
+<th>每题具体怎么做</th>
+<th>想检查什么</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>6</td>
-<td>9</td>
-<td>0</td>
-<td>1</td>
+<td>只看取出和放入的先后</td>
+<td>按时间排好取出的原件。每出现一次装入，就把最早取出的那件当成已经回来并删掉，不看装入的是否真是同一件。比如 A 先取出、B 后取出，后来放入 B，这个办法仍先删掉 A。</td>
+<td>只用“先拿的先回来”能不能认对原件？</td>
 </tr>
 <tr>
-<td>只比外观</td>
-<td>8</td>
-<td>1</td>
-<td>5</td>
-<td>2</td>
+<td>只比物品外观</td>
+<td>用预训练的 CLIP 图片模型比较取出物和装入物的小图。对每次装入，挑目前未配对的取出物里最像的一件；相似度达到门槛才认作同一件。</td>
+<td>看起来相像，能不能说明就是同一件？</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
-<td>9</td>
-<td>0</td>
-<td>5</td>
-<td>2</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>13</td>
-<td>2</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>所有原件都没回</td>
-<td>9</td>
-<td>0</td>
-<td>6</td>
-<td>1</td>
-</tr>
-<tr>
-<td>所有原件都已回</td>
-<td>6</td>
-<td>10</td>
-<td>0</td>
-<td>0</td>
-</tr>
-<tr>
-<td>只比位置</td>
-<td>7</td>
-<td>4</td>
-<td>3</td>
-<td>2</td>
-</tr>
-<tr>
-<td>只比颜色</td>
-<td>10</td>
-<td>1</td>
-<td>3</td>
-<td>2</td>
-</tr>
-<tr>
-<td>颜色＋复查原位</td>
-<td>11</td>
-<td>0</td>
-<td>3</td>
-<td>2</td>
-</tr>
-<tr>
-<td>位置＋复查原位</td>
-<td>7</td>
-<td>4</td>
-<td>3</td>
-<td>2</td>
+<td>比外观后再看原位置</td>
+<td>先用外观配对，再查看放入后原物取出位置附近的画面。如果还能看到原物，就取消这次配对。</td>
+<td>再看一眼原处，能不能发现放回的是同款替代品？</td>
 </tr>
 </tbody>
 </table>
-<p>每行是同一批 16 题，四种结果相加等于 16。第一列成绩越高越好，后三列分别记录三种错误。比如“所有原件都没回”也能对 9 题，却把 6 道已归位题全部报错。只看总分就会忽略这种差别。</p>
+<p>这三种办法是我们为先导实验自己定义和实现的简单对照，不是 OmniST 官方提供的方法名单，也不是领域最强模型。选择依据是它们分别代表了三类容易取得的线索，并且可以逐项比较。真正的强对照还要加入完整视频跟踪和近期视频模型。</p>
+<p><strong>具体怎么执行？</strong> 第一种只按时间删最早取出的原件，装入的小图和它的身份都不检查。第二种按每次装入的时间，在尚未配对的取出小图中选 CLIP 相似度最高的一张；分数没到门槛，就不算归还。门槛用其他录像上的标注试出来，目标录像本身不参加门槛选择。第三种在第二种的基础上，用灰度小图检查原位置周围 12 像素范围；找到相似度超过 0.80 的原物图块，就撤销对应的归还判断。本地位置检查是在看到耳机错例后才加进去的，容易受遮挡、镜头移动和背景相似影响，所以这些结果只能作探索。</p>
+<h3>三种主要办法在 16 道题里的结果</h3>
 <table>
 <thead>
 <tr>
-<th>办法</th>
-<th>程序实际做的事</th>
+<th>对照办法</th>
+<th style="text-align: right;">16 题答案完全正确</th>
+<th style="text-align: right;">10 道未齐题中错答“没有待找原件”</th>
+<th style="text-align: right;">6 道已齐题中仍报缺件</th>
+<th style="text-align: right;">16 题中只找对一部分</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>每放入一件，就划掉最早取出的那一件，不管它是谁。</td>
+<td>按取出先后配对</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
 </tr>
 <tr>
-<td>只比外观</td>
-<td>CLIP 把局部图片转成数字，选最像且达到门槛的原物，判它已回。</td>
+<td>只比物品外观</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
-<td>先比外观。若原位置仍有相似图块，同时手里另有一件，就撤销这次归还匹配。</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>只数取出和装入的次数。在其他 15 题中找次数相同的题，照最常见的答案选第几段。没有同类题就全选。</td>
-</tr>
-<tr>
-<td>所有原件都没回</td>
-<td>始终返回每件取出物，检验“从不报齐”是否有用。</td>
-</tr>
-<tr>
-<td>所有原件都已回</td>
-<td>始终返回空清单。</td>
-</tr>
-<tr>
-<td>只比位置</td>
-<td>比较取出与放入时物体框中心的距离，近的优先匹配。</td>
-</tr>
-<tr>
-<td>只比颜色</td>
-<td>比较物品小图中各种颜色所占的比例，颜色越像，越倾向于配成一对。</td>
-</tr>
-<tr>
-<td>颜色＋复查原位</td>
-<td>先比颜色，再用相同的原位核验排除错配。</td>
-</tr>
-<tr>
-<td>位置＋复查原位</td>
-<td>先比位置，再用相同的原位核验排除错配。</td>
+<td>外观配对后回看原位置</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
 </tr>
 </tbody>
 </table>
-<p><strong>只按次数猜中 13 题的原因</strong>　7 道一出一入全是换件，猜原件未回，答对 7 题。8 道两出两入中，6 道全回，猜都回来了，答对 6 题，错过换表带和换积木。剩下的卷笔刀题有两次取出、一次装回，猜两件都没回也错。这是看过样本后补做的检查，用来发现出题偏差。</p>
-<p><strong>耳机复查的做法</strong>　CLIP 把图片转成便于比较的数字。两只耳机小图的相似度是 0.938，表示长得像。程序随后拿第 85 帧的耳机小图，在第 110 帧桌面原位置周围 12 像素内寻找，排除手中区域。灰度匹配得分 0.881，高于设定的 0.80，就撤销归还。门槛调到 0.90，这题就纠不回来。两种分数都不能当作身份概率。</p></details></section><section id="kitchen" class="slide" hidden><div class="kicker">06　验证三　·　HD-EPIC 第一视角厨房录像</div><h1>原物陆续放回洗碗机，待找清单从 6 件减到 0 件</h1>
-<p>05:32 开始记。取出一件就加入清单，<strong>同一件回到这台机器里才移除</strong>。按动作完成时间计。机内挪动不算离开，灶台来的奶锅不能抵消任何一件。</p><div class="row"><div class="tabs"><button type="button" data-g="clock" data-j="0" aria-pressed="true">07:30</button><button type="button" data-g="clock" data-j="1" aria-pressed="false">07:37</button><button type="button" data-g="clock" data-j="2" aria-pressed="false">08:26</button><button type="button" data-g="clock" data-j="3" aria-pressed="false">08:43</button></div><button id="auto">自动演示四个时刻</button></div><div data-s="clock" data-j="0"><div class="call "><b>07:30　还要找 6 件</b><div>另有一只奶锅从灶台放入，六件原物都还在外面。</div></div><div class="slabs"><div class="card"><em>还在外面</em><b>白碗</b><small>从洗碗机到台面 1</small><small><a class="cue" href="#v-take-bowls~336">取出 05:36</a></small></div><div class="card"><em>还在外面</em><b>刨丝器</b><small>从洗碗机到台面 2</small><small><a class="cue" href="#v-take-bowls~338">取出 05:38</a></small></div><div class="card"><em>还在外面</em><b>大碗</b><small>从洗碗机到台面 3</small><small><a class="cue" href="#v-take-bowls~344">取出 05:44</a></small></div><div class="card"><em>还在外面</em><b>咖啡壶</b><small>从洗碗机到台面 1</small><small><a class="cue" href="#v-take-jug~382">取出 06:22</a></small></div><div class="card"><em>还在外面</em><b>小碗</b><small>从洗碗机到台面 1</small><small><a class="cue" href="#v-take-jug~390">取出 06:30</a></small></div><div class="card"><em>还在外面</em><b>砧板</b><small>从洗碗机到台面 2</small><small><a class="cue" href="#v-take-board~413">取出 06:53</a></small></div></div></div><div data-s="clock" data-j="1" hidden><div class="call "><b>07:37　还要找 4 件</b><div>白碗和小碗先后回到洗碗机，划掉这两项。</div></div><div class="slabs"><div class="card done"><em>已经归位</em><b>白碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-bowls~336">取出 05:36</a><a class="cue" href="#v-return-bowls~452">放回 07:32</a></small></div><div class="card"><em>还在外面</em><b>刨丝器</b><small>从洗碗机到台面 2</small><small><a class="cue" href="#v-take-bowls~338">取出 05:38</a></small></div><div class="card"><em>还在外面</em><b>大碗</b><small>从洗碗机到台面 3</small><small><a class="cue" href="#v-take-bowls~344">取出 05:44</a></small></div><div class="card"><em>还在外面</em><b>咖啡壶</b><small>从洗碗机到台面 1</small><small><a class="cue" href="#v-take-jug~382">取出 06:22</a></small></div><div class="card done"><em>已经归位</em><b>小碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-jug~390">取出 06:30</a><a class="cue" href="#v-return-bowls~454">放回 07:34</a></small></div><div class="card"><em>还在外面</em><b>砧板</b><small>从洗碗机到台面 2</small><small><a class="cue" href="#v-take-board~413">取出 06:53</a></small></div></div></div><div data-s="clock" data-j="2" hidden><div class="call "><b>08:26　还要找 3 件</b><div>白色绿边砧板已放回，剩下刨丝器、大碗、咖啡壶。</div></div><div class="slabs"><div class="card done"><em>已经归位</em><b>白碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-bowls~336">取出 05:36</a><a class="cue" href="#v-return-bowls~452">放回 07:32</a></small></div><div class="card"><em>还在外面</em><b>刨丝器</b><small>从洗碗机到台面 2</small><small><a class="cue" href="#v-take-bowls~338">取出 05:38</a></small></div><div class="card"><em>还在外面</em><b>大碗</b><small>从洗碗机到台面 3</small><small><a class="cue" href="#v-take-bowls~344">取出 05:44</a></small></div><div class="card"><em>还在外面</em><b>咖啡壶</b><small>从洗碗机到台面 1</small><small><a class="cue" href="#v-take-jug~382">取出 06:22</a></small></div><div class="card done"><em>已经归位</em><b>小碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-jug~390">取出 06:30</a><a class="cue" href="#v-return-bowls~454">放回 07:34</a></small></div><div class="card done"><em>已经归位</em><b>砧板</b><small>从台面 2回到洗碗机</small><small><a class="cue" href="#v-take-board~413">取出 06:53</a><a class="cue" href="#v-return-board~488">放回 08:08</a></small></div></div></div><div data-s="clock" data-j="3" hidden><div class="call "><b>08:43　清单已空</b><div>最后三件也回来了。这六件的待找清单已空。</div></div><div class="slabs"><div class="card done"><em>已经归位</em><b>白碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-bowls~336">取出 05:36</a><a class="cue" href="#v-return-bowls~452">放回 07:32</a></small></div><div class="card done"><em>已经归位</em><b>刨丝器</b><small>从台面 2回到洗碗机</small><small><a class="cue" href="#v-take-bowls~338">取出 05:38</a><a class="cue" href="#v-return-jug~511">放回 08:31</a></small></div><div class="card done"><em>已经归位</em><b>大碗</b><small>从台面 3回到洗碗机</small><small><a class="cue" href="#v-take-bowls~344">取出 05:44</a><a class="cue" href="#v-return-jug~507">放回 08:27</a></small></div><div class="card done"><em>已经归位</em><b>咖啡壶</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-jug~382">取出 06:22</a><a class="cue" href="#v-return-jug~513">放回 08:33</a></small></div><div class="card done"><em>已经归位</em><b>小碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-jug~390">取出 06:30</a><a class="cue" href="#v-return-bowls~454">放回 07:34</a></small></div><div class="card done"><em>已经归位</em><b>砧板</b><small>从台面 2回到洗碗机</small><small><a class="cue" href="#v-take-board~413">取出 06:53</a><a class="cue" href="#v-return-board~488">放回 08:08</a></small></div></div></div><div class="row"><small>按钮是暂停清点的时间，卡片链接是动作开始附近。清单按标注回放，独立于 16 段评测。</small><button id="showfilm">看原片与指引 →</button></div><details><summary>查看六件原物逐项出入记录</summary><p>原片编号 P03-20240216-205923，全长约 24 分 23 秒。下面只看从 05:32 到 08:43 的清点。每行从左往右读，点时间可看相应动作。台面编号用于区分厨房里的不同位置。</p>
+<p>每一行四项相加为 16。例如，外观配对后回看原位置，9 题答案完全正确；10 道确实未齐的题中没有一题被误报成“都回来了”；6 道已经收齐的题中有 5 题仍被误报缺件；另有 2 题只找对一部分。回看原位置只把本批换耳机例子从错改对。因此这结果不能证明复查规则在新录像中稳定有效。</p>
+<h3>额外的简单参照，以及它们的用途</h3>
+<table>
+<thead>
+<tr>
+<th>辅助参照</th>
+<th>怎么做</th>
+<th>想检查什么</th>
+<th style="text-align: right;">16 题中返回结果完全正确</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不管发生什么，都说拆下的全没回来</td>
+<td>把每个取出片段都列进待找名单，完全不检查有没有装回。</td>
+<td>“只怕漏报、从不怕多报”会让人白找多少次？</td>
+<td style="text-align: right;">9/16</td>
+</tr>
+<tr>
+<td>不管发生什么，都说东西已经回来</td>
+<td>每题都返回“没有待找原件”，一个取出片段都不给。</td>
+<td>“什么都不找”会漏掉多少题？</td>
+<td style="text-align: right;">6/16</td>
+</tr>
+<tr>
+<td>只按画面位置配对</td>
+<td>比较取出和装入时标记框的中心点，配对离得最近的一对。</td>
+<td>如果只知道画面上两件东西离得近，能不能认出原件？</td>
+<td style="text-align: right;">7/16</td>
+</tr>
+<tr>
+<td>只按颜色配对</td>
+<td>比较取出和装入小图里不同颜色所占的比例，配对颜色分布最接近的一对。</td>
+<td>颜色线索单独使用够不够？</td>
+<td style="text-align: right;">10/16</td>
+</tr>
+</tbody>
+</table>
+<p>这些辅助项用于查看简单规则和图像特征，不应和前三种主对照混成一组。前三种分别检查动作先后、物品外观、现场复查会带来什么变化。</p>
+<h3>按取放次数猜中 13 题，为什么不算成绩？</h3>
+<p>另做过一个只检查出题规律的尝试：先看同一批其他录像的正确答案，再挑出取出件数和装入件数相同的题，照着最常见的正确答案猜本题。本批刚好有 7 道“一件拿出、一件装入”的题都发生了替换；8 道“两件拿出、两件装入”的题里有 6 道两件都已回来。这样猜可以答对 13/16。</p>
+<p>这相当于考试时先偷看了同一份试卷里其他题的答案，再来答当前题，所以叫<strong>答案泄漏</strong>。13/16 不是模型成绩，不能和前三种办法公平比较。它只是提醒我们：如果不同题目的拿出和放入数量有固定规律，系统可能靠数数猜答案。正式测试必须把不同录像分到开发组和测试组，并且答测试题时不能看到测试组的答案。</p>
+<h3>成绩为什么只能当先导观察？</h3>
+<p>CLIP 的图片相似度门槛参考了本批其他录像的标注，原位置检查又是在看过耳机错例后才加入。我们没有留出一组从未用于设定门槛或规则的新录像。因此当前结果只说明在这 16 道演示题上出现了哪些情况，不能证明系统已经可靠。</p>
+<p>正式验证时要先固定规则，再按完整原始录像划分开发集和测试集。测试集的答案不能用于调门槛或改方法，最后才一次性计分。</p>
+<h3>CLIP 和相似分数的解释</h3>
+<p>CLIP 是已经用大量图片训练好的图像模型。它可以把小图片变成数字表示，再比较两张图有多像。本实验只用了图像比较功能，没有使用文字功能，也没有重新训练 CLIP。相似度分数只表示“两张图看上去有多像”，<strong>不表示</strong>“它们是同一件物品的概率”。</p></details></section><section id="kitchen" class="slide" hidden><div class="kicker">06　验证三　·　HD-EPIC 第一视角厨房录像</div><h1>原物陆续放回洗碗机，待找名单从 6 件减到 0 件</h1>
+<p>05:32 开始记。取出一件就加入待找名单，<strong>同一件回到这台机器里才移除</strong>。按动作完成时间计。机内挪动不算离开，灶台来的奶锅不能抵消任何一件。</p><div class="row"><div class="tabs"><button type="button" data-g="clock" data-j="0" aria-pressed="true">07:30</button><button type="button" data-g="clock" data-j="1" aria-pressed="false">07:37</button><button type="button" data-g="clock" data-j="2" aria-pressed="false">08:26</button><button type="button" data-g="clock" data-j="3" aria-pressed="false">08:43</button></div><button id="auto">自动演示四个时刻</button></div><div data-s="clock" data-j="0"><div class="call "><b>07:30　还要找 6 件</b><div>另有一只奶锅从灶台放入，六件原物都还在外面。</div></div><div class="slabs"><div class="card"><em>还在外面</em><b>白碗</b><small>从洗碗机到台面 1</small><small><a class="cue" href="#v-take-bowls~336">取出 05:36</a></small></div><div class="card"><em>还在外面</em><b>刨丝器</b><small>从洗碗机到台面 2</small><small><a class="cue" href="#v-take-bowls~338">取出 05:38</a></small></div><div class="card"><em>还在外面</em><b>大碗</b><small>从洗碗机到台面 3</small><small><a class="cue" href="#v-take-bowls~344">取出 05:44</a></small></div><div class="card"><em>还在外面</em><b>咖啡壶</b><small>从洗碗机到台面 1</small><small><a class="cue" href="#v-take-jug~382">取出 06:22</a></small></div><div class="card"><em>还在外面</em><b>小碗</b><small>从洗碗机到台面 1</small><small><a class="cue" href="#v-take-jug~390">取出 06:30</a></small></div><div class="card"><em>还在外面</em><b>砧板</b><small>从洗碗机到台面 2</small><small><a class="cue" href="#v-take-board~413">取出 06:53</a></small></div></div></div><div data-s="clock" data-j="1" hidden><div class="call "><b>07:37　还要找 4 件</b><div>白碗和小碗先后回到洗碗机，从待找名单中去掉这两件。</div></div><div class="slabs"><div class="card done"><em>已经归位</em><b>白碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-bowls~336">取出 05:36</a><a class="cue" href="#v-return-bowls~452">放回 07:32</a></small></div><div class="card"><em>还在外面</em><b>刨丝器</b><small>从洗碗机到台面 2</small><small><a class="cue" href="#v-take-bowls~338">取出 05:38</a></small></div><div class="card"><em>还在外面</em><b>大碗</b><small>从洗碗机到台面 3</small><small><a class="cue" href="#v-take-bowls~344">取出 05:44</a></small></div><div class="card"><em>还在外面</em><b>咖啡壶</b><small>从洗碗机到台面 1</small><small><a class="cue" href="#v-take-jug~382">取出 06:22</a></small></div><div class="card done"><em>已经归位</em><b>小碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-jug~390">取出 06:30</a><a class="cue" href="#v-return-bowls~454">放回 07:34</a></small></div><div class="card"><em>还在外面</em><b>砧板</b><small>从洗碗机到台面 2</small><small><a class="cue" href="#v-take-board~413">取出 06:53</a></small></div></div></div><div data-s="clock" data-j="2" hidden><div class="call "><b>08:26　还要找 3 件</b><div>白色绿边砧板已放回，剩下刨丝器、大碗、咖啡壶。</div></div><div class="slabs"><div class="card done"><em>已经归位</em><b>白碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-bowls~336">取出 05:36</a><a class="cue" href="#v-return-bowls~452">放回 07:32</a></small></div><div class="card"><em>还在外面</em><b>刨丝器</b><small>从洗碗机到台面 2</small><small><a class="cue" href="#v-take-bowls~338">取出 05:38</a></small></div><div class="card"><em>还在外面</em><b>大碗</b><small>从洗碗机到台面 3</small><small><a class="cue" href="#v-take-bowls~344">取出 05:44</a></small></div><div class="card"><em>还在外面</em><b>咖啡壶</b><small>从洗碗机到台面 1</small><small><a class="cue" href="#v-take-jug~382">取出 06:22</a></small></div><div class="card done"><em>已经归位</em><b>小碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-jug~390">取出 06:30</a><a class="cue" href="#v-return-bowls~454">放回 07:34</a></small></div><div class="card done"><em>已经归位</em><b>砧板</b><small>从台面 2回到洗碗机</small><small><a class="cue" href="#v-take-board~413">取出 06:53</a><a class="cue" href="#v-return-board~488">放回 08:08</a></small></div></div></div><div data-s="clock" data-j="3" hidden><div class="call "><b>08:43　待找名单已空</b><div>最后三件也回来了。这六件都已归位，没有待找原件。</div></div><div class="slabs"><div class="card done"><em>已经归位</em><b>白碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-bowls~336">取出 05:36</a><a class="cue" href="#v-return-bowls~452">放回 07:32</a></small></div><div class="card done"><em>已经归位</em><b>刨丝器</b><small>从台面 2回到洗碗机</small><small><a class="cue" href="#v-take-bowls~338">取出 05:38</a><a class="cue" href="#v-return-jug~511">放回 08:31</a></small></div><div class="card done"><em>已经归位</em><b>大碗</b><small>从台面 3回到洗碗机</small><small><a class="cue" href="#v-take-bowls~344">取出 05:44</a><a class="cue" href="#v-return-jug~507">放回 08:27</a></small></div><div class="card done"><em>已经归位</em><b>咖啡壶</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-jug~382">取出 06:22</a><a class="cue" href="#v-return-jug~513">放回 08:33</a></small></div><div class="card done"><em>已经归位</em><b>小碗</b><small>从台面 1回到洗碗机</small><small><a class="cue" href="#v-take-jug~390">取出 06:30</a><a class="cue" href="#v-return-bowls~454">放回 07:34</a></small></div><div class="card done"><em>已经归位</em><b>砧板</b><small>从台面 2回到洗碗机</small><small><a class="cue" href="#v-take-board~413">取出 06:53</a><a class="cue" href="#v-return-board~488">放回 08:08</a></small></div></div></div><div class="row"><small>按钮是清点时间，卡片可播放实际的取出和放回画面。这段厨房录像没有计入 16 道题。</small><button id="showfilm">看原片与指引 →</button></div><details><summary>查看六件原物逐项出入记录</summary><p>原片编号 P03-20240216-205923，全长约 24 分 23 秒。下面只看从 05:32 到 08:43 的清点。每行从左往右读，点时间可看相应动作。台面编号用于区分厨房里的不同位置。</p>
+<p><strong>一张简单表格的例子。</strong> 最左边记录某时刻的状态，中间写刚发生了什么，最右边写还没回来的原件。最右边写“没有”表示这六件都已回到洗碗机，不再需要找。</p>
 <table>
 <thead>
 <tr>
@@ -859,10 +788,10 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </tr>
 </tbody>
 </table>
-<p><strong>以砧板为例</strong>　从洗碗机拿到台面后，它进入待找清单。放回完成后就删去。<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-adjust-board~499">08:19 的再次挪动</a>全程在机内，清单不变。<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-jug~397">约 06:40 放入的奶锅</a>从灶台过来，不属于这六件。</p>
-<p><strong>时间的读法</strong>　表中向外取整到整秒，方便定位。实际按动作结束时间更新。最后三件动作有重叠，刨丝器约 08:32.7 放好，大碗约 08:36.0 放好，咖啡壶约 08:42.7 放好。因此 08:43 清单为空。</p></details></section><section id="movie" class="slide" hidden><div class="kicker">06　逐段核对　·　HD-EPIC 实拍选段</div><h1>两只碗、砧板和最后三件物品分批归位</h1><p>从 07:30 的六件开始。点任意一段进入播放器，左下角是原片时间。蓝绿色提示随进度更新。</p><img class="hero" alt="白碗、白色绿边砧板、黑柄咖啡壶" src="kitchen.jpg"><div class="tabs"><a class="cue" href="#v-return-bowls~451">① 两只碗 · 6 → 4</a><a class="cue" href="#v-return-board~488">② 绿边砧板 · 4 → 3</a><a class="cue" href="#v-return-jug~507">③ 最后三件 · 3 → 0</a></div><div class="call "><b>只认同一件，按放回完成的时刻更新。</b><div>小碗和白碗分别核对，砧板在机器里挪动不用再划一次。最后三件动作有重叠，按完成顺序是刨丝器、大碗、咖啡壶。</div></div><div class="row"><a class="cue" href="#v-adjust-board~499">检查机内调整</a><button id="return">返回清单</button></div></section><section id="research" class="slide" hidden><div class="kicker">07　研究定位　·　2026.12.14</div><h1>固定取放次数，单独检验程序能否认出原件</h1>
-<div class="flex"><div class="panel"><h2>已有研究追踪指定物品</h2><p>OmniST 是拆装跟踪基准，Atlas 是方法。RePin 是基准，从一次使用记录出发，查特定物品及其最新位置。</p><b>完整跟踪后查表也可能解出这道题。</b></div><div class="panel"><h2>本任务由系统列出原件清单</h2><p>给出设备与时间，让程序自己找全原件并附上证据。某次配对被推翻，只更新受影响的物品。</p><b>允许空清单，也允许单件待核实。</b></div></div>
-<p>借鉴 DeepImageSearch 对历史上下文的利用，也借鉴 VHop 的多步检索。让工具先找取出，再查归还，有疑点才回看。现有复查只纠正了耳机一例。</p><div class="call "><b>下一轮让次数、路线、位置尽可能一样，只改变放回的是哪一件。</b><div>在相同查看预算下，对比按需检索与完整跟踪后查表。测清单、证据、两种误报和查看帧数。现有小样本仍可凭取放次数猜中多数题。</div></div><details><summary>论文全名、链接、方法与基准对照（11 篇）</summary><p>数据集提供录像和标注。评测基准还规定怎么出题、什么算答对。方法是用来解题的程序或模型。点击英文论文名可打开原文页面。</p>
+<p><strong>以砧板为例</strong>　砧板从洗碗机拿到台面后，就成为要找回的原件。放回完成后才从名单里删去。<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-adjust-board~499">08:19 的再次挪动</a>全程在机内，名单不变。<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-jug~397">约 06:40 放入的奶锅</a>从灶台过来，不属于这六件。</p>
+<p><strong>时间的读法</strong>　表中向外取整到整秒，方便定位。实际按动作结束时间更新。最后三件动作有重叠，刨丝器约 08:32.7 放好，大碗约 08:36.0 放好，咖啡壶约 08:42.7 放好。因此 08:43 没有要找的原件。</p></details></section><section id="movie" class="slide" hidden><div class="kicker">06　逐段核对　·　HD-EPIC 实拍选段</div><h1>两只碗、砧板和最后三件物品分批归位</h1><p>从 07:30 的六件开始。点任意一段进入播放器，左下角是原片时间。蓝绿色提示随进度更新。</p><img class="hero" alt="白碗、白色绿边砧板、黑柄咖啡壶" src="kitchen.jpg"><div class="tabs"><a class="cue" href="#v-return-bowls~451">① 两只碗 · 6 → 4</a><a class="cue" href="#v-return-board~488">② 绿边砧板 · 4 → 3</a><a class="cue" href="#v-return-jug~507">③ 最后三件 · 3 → 0</a></div><div class="call "><b>只认同一件，按放回完成的时刻更新。</b><div>小碗和白碗分别核对，砧板在机器里挪动不用再划一次。最后三件动作有重叠，按完成顺序是刨丝器、大碗、咖啡壶。</div></div><div class="row"><a class="cue" href="#v-adjust-board~499">检查机内调整</a><button id="return">返回待找名单</button></div></section><section id="research" class="slide" hidden><div class="kicker">07　研究定位　·　2026.12.14</div><h1>固定取放次数，单独检验程序能否认出原件</h1>
+<div class="flex"><div class="panel"><h2>已有研究追踪指定物品</h2><p>OmniST 是拆装跟踪基准，Atlas 是方法。RePin 是基准，从一次使用记录出发，查特定物品及其最新位置。</p><b>完整跟踪后查表也可能解出这道题。</b></div><div class="panel"><h2>本任务由系统列出原件待找名单</h2><p>给出设备与时间，让程序自己找全原件并附上证据。某次配对被推翻，只更新受影响的物品。</p><b>允许空待找名单，也允许单件待核实。</b></div></div>
+<p>借鉴 DeepImageSearch 对历史上下文的利用，也借鉴 VHop 的多步检索。让工具先找取出，再查归还，有疑点才回看。现有复查只纠正了耳机一例。</p><div class="call "><b>下一轮让次数、路线、位置尽可能一样，只改变放回的是哪一件。</b><div>在相同查看预算下，对比按需检索与完整跟踪后查表。测待找名单、证据、两种误报和查看帧数。现有小样本仍可凭取放次数猜中多数题。</div></div><details><summary>论文全名、链接、方法与基准对照（11 篇）</summary><p>数据集提供录像及其原有标注。评测基准还规定题目、标准答案和计分办法。方法是解题的程序或模型。同一研究可以发布数据集和基准，也可以提出一种方法。点击论文名可打开原文页面。</p>
 <table>
 <thead>
 <tr>
@@ -929,8 +858,8 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </tr>
 </tbody>
 </table>
-<p><strong>数据与素材来源</strong>　<a href="https://assembly-101.github.io/">Assembly101</a> · <a href="https://huggingface.co/datasets/ch3ryllam/OmniST">OmniST 拆装录像与标注</a> · <a href="https://github.com/hd-epic/hd-epic-annotations/tree/9a47a428a90d83a2fd5d87356afe97bef5649989/scene-and-object-movements">HD-EPIC 移动记录</a> · <a href="https://github.com/RUC-NLPIR/DeepImageSearch/tree/main/DISBench">DISBench</a></p>
-<p>小车来自 Assembly101 双机位样片。换胎序列为 0KDMdYww4VE，耳机替换序列为 swap_earbuds。OmniST 演示视频静音并按帧号定位，从 0 开始计数。取放框和中文清单是讲解标记。<a href="https://hd-epic.github.io/site/">HD-EPIC 团队</a> 的厨房录像按 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> 用于非商业研究展示，已节选、缩小、降帧并静音。</p></details><details><summary>实测结果、逻辑模拟与尚未验证的部分</summary><h3>木砧板先到台面，最后一次记录在水槽</h3>
+<p><strong>数据与素材来源</strong>　<a href="https://assembly-101.github.io/">Assembly101（小车）</a> · <a href="https://huggingface.co/datasets/ch3ryllam/OmniST">OmniST（16 道拆装题和换胎录像）</a> · <a href="https://github.com/hd-epic/hd-epic-annotations/tree/9a47a428a90d83a2fd5d87356afe97bef5649989/scene-and-object-movements">HD-EPIC（厨房物品移动录像）</a> · <a href="https://github.com/RUC-NLPIR/DeepImageSearch/tree/main/DISBench">DeepImageSearch 的 DISBench（检索任务参考）</a></p>
+<p>小车来自 Assembly101 双机位录像。换胎序列为 0KDMdYww4VE，耳机题来自 swap_earbuds。OmniST 视频已静音，播放器按帧号定位，从 0 开始计数。图片里的橙蓝框和中文提示是汇报中添加的讲解标记，不是数据集作者标注。<a href="https://hd-epic.github.io/site/">HD-EPIC 团队</a> 的厨房录像按 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> 用于非商业研究展示，已节选、缩小、降帧并静音。</p></details><details><summary>实测结果、逻辑模拟与尚未验证的部分</summary><h3>木砧板先到台面，最后一次记录在水槽</h3>
 <p><img alt="另一间厨房 P06 的三个时刻。先追木板甲，再排除蓝板乙" src="boards.jpg" /></p>
 <table>
 <thead>
@@ -965,7 +894,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <tr>
 <th>检查</th>
 <th>实际结果</th>
-<th>能说明什么</th>
+<th>这个结果实际说明什么</th>
 </tr>
 </thead>
 <tbody>
@@ -986,16 +915,16 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </tr>
 <tr>
 <td>另取 50 道厨房题</td>
-<td>已知类别、时间和地点后，只凭地点衔接最近的移动，清单对了 50 题，连最后移动片段也对的有 46 题</td>
-<td>这批题没有空清单，地点提示太强。需要增加原件和替换件经过相同地点的题</td>
+<td>已知类别、时间和地点后，只凭地点衔接最近的移动，50 题的待找原件名单都对，连最后移动片段也给对的有 46 题</td>
+<td>这批题没有“没有待找原件”的情况，地点提示又很强，不能说明系统认出了原物。需要增加原件和替换件经过相同地点的题</td>
 </tr>
 </tbody>
 </table>
-<p><strong>研究区别</strong>　已有工作能追踪零件、按使用经历找物品、跨录像关联身份。这里从一台设备出发，由系统确定要找哪些原件和几段证据，再按后续归还情况更新答案。截至 2026 年 12 月 14 日的文献核对尚未确认完全相同的组合评测，检索覆盖有限。下一步与全程跟踪后查询记录的方法作同条件比较。</p></details></section><footer><button id="prev">← 上一步</button><span>左右方向键切换　·　展开图文下方的说明查看细节</span><button id="next">下一步 →</button></footer></div><div id="notion" hidden><div class="copybox">
+<p><strong>研究区别</strong>　已有工作能追踪零件、按使用经历找物品、跨录像关联身份。这里从一台设备出发，由系统指出未归还的原件，并返回能证明这一判断的录像。新动作发生后，系统还要更新结果。截至 2026 年 12 月 14 日的文献核对中尚未确认有完全相同的组合评测，但这不等于已经证明无人做过。下一步与全程跟踪后查询记录的方法作同条件比较。</p></details></section><footer><button id="prev">← 上一步</button><span>左右方向键切换　·　展开图文下方的说明查看细节</span><button id="next">下一步 →</button></footer></div><div id="notion" hidden><div class="copybox">
 <div class="actions"><button id="copy">复制整份到 Notion</button><button id="short">只复制汇报正文</button><button id="embed">复制嵌入网址</button><a href="notion.zip" download>下载图文导入包</a><a href="offline.zip" download>下载离线演示包</a></div>
 <div>在空白 Notion 页面粘贴正文。视频已随演示包提供，断网请先完整解压，打开 index.html。要在原页操作按钮，再输入 /embed，粘贴嵌入网址。若图片未随粘贴保留，在 Notion 的「设置 → 导入 → ZIP」选择上方图文包。</div>
 <div id="notice" role="status"></div></div><article id="text"><h1>未归位原件检索｜从视频里找出还没放回的原物</h1>
-<p><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/">播放组会演示</a>　<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#cases">查看 16 道实拍题</a>　<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#kitchen">逐件回放洗碗机清单</a>　<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/offline.zip">下载离线演示包</a></p>
+<p><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/">播放组会演示</a>　<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#cases">查看 16 道实拍题</a>　<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#kitchen">逐件回放洗碗机待找名单</a>　<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/offline.zip">下载离线演示包</a></p>
 <h2>01　从追踪一只车轮，到找全拆下后没装回的原件</h2>
 <p>上次我们给出一只已经拆下来的玩具车轮，往前查它原来装在哪里。</p>
 <p><img alt="Assembly101 同一次录制的两个视角。左图为查询轮，右图为四个候选" src="toy.jpg" /></p>
@@ -1025,111 +954,109 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </tbody>
 </table>
 <p><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-wheel~295">暂停在第 295 帧</a>。换胎很正常，但旧轮要送检，仍得找出 A。按编号借还的仪器也有同样的需求。</p>
-<h2>03　输入指定设备和时间，输出未归位原件及其视频证据</h2>
-<p><strong>输入</strong>　给一段录像，圈定设备或提供参考图，配一句请求。“清点这块手表从开始到第 229 帧，列出拆下后还没装回的原件。”</p>
-<p><img alt="手表第 229 帧。左上角两截深色带仍在桌上，手里拿着新装了浅色带的手表" src="watch-end.jpg" /></p>
-<p><strong>输出</strong>　<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~229">暂停看第 229 帧</a>，两截深色原表带都在桌上。系统应列出这两件，附上各自的拆下片段。若后来又移动过，还要附上最后一次移动的片段和地点。全回就交空清单，看不清的单列为待核实。</p>
-<p><strong>归位规则</strong>　同一件回到原设备，才划掉它的取出片段。视频里的一帧就是一张画面，帧号用来精确定位。</p>
-<h2>04　验证一｜回看桌面，纠正了耳机已经归还的误判</h2>
-<p><img alt="先看第 85 帧桌上的 A，再看第 110 帧同一画面中手里的 B 和桌上的 A" src="ear.jpg" /></p>
-<p>只比耳机小图，程序把放入的 B 当成取出的 A，报了空清单。<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~85">第 85 帧</a>先记住桌面右侧的 A。<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~110">第 110 帧</a>再看右侧，A 还在，手里却另有一只 B。两只同时出现，原来的配对就错了。</p>
-<p>程序撤销这次配对，重新列出 A，返回<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~50">第 50–74 帧的取出片段</a>。若桌面被遮住，这条证据就不够，仍需核实。</p>
-<h2>05　验证二｜16 段实拍录像中，外观匹配加复查答对了 9 题</h2>
-<p>从 <strong>OmniST 拆装数据集</strong> 选出 16 段实拍，每段只查一台设备。<strong>要找的是还没归位的原件当初被取出的那几段录像。</strong></p>
-<p><img alt="三道真实题。橙框看取出，蓝框看装入。手表两件未回，耳机全部放回，卷笔刀只差圆环" src="examples.jpg" /></p>
-<p>从左往右看，橙框是取出，蓝框是装入。同一行编号相同才是同一件。图下分列动作范围和截图帧号。</p>
+<h2>03　任务答案怎么读：还要找回哪些原件</h2>
+<p>本文中说的“清单”就是“待找原件名单”。它不是设备的全部零件，也不是视频里出现过的所有东西，只列一件事：<strong>在用户指定的设备和截止时刻，哪些原来的零件已经拿出来、但同一件还没有回到这台设备。</strong> 一件、多件都可能在名单里，也可能一件都没有。名单里的每一项代表一件原物，并附上它被拿出来时的录像，方便人找到它。</p>
+<p><img alt="手表第 229 帧。桌上两截深色表带还没装回，手中是换了浅色表带的手表" src="watch-end.jpg" /></p>
+<p>例如<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~229">暂停在手表第 229 帧</a>，两截深色原表带还在桌上，因此要返回<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~17">第一截表带拆下的录像</a>和<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~90">第二截表带拆下的录像</a>。这两段视频就是系统找到两截原表带后给出的证据。</p>
+<p><strong>“清单为空”或“没有待找原件”</strong>表示题目里要查的原件都已经回到指定设备，所以不需要再找，也没有拆卸片段要返回。这不是录像为空、没有画面或程序没作答，而是一个明确结论。比如<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case02">第 02 题：两只原耳机都已回到盒子</a>。</p>
+<p><strong>归还的判断</strong>只有同一件零件回到指定设备，才算归还。外形一样的新零件不能抵消旧零件。</p>
+<p><strong>完整任务的输入和输出</strong>　输入是一段录像、要检查的设备和清点的起止时刻。输出是还没回去的原件名单；名单每一项附有“原件被拿出的录像”和“它最后一次被看到移动的录像”，让人既知道要找谁，也知道从哪段录像开始找。当前 16 题的先导实验范围更窄：录像里的取出和装入动作、小图已经整理好，程序只判断哪些取出物还没回去，并返回对应的取出片段。它没有从整段长录像里自动找动作，也没有完整评估最后去向；这些仍是后续要做的部分。</p>
+<h2>04　两只耳机长得像，装回去的也可能是另一只</h2>
+<p><img alt="第 85 帧，橙框原耳机 A 在桌面；第 110 帧，蓝框另一只耳机 B 在手里" src="ear.jpg" /></p>
+<p><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~85">第 85 帧先看 A</a>，这是原来从盒里取出的耳机。到<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~110">第 110 帧再看桌面和手</a>，桌上的 A 仍在，手里的 B 正准备放进盒子。</p>
+<p>只比外观时，程序错把 B 当成 A，于是回答“没有还没放回的原件”，漏掉了 A 的拆卸录像。回看桌面，看到 A 仍在，才能纠正这个判断。正确答案要返回<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~50">A 被取出的视频</a>。如果桌面被遮挡，正确做法是说“证据不够，暂时无法判断”。</p>
+<h2>05　用 16 段实拍录像比较三种找原件办法</h2>
+<p>16 道题来自 OmniST 的真实拆装录像。画面里有人拆卸、装配或替换手表、耳机、卷笔刀等物品。每题指定一台设备和一个暂停时刻，要求返回仍未回到设备的原件被拿出时的录像。16 题里有 10 题确实还有原件没回来，另 6 题核对的原件都已经回来。</p>
+<p><img alt="三个真实例子。橙框表示拆下物品，蓝框表示装入物品" src="examples.jpg" /></p>
+<p>每行从左向右看。橙框对应拆下，蓝框对应装入。同一录像中的编号相同，作者标注的是同一件。题图下方分别写“动作帧”和“图帧”。“动作帧”是动作实际发生的时间范围，“图帧”是从录像中挑出的一张画面，方便看清物品。</p>
+<p>这轮交给程序的是整理好的取出、装入动作和物品小图。程序只挑出仍需寻找的取出片段。作者标注的物体编号只用来核对答案，程序看不到。因此这轮测的是“给了动作和图片后，能不能认出是不是同一件”，还不是从头读完整视频的全自动系统。</p>
+<p><strong>为什么选这三种办法？</strong> 任务里容易取得的线索有三类：动作先后、物品外观、物品原来所在的位置。我们把它们做成三种简单对照，便于逐项看线索是否有帮助。这些对照是本研究为先导实验自己定义的，不是 OmniST 官方指定的方法，也不是领域最强模型。以后还要和完整视频跟踪等更强方法比较。</p>
 <ul>
-<li><strong><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case12">手表，返回两段</a></strong>　先拆下两截深色表带，装上两截浅色带。停在<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~229">第 229 帧</a>，应找回<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~17">第 17–37 帧</a>和<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~90">第 90–96 帧</a>。只找到一截也算错。</li>
-<li><strong><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case02">耳机盒，返回空清单</a></strong>　同样取出两件、放入两件，但<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~156">这次两只原耳机都回盒</a>，所以答案是空清单。</li>
-<li><strong><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case04">卷笔刀，只返回一段</a></strong>　拆下圆环和碎屑盒，只装回碎屑盒。应只返回<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case04~12">圆环被取下的第 12–28 帧</a>。连碎屑盒一起报就多了一件。</li>
+<li><strong>只看取出和放入的先后</strong>　每看到一次装入，就把最早拿出来的原件当作已回来，从待找名单里删掉，不看两件是不是同一件。比如 A 先取出、B 后取出，后来放进去的是 B，这个办法仍会先删 A。它检查只靠先后顺序猜身份会不会出错。</li>
+<li><strong>只比物品外观</strong>　每次看到装入，就用已经训练好的 CLIP 图片模型比较装入物和还没配对的取出物小图，把最像的那件配起来。相似度没达到门槛就不算归还。本轮用现成模型，没有训练它；相似度只表示外观接近，不代表身份相同。</li>
+<li><strong>比外观后再看原位置</strong>　先按外观配对，再回看原件被拿出的位置。如果装入之后仍能看到原件，就取消这次配对，把原件留在待找名单里。这是检查原位置能不能揭穿同款替换。当前只做局部图片核对，在遮挡、镜头移动或背景变化时可能失败。</li>
 </ul>
-<p><strong>计分方式</strong>　每题看到指定设备最后一次装入完成为止。先把取放动作和物品小图交给程序，只测它能否选对取出片段。对照作者编号，不多不少才得 1 分。16 题中，10 题有原件未回，6 题已经全回。</p>
-<p>四行分别代表四种做法。第一种装入一件就划掉最早取出的一件。第二种比外观，第三种再回看原位置，第四种只根据取放次数猜答案。</p>
 <table>
 <thead>
 <tr>
-<th>判断办法（每行 16 题）</th>
-<th>清单全对</th>
-<th>没放全却报齐</th>
-<th>已放全却报缺</th>
-<th>发现缺件但选错</th>
+<th>比较办法</th>
+<th style="text-align: right;">16 题中答案完全正确</th>
+<th style="text-align: right;">还有原件没回来，却回答“没有待找原件”</th>
+<th style="text-align: right;">原件都回来了，却还让人去找</th>
+<th style="text-align: right;">只找对一部分，仍有漏报或多报</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>6</td>
-<td>9</td>
-<td>0</td>
-<td>1</td>
+<td>按取出先后配对</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
 </tr>
 <tr>
-<td>只比外观</td>
-<td>8</td>
-<td>1</td>
-<td>5</td>
-<td>2</td>
+<td>只比物品外观</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
-<td>9</td>
-<td>0</td>
-<td>5</td>
-<td>2</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>13</td>
-<td>2</td>
-<td>0</td>
-<td>1</td>
+<td>外观配对后回看原位置</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
 </tr>
 </tbody>
 </table>
-<p><strong>看“外观＋复查原位”这一行</strong>　9 题全对。没有一次漏掉整份清单。5 题早已全回，程序还让人去找。另 2 题选错了，<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case04">卷笔刀多报了碎屑盒</a>，<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case09">积木人偶漏报了头部</a>。合计 16 题。</p>
-<p><strong>结论</strong>　回看原位置只多答对了换耳机这 1 题。只按次数猜也能对 13 题，因为这批录像里，取出一件又装入一件的 7 题恰好全是换件。</p>
-<p><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#cases">逐题查看 16 段实拍、答案和程序选择</a>　<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#results">切换四种判断办法查看错题</a></p>
-<h2>06　验证三｜洗碗机里的原物陆续放回，待找清单从 6 件减到 0 件</h2>
-<p>另用 HD-EPIC 厨房录像的移动标注出题。从 05:32 开始，拿出一件就记下，放回同一件才划掉。来自灶台的奶锅不抵数。</p>
-<p><img alt="白碗回到碗架，右手拿着白色绿边砧板，黑柄咖啡壶放回下层" src="kitchen.jpg" /></p>
-<p><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-bowls~451">07:31 看两只碗</a>，<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-board~488">08:08 看右手的绿边砧板</a>，<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-jug~507">08:27 看最后三件</a>。每件以放回动作结束的时刻为准。</p>
+<p><strong>读表方法</strong>　每行都是 16 道题，每道题只算一种结果，所以四列数字相加是 16。比如最后一行“9、0、5、2”表示：9 题所有该找的片段都找对了；10 道真实未齐题里没有一题被误判为“都回来了”；6 道真实已齐题里有 5 题仍被错误地要求找东西；另外 2 题只找到一部分，或多报了物品。这里“答案完全正确”指该返回的取出片段一个不少，不该返回的一个没有。</p>
+<p>本批 16 题中，原位置复查只把耳机替换这一题从错改对。它在耳机错例被发现后才加进来，也在这 16 题上选择了图片相似度门槛。因此这里的成绩只是先导观察，不能说明它已经在新录像上稳定有效。</p>
+<p><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#cases">逐题看 16 段实拍、标准答案和程序的实际选择</a>　<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#results">用不同例子查看这三种办法的错误</a></p>
+<h2>06　洗碗机录像中，六件原物分批放回</h2>
+<p>这段厨房录像单独演示“待找原件名单”会怎样随时间变化。从 05:32 开始，只核对<strong>从洗碗机拿出的六件原物</strong>。每拿出一件，就把它记为还要找；只有同一件回到洗碗机，才把它从待找名单中删去。</p>
+<p><img alt="HD-EPIC 实拍：白碗放回，右手拿白色绿边砧板，黑柄咖啡壶进入下层" src="kitchen.jpg" /></p>
+<p>依次看<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-bowls~451">07:31 两只碗放回</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-board~488">08:08 砧板放回</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-jug~507">08:27 最后三件归位</a>。下面的表里，“还没回到洗碗机的原物”就是当时还要找的东西。</p>
 <table>
 <thead>
 <tr>
-<th>清点时刻</th>
-<th>本次变化</th>
-<th>还没放回的原物</th>
+<th>暂停时刻</th>
+<th>刚才发生的事</th>
+<th>还没回到洗碗机的原物</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>07:30</td>
-<td>取出 6 件</td>
+<td>从洗碗机拿出 6 件</td>
 <td>白碗、刨丝器、大碗、咖啡壶、小碗、砧板</td>
 </tr>
 <tr>
 <td>07:37</td>
-<td>放回白碗、小碗，剩 4 件</td>
+<td>白碗、小碗回到机器，剩 4 件</td>
 <td>刨丝器、大碗、咖啡壶、砧板</td>
 </tr>
 <tr>
 <td>08:26</td>
-<td>砧板放回，剩 3 件</td>
+<td>原砧板回到机器，剩 3 件</td>
 <td>刨丝器、大碗、咖啡壶</td>
 </tr>
 <tr>
 <td>08:43</td>
-<td>其余 3 件放回</td>
-<td>无，清单为空</td>
+<td>刨丝器、大碗和咖啡壶也回到机器</td>
+<td>没有；六件原物都已放回</td>
 </tr>
 </tbody>
 </table>
-<p><img alt="按真实移动标注绘制的四次清点。橙色仍在外，绿色已归位" src="checklist.gif" /></p>
-<p>07:30 应返回<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-board~413">取出砧板的画面</a>。08:26 砧板已放回，同一段就要退出检索结果。</p>
-<h2>07　下一步｜固定取放次数，单独检验程序能否认出原件</h2>
+<p><img alt="四个时刻的待找原件名单。橙色表示还没回到洗碗机，绿色表示已经回去" src="checklist.gif" /></p>
+<p>奶锅是从灶台拿进来的，不是从这台洗碗机拿出去的六件之一，所以不能用它抵消其中任何一件。砧板在洗碗机里面挪位置也不代表它又被拿出或放回。</p>
+<p>对照<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-board~413">07:30 的砧板拆卸片段</a>和<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-jug~506">08:26 的清点时刻</a>。07:30 砧板尚未归还，搜索结果应包含它被拿出的录像。到 08:26，它已回到洗碗机，搜索结果应删去这段。这说明同一段视频在不同截止时刻，正确答案可能改变。</p>
+<p>这项厨房演示根据 HD-EPIC 已有的物品移动标注整理。它不属于 OmniST 的 16 道实验题，也没有拿来算上面的 9/16。</p>
+<h2>07　下一步｜让取放次数相同，只改变放回的是哪一件</h2>
 <p>借鉴 <a href="https://arxiv.org/abs/2602.10809">DeepImageSearch</a> 用前后画面判断相关性，借鉴 <a href="https://arxiv.org/abs/2609.38743">VHop</a> 分步检索。下一组录像尽量保持次数、路线和位置相同，只改变放回的是原件还是同款替代品。比较按需检索与全程跟踪的准确率和查看帧数。</p>
 <h2>备查一｜洗碗机里六件原物的取出、去向和归还时间</h2>
 <p>原片编号 P03-20240216-205923，全长约 24 分 23 秒。下面只看从 05:32 到 08:43 的清点。每行从左往右读，点时间可看相应动作。台面编号用于区分厨房里的不同位置。</p>
+<p><strong>一张简单表格的例子。</strong> 最左边记录某时刻的状态，中间写刚发生了什么，最右边写还没回来的原件。最右边写“没有”表示这六件都已回到洗碗机，不再需要找。</p>
 <table>
 <thead>
 <tr>
@@ -1178,14 +1105,45 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </tr>
 </tbody>
 </table>
-<p><strong>以砧板为例</strong>　从洗碗机拿到台面后，它进入待找清单。放回完成后就删去。<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-adjust-board~499">08:19 的再次挪动</a>全程在机内，清单不变。<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-jug~397">约 06:40 放入的奶锅</a>从灶台过来，不属于这六件。</p>
-<p><strong>时间的读法</strong>　表中向外取整到整秒，方便定位。实际按动作结束时间更新。最后三件动作有重叠，刨丝器约 08:32.7 放好，大碗约 08:36.0 放好，咖啡壶约 08:42.7 放好。因此 08:43 清单为空。</p>
-<h2>备查二｜16 道实拍题的标准答案和错题说明</h2>
-<h3>从原录像到一道检索题</h3>
-<p>从先前抽取的 18 段 OmniST 拆装录像中，沿用这次评分的 16 段。每段只指定一台设备或一个容器，只核对选定的一组部件。换胎、玩具车和厨房录像单独讲解，换耳机计入第 03 题。</p>
-<p>以<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case12">第 12 题手表</a>为例。程序拿到四个动作的起止帧、取出或装入的方向，以及对应的物品小图。前两段拆下表带，是可返回的候选。后两段装上表带，用来核对原件是否回来。到第 229 帧结算一次。原表带编号为 3、4，装入的是 2、1，所以前两段都该返回。作者编号用来评分，程序匹配时看不到。</p>
-<h3>逐题查看取出、装回和答案</h3>
-<p>点题名看带框实拍图，点物品名回放对应动作。编号只在同一段录像内有效。最后一列只列需要找出的片段。空清单表示本题核对的原件都已归位。</p>
+<p><strong>以砧板为例</strong>　砧板从洗碗机拿到台面后，就成为要找回的原件。放回完成后才从名单里删去。<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-adjust-board~499">08:19 的再次挪动</a>全程在机内，名单不变。<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-jug~397">约 06:40 放入的奶锅</a>从灶台过来，不属于这六件。</p>
+<p><strong>时间的读法</strong>　表中向外取整到整秒，方便定位。实际按动作结束时间更新。最后三件动作有重叠，刨丝器约 08:32.7 放好，大碗约 08:36.0 放好，咖啡壶约 08:42.7 放好。因此 08:43 没有要找的原件。</p>
+<h2>备查二｜16 道题的正确答案和计分方法</h2>
+<h3>题目如何从录像中构造？</h3>
+<p>从 OmniST 先前选出的录像中，抽出 16 段。每段只指定一个设备，再核对事先选定的部件。例如<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case12">第 12 题手表</a>拆下两截深色表带，换上浅色表带，暂停在第 229 帧时原表带还留在桌上。正确答案是两截原表带对应的两段拆卸视频。</p>
+<p>程序收到各个取出和装入动作的时间及小图，并选择尚未归还的取出片段。作者的物体编号只用来制作正确答案和评分，程序看不到。</p>
+<h3>每题的实拍图应该怎么读？</h3>
+<table>
+<thead>
+<tr>
+<th>图上标记</th>
+<th>代表什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>橙色框</td>
+<td>从指定设备拆下或拿出的物品</td>
+</tr>
+<tr>
+<td>蓝色框</td>
+<td>后来装入设备的物品</td>
+</tr>
+<tr>
+<td>动作帧</td>
+<td>动作实际发生的起止范围</td>
+</tr>
+<tr>
+<td>图帧</td>
+<td>为了看清物品，额外选出的一张录像画面</td>
+</tr>
+<tr>
+<td>物体编号</td>
+<td>同一段录像中作者标注的物品身份。编号相同才是同一件，只用于核对答案</td>
+</tr>
+</tbody>
+</table>
+<p>图帧可能拍在动作进行中，动作帧才代表整段动作时间。点击题名看标框图，点击物品名称播放取出或装入动作。</p>
+<h3>16 道题的正确答案</h3>
 <table>
 <thead>
 <tr>
@@ -1206,7 +1164,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case02">02 耳机盒甲</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~48">耳机甲 4号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~93">耳机乙 3号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~156">耳机甲 4号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~183">耳机乙 3号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 <tr>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case03">03 换耳机</a></td>
@@ -1224,7 +1182,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case05">05 摇摇杯</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~11">吸管 3号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~47">杯盖 4号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~136">杯盖 4号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~196">吸管 3号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 <tr>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case06">06 蓝色记号笔</a></td>
@@ -1242,7 +1200,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case08">08 耳机盒乙</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~38">耳机甲 3号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~72">耳机乙 4号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~136">耳机乙 4号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~171">耳机甲 3号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 <tr>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case09">09 积木人偶</a></td>
@@ -1254,7 +1212,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case10">10 蛋白粉罐</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~8">罐盖 3号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~63">量勺 4号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~188">量勺 4号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~216">罐盖 3号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 <tr>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case11">11 手机</a></td>
@@ -1278,7 +1236,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case14">14 耳机盒丙</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~72">左耳机 2号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~133">右耳机 1号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~188">右耳机 1号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~241">左耳机 2号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 <tr>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case15">15 黑笔</a></td>
@@ -1290,179 +1248,156 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case16">16 遥控器</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~20">电池盖 2号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~63">电池 1号</a></td>
 <td><a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~136">电池 1号</a>、<a href="https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~178">电池盖 2号</a></td>
-<td>空清单</td>
+<td>无待找原件（指定部件都已回到设备；不返回取出片段）</td>
 </tr>
 </tbody>
 </table>
-<h3>每道题只记在下面一栏</h3>
+<p>“没有待找原件”表示这道题里核对的部件全部回到指定设备，所以不返回拆卸视频。该返回的取出录像一个不少、不该返回的一个没有，才算答对。</p>
+<h3>四种计分结果分别是什么意思</h3>
 <table>
 <thead>
 <tr>
-<th>成绩表里的列名</th>
-<th>对照标准答案</th>
-<th>真实例子</th>
+<th>结果名称</th>
+<th>具体意思</th>
+<th>实例</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>清单全对</td>
-<td>不多一件，也不少一件</td>
-<td>第 12 题，外观加复查找到了两截原表带</td>
+<td>完全正确</td>
+<td>该找的拆卸录像都找到了，多余的录像一段也没有。</td>
+<td>手表题必须返回两截深色原表带的拆卸录像。</td>
 </tr>
 <tr>
-<td>没放全却报齐</td>
-<td>有原件没回，却报全回</td>
-<td>第 03 题，只看外观把另一只耳机当成原耳机</td>
+<td>漏掉所有还没回来的原件</td>
+<td>录像里有原件没回来，程序却回答“没有东西要找”，一个拆卸片段也没给。</td>
+<td>换耳机题里，桌上的原耳机 A 仍在，程序却把手里的 B 当成 A 已经回来。</td>
 </tr>
 <tr>
-<td>已放全却报缺</td>
-<td>原件全回了，却还报有东西没回</td>
-<td>第 02 题，两只都已放回，外观加复查仍列两只</td>
+<td>东西已经回来，程序还叫人去找</td>
+<td>指定原件都回到设备了，程序仍返回拆卸录像，造成白找。</td>
+<td>耳机盒甲的两只原耳机都回盒了，程序却仍报有耳机缺失。</td>
 </tr>
 <tr>
-<td>发现缺件但选错</td>
-<td>确实有原件没回，但多选、少选或选错了</td>
-<td>第 04 题多选碎屑盒，第 09 题少选头部</td>
+<td>找对一部分，但还有多报或漏报</td>
+<td>有些拆卸录像选对了，但还漏掉一件或多报一件。</td>
+<td>卷笔刀题正确答案只有圆环，程序还把已经装回的碎屑盒也报出来。</td>
 </tr>
 </tbody>
 </table>
-<h3>同一批题，改变判断办法后的成绩</h3>
+<p>每题只会计入其中一种结果。以两件原表带为例，如果程序只返回一段拆卸视频，就叫“找对一部分但仍有漏报”：一段找对了，另一段还没找出来。</p>
+<h3>三种参照办法分别在检查什么？</h3>
+<p>“对照办法”就是给同一道题用的简单参照做法，像先用几把简单尺子量一遍，方便看新线索有没有帮助。这里依次检查动作先后、物品外观和原处现场：</p>
 <table>
 <thead>
 <tr>
-<th>判断办法（每行 16 题）</th>
-<th>清单全对</th>
-<th>没放全却报齐</th>
-<th>已放全却报缺</th>
-<th>发现缺件但选错</th>
+<th>对照办法</th>
+<th>每题具体怎么做</th>
+<th>想检查什么</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>6</td>
-<td>9</td>
-<td>0</td>
-<td>1</td>
+<td>只看取出和放入的先后</td>
+<td>按时间排好取出的原件。每出现一次装入，就把最早取出的那件当成已经回来并删掉，不看装入的是否真是同一件。比如 A 先取出、B 后取出，后来放入 B，这个办法仍先删掉 A。</td>
+<td>只用“先拿的先回来”能不能认对原件？</td>
 </tr>
 <tr>
-<td>只比外观</td>
-<td>8</td>
-<td>1</td>
-<td>5</td>
-<td>2</td>
+<td>只比物品外观</td>
+<td>用预训练的 CLIP 图片模型比较取出物和装入物的小图。对每次装入，挑目前未配对的取出物里最像的一件；相似度达到门槛才认作同一件。</td>
+<td>看起来相像，能不能说明就是同一件？</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
-<td>9</td>
-<td>0</td>
-<td>5</td>
-<td>2</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>13</td>
-<td>2</td>
-<td>0</td>
-<td>1</td>
-</tr>
-<tr>
-<td>所有原件都没回</td>
-<td>9</td>
-<td>0</td>
-<td>6</td>
-<td>1</td>
-</tr>
-<tr>
-<td>所有原件都已回</td>
-<td>6</td>
-<td>10</td>
-<td>0</td>
-<td>0</td>
-</tr>
-<tr>
-<td>只比位置</td>
-<td>7</td>
-<td>4</td>
-<td>3</td>
-<td>2</td>
-</tr>
-<tr>
-<td>只比颜色</td>
-<td>10</td>
-<td>1</td>
-<td>3</td>
-<td>2</td>
-</tr>
-<tr>
-<td>颜色＋复查原位</td>
-<td>11</td>
-<td>0</td>
-<td>3</td>
-<td>2</td>
-</tr>
-<tr>
-<td>位置＋复查原位</td>
-<td>7</td>
-<td>4</td>
-<td>3</td>
-<td>2</td>
+<td>比外观后再看原位置</td>
+<td>先用外观配对，再查看放入后原物取出位置附近的画面。如果还能看到原物，就取消这次配对。</td>
+<td>再看一眼原处，能不能发现放回的是同款替代品？</td>
 </tr>
 </tbody>
 </table>
-<p>每行是同一批 16 题，四种结果相加等于 16。第一列成绩越高越好，后三列分别记录三种错误。比如“所有原件都没回”也能对 9 题，却把 6 道已归位题全部报错。只看总分就会忽略这种差别。</p>
+<p>这三种办法是我们为先导实验自己定义和实现的简单对照，不是 OmniST 官方提供的方法名单，也不是领域最强模型。选择依据是它们分别代表了三类容易取得的线索，并且可以逐项比较。真正的强对照还要加入完整视频跟踪和近期视频模型。</p>
+<p><strong>具体怎么执行？</strong> 第一种只按时间删最早取出的原件，装入的小图和它的身份都不检查。第二种按每次装入的时间，在尚未配对的取出小图中选 CLIP 相似度最高的一张；分数没到门槛，就不算归还。门槛用其他录像上的标注试出来，目标录像本身不参加门槛选择。第三种在第二种的基础上，用灰度小图检查原位置周围 12 像素范围；找到相似度超过 0.80 的原物图块，就撤销对应的归还判断。本地位置检查是在看到耳机错例后才加进去的，容易受遮挡、镜头移动和背景相似影响，所以这些结果只能作探索。</p>
+<h3>三种主要办法在 16 道题里的结果</h3>
 <table>
 <thead>
 <tr>
-<th>办法</th>
-<th>程序实际做的事</th>
+<th>对照办法</th>
+<th style="text-align: right;">16 题答案完全正确</th>
+<th style="text-align: right;">10 道未齐题中错答“没有待找原件”</th>
+<th style="text-align: right;">6 道已齐题中仍报缺件</th>
+<th style="text-align: right;">16 题中只找对一部分</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td>按顺序划掉</td>
-<td>每放入一件，就划掉最早取出的那一件，不管它是谁。</td>
+<td>按取出先后配对</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">1</td>
 </tr>
 <tr>
-<td>只比外观</td>
-<td>CLIP 把局部图片转成数字，选最像且达到门槛的原物，判它已回。</td>
+<td>只比物品外观</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
 </tr>
 <tr>
-<td>外观＋复查原位</td>
-<td>先比外观。若原位置仍有相似图块，同时手里另有一件，就撤销这次归还匹配。</td>
-</tr>
-<tr>
-<td>只按次数猜</td>
-<td>只数取出和装入的次数。在其他 15 题中找次数相同的题，照最常见的答案选第几段。没有同类题就全选。</td>
-</tr>
-<tr>
-<td>所有原件都没回</td>
-<td>始终返回每件取出物，检验“从不报齐”是否有用。</td>
-</tr>
-<tr>
-<td>所有原件都已回</td>
-<td>始终返回空清单。</td>
-</tr>
-<tr>
-<td>只比位置</td>
-<td>比较取出与放入时物体框中心的距离，近的优先匹配。</td>
-</tr>
-<tr>
-<td>只比颜色</td>
-<td>比较物品小图中各种颜色所占的比例，颜色越像，越倾向于配成一对。</td>
-</tr>
-<tr>
-<td>颜色＋复查原位</td>
-<td>先比颜色，再用相同的原位核验排除错配。</td>
-</tr>
-<tr>
-<td>位置＋复查原位</td>
-<td>先比位置，再用相同的原位核验排除错配。</td>
+<td>外观配对后回看原位置</td>
+<td style="text-align: right;">9</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">2</td>
 </tr>
 </tbody>
 </table>
-<p><strong>只按次数猜中 13 题的原因</strong>　7 道一出一入全是换件，猜原件未回，答对 7 题。8 道两出两入中，6 道全回，猜都回来了，答对 6 题，错过换表带和换积木。剩下的卷笔刀题有两次取出、一次装回，猜两件都没回也错。这是看过样本后补做的检查，用来发现出题偏差。</p>
-<p><strong>耳机复查的做法</strong>　CLIP 把图片转成便于比较的数字。两只耳机小图的相似度是 0.938，表示长得像。程序随后拿第 85 帧的耳机小图，在第 110 帧桌面原位置周围 12 像素内寻找，排除手中区域。灰度匹配得分 0.881，高于设定的 0.80，就撤销归还。门槛调到 0.90，这题就纠不回来。两种分数都不能当作身份概率。</p>
+<p>每一行四项相加为 16。例如，外观配对后回看原位置，9 题答案完全正确；10 道确实未齐的题中没有一题被误报成“都回来了”；6 道已经收齐的题中有 5 题仍被误报缺件；另有 2 题只找对一部分。回看原位置只把本批换耳机例子从错改对。因此这结果不能证明复查规则在新录像中稳定有效。</p>
+<h3>额外的简单参照，以及它们的用途</h3>
+<table>
+<thead>
+<tr>
+<th>辅助参照</th>
+<th>怎么做</th>
+<th>想检查什么</th>
+<th style="text-align: right;">16 题中返回结果完全正确</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>不管发生什么，都说拆下的全没回来</td>
+<td>把每个取出片段都列进待找名单，完全不检查有没有装回。</td>
+<td>“只怕漏报、从不怕多报”会让人白找多少次？</td>
+<td style="text-align: right;">9/16</td>
+</tr>
+<tr>
+<td>不管发生什么，都说东西已经回来</td>
+<td>每题都返回“没有待找原件”，一个取出片段都不给。</td>
+<td>“什么都不找”会漏掉多少题？</td>
+<td style="text-align: right;">6/16</td>
+</tr>
+<tr>
+<td>只按画面位置配对</td>
+<td>比较取出和装入时标记框的中心点，配对离得最近的一对。</td>
+<td>如果只知道画面上两件东西离得近，能不能认出原件？</td>
+<td style="text-align: right;">7/16</td>
+</tr>
+<tr>
+<td>只按颜色配对</td>
+<td>比较取出和装入小图里不同颜色所占的比例，配对颜色分布最接近的一对。</td>
+<td>颜色线索单独使用够不够？</td>
+<td style="text-align: right;">10/16</td>
+</tr>
+</tbody>
+</table>
+<p>这些辅助项用于查看简单规则和图像特征，不应和前三种主对照混成一组。前三种分别检查动作先后、物品外观、现场复查会带来什么变化。</p>
+<h3>按取放次数猜中 13 题，为什么不算成绩？</h3>
+<p>另做过一个只检查出题规律的尝试：先看同一批其他录像的正确答案，再挑出取出件数和装入件数相同的题，照着最常见的正确答案猜本题。本批刚好有 7 道“一件拿出、一件装入”的题都发生了替换；8 道“两件拿出、两件装入”的题里有 6 道两件都已回来。这样猜可以答对 13/16。</p>
+<p>这相当于考试时先偷看了同一份试卷里其他题的答案，再来答当前题，所以叫<strong>答案泄漏</strong>。13/16 不是模型成绩，不能和前三种办法公平比较。它只是提醒我们：如果不同题目的拿出和放入数量有固定规律，系统可能靠数数猜答案。正式测试必须把不同录像分到开发组和测试组，并且答测试题时不能看到测试组的答案。</p>
+<h3>成绩为什么只能当先导观察？</h3>
+<p>CLIP 的图片相似度门槛参考了本批其他录像的标注，原位置检查又是在看过耳机错例后才加入。我们没有留出一组从未用于设定门槛或规则的新录像。因此当前结果只说明在这 16 道演示题上出现了哪些情况，不能证明系统已经可靠。</p>
+<p>正式验证时要先固定规则，再按完整原始录像划分开发集和测试集。测试集的答案不能用于调门槛或改方法，最后才一次性计分。</p>
+<h3>CLIP 和相似分数的解释</h3>
+<p>CLIP 是已经用大量图片训练好的图像模型。它可以把小图片变成数字表示，再比较两张图有多像。本实验只用了图像比较功能，没有使用文字功能，也没有重新训练 CLIP。相似度分数只表示“两张图看上去有多像”，<strong>不表示</strong>“它们是同一件物品的概率”。</p>
 <h2>备查三｜从录像找最后去向，以及本轮验证的范围</h2>
 <h3>木砧板先到台面，最后一次记录在水槽</h3>
 <p><img alt="另一间厨房 P06 的三个时刻。先追木板甲，再排除蓝板乙" src="boards.jpg" /></p>
@@ -1499,7 +1434,7 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 <tr>
 <th>检查</th>
 <th>实际结果</th>
-<th>能说明什么</th>
+<th>这个结果实际说明什么</th>
 </tr>
 </thead>
 <tbody>
@@ -1520,14 +1455,14 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </tr>
 <tr>
 <td>另取 50 道厨房题</td>
-<td>已知类别、时间和地点后，只凭地点衔接最近的移动，清单对了 50 题，连最后移动片段也对的有 46 题</td>
-<td>这批题没有空清单，地点提示太强。需要增加原件和替换件经过相同地点的题</td>
+<td>已知类别、时间和地点后，只凭地点衔接最近的移动，50 题的待找原件名单都对，连最后移动片段也给对的有 46 题</td>
+<td>这批题没有“没有待找原件”的情况，地点提示又很强，不能说明系统认出了原物。需要增加原件和替换件经过相同地点的题</td>
 </tr>
 </tbody>
 </table>
-<p><strong>研究区别</strong>　已有工作能追踪零件、按使用经历找物品、跨录像关联身份。这里从一台设备出发，由系统确定要找哪些原件和几段证据，再按后续归还情况更新答案。截至 2026 年 12 月 14 日的文献核对尚未确认完全相同的组合评测，检索覆盖有限。下一步与全程跟踪后查询记录的方法作同条件比较。</p>
-<h2>备查四｜论文、数据集与方法对照</h2>
-<p>数据集提供录像和标注。评测基准还规定怎么出题、什么算答对。方法是用来解题的程序或模型。点击英文论文名可打开原文页面。</p>
+<p><strong>研究区别</strong>　已有工作能追踪零件、按使用经历找物品、跨录像关联身份。这里从一台设备出发，由系统指出未归还的原件，并返回能证明这一判断的录像。新动作发生后，系统还要更新结果。截至 2026 年 12 月 14 日的文献核对中尚未确认有完全相同的组合评测，但这不等于已经证明无人做过。下一步与全程跟踪后查询记录的方法作同条件比较。</p>
+<h2>备查四｜这些论文、数据集和方法分别做什么</h2>
+<p>数据集提供录像及其原有标注。评测基准还规定题目、标准答案和计分办法。方法是解题的程序或模型。同一研究可以发布数据集和基准，也可以提出一种方法。点击论文名可打开原文页面。</p>
 <table>
 <thead>
 <tr>
@@ -1594,14 +1529,14 @@ select{color:var(--ink);padding:6px;background:white;font:inherit;max-width:52vw
 </tr>
 </tbody>
 </table>
-<p><strong>数据与素材来源</strong>　<a href="https://assembly-101.github.io/">Assembly101</a> · <a href="https://huggingface.co/datasets/ch3ryllam/OmniST">OmniST 拆装录像与标注</a> · <a href="https://github.com/hd-epic/hd-epic-annotations/tree/9a47a428a90d83a2fd5d87356afe97bef5649989/scene-and-object-movements">HD-EPIC 移动记录</a> · <a href="https://github.com/RUC-NLPIR/DeepImageSearch/tree/main/DISBench">DISBench</a></p>
-<p>小车来自 Assembly101 双机位样片。换胎序列为 0KDMdYww4VE，耳机替换序列为 swap_earbuds。OmniST 演示视频静音并按帧号定位，从 0 开始计数。取放框和中文清单是讲解标记。<a href="https://hd-epic.github.io/site/">HD-EPIC 团队</a> 的厨房录像按 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> 用于非商业研究展示，已节选、缩小、降帧并静音。</p></article></div></main><dialog id="viewer" aria-labelledby="filmTitle"><div class="row"><h2 id="filmTitle">实拍录像</h2><button id="dismiss" autofocus>关闭，返回讲稿 ×</button></div>
+<p><strong>数据与素材来源</strong>　<a href="https://assembly-101.github.io/">Assembly101（小车）</a> · <a href="https://huggingface.co/datasets/ch3ryllam/OmniST">OmniST（16 道拆装题和换胎录像）</a> · <a href="https://github.com/hd-epic/hd-epic-annotations/tree/9a47a428a90d83a2fd5d87356afe97bef5649989/scene-and-object-movements">HD-EPIC（厨房物品移动录像）</a> · <a href="https://github.com/RUC-NLPIR/DeepImageSearch/tree/main/DISBench">DeepImageSearch 的 DISBench（检索任务参考）</a></p>
+<p>小车来自 Assembly101 双机位录像。换胎序列为 0KDMdYww4VE，耳机题来自 swap_earbuds。OmniST 视频已静音，播放器按帧号定位，从 0 开始计数。图片里的橙蓝框和中文提示是汇报中添加的讲解标记，不是数据集作者标注。<a href="https://hd-epic.github.io/site/">HD-EPIC 团队</a> 的厨房录像按 <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a> 用于非商业研究展示，已节选、缩小、降帧并静音。</p></article></div></main><dialog id="viewer" aria-labelledby="filmTitle"><div class="row"><h2 id="filmTitle">实拍录像</h2><button id="dismiss" autofocus>关闭，返回讲稿 ×</button></div>
 <div class="videogrid"><div><video playsinline muted controls preload="metadata" id="shot"></video>
 <div class="row"><b id="now"></b><span><button id="minus" title="向前一帧">−1 帧</button> <button id="plus" title="向后一帧">+1 帧</button> <button id="speed">0.5 倍速</button></span></div></div>
 <div><div id="desc"></div><div id="cuebar" class="tabs"></div><p id="help"></p><div class="call" id="caution"></div><p class="sub">点关键时刻可停在该处，按空格播放或暂停。按左右键逐帧看，Esc 返回。</p><a id="individual" download>保存这段 MP4</a></div></div>
 <div class="row"><button id="lastReel">← 上一段</button><label>所有素材　<select id="chooseReel" aria-label="切换片段"></select></label><button id="nextReel">下一段 →</button></div></dialog>
 <script>
-const media={"overhead": ["玩具车 · 俯视查询", "../camera_overhead_browser.mp4", 0, 10, [[20, "20 秒 · 找 Q"]], "看桌面右下方的轮子。Q 是上一页标出的查询轮。切到侧视第 2 秒，查它原来在哪。"], "side": ["玩具车 · 侧视候选", "../camera_side_browser.mp4", 0, 10, [[2, "2 秒 · 看四个候选"]], "桌上两只对应 W1、W2，车上两只对应 W3、W4。看位置能缩小范围，无法保证中途没有交换。"], "wheel": ["真实汽车 · 换胎", "wheel.mp4", 0, 15, [[50, "50 拆下"], [99, "99 原轮离车"], [156, "156 看地面"], [230, "230 安装"], [295, "295 对照两轮"]], "拆下的是 5 号轮。看第 295 帧左下角的原轮，再看右边车轴上有黄标的 4 号轮。两只在同一画面。"], "earbuds": ["耳机 · 同时出现的两只", "earbuds.mp4", 0, 15, [[50, "50 取出"], [74, "74 取出结束"], [85, "85 原位置"], [110, "110 看右侧"], [121, "121 放入完成"]], "看第 85 帧右侧桌面上的耳机。第 110 帧，手中的另一只正在靠近盒子，右侧的原物仍在。编号 1 离盒，编号 2 入盒。"], "take-bowls": ["取出白碗、刨丝器、大碗", "take-bowls.mp4", 334, 10, [[336, "白碗"], [338, "刨丝器"], [344, "大碗"]], "留意两只手。左手取出白碗，右手拿的是深色长方形刨丝器，随后又取出大碗。前两个动作在时间上重叠。"], "take-jug": ["咖啡壶、小碗与奶锅", "take-jug.mp4", 381, 10, [[382, "咖啡壶"], [390, "小碗"], [397, "奶锅入机"]], "看台面左侧的黑柄玻璃咖啡壶，再看手中较小的碗。奶锅来自灶台，这段只保留它入机前后的画面，不能用它抵消原来的取出物。"], "take-board": ["取出白色绿边砧板", "take-board.mp4", 412, 10, [[413, "开始取出"], [416, "看绿边"], [419, "移往台面"]], "详细看白色长方板两端的绿边。与机内其他白色餐具区分开。放到外侧台面后，取出清单已有六件。"], "return-bowls": ["白碗和小碗归位 · 6 → 4", "return-bowls.mp4", 450, 10, [[451, "开始"], [454, "白碗"], [456, "小碗"]], "看双手从台面把两只碗先后放入碗架，剩下刨丝器、大碗、咖啡壶、砧板。"], "return-board": ["砧板归位 · 4 → 3", "return-board.mp4", 487, 10, [[488, "开始"], [493, "看右手"], [495, "已归位"]], "看右手的白色绿边砧板，放回下层碗架后只剩刨丝器、大碗和咖啡壶。"], "adjust-board": ["机内调整 · 仍有 3 件", "adjust-board.mp4", 498, 10, [[499, "看碗架"], [503, "核对位置"]], "此处只有机内调整，标注的起点和终点都是洗碗机。不能再划掉一件。"], "return-jug": ["最后三件归位 · 3 → 0", "return-jug.mp4", 506, 10, [[507, "开始"], [511, "刨丝器"], [515, "大碗"], [522, "咖啡壶"]], "看左手的大碗和右手的刨丝器。动作有重叠，按完成顺序先后划掉刨丝器和大碗。最后看黑柄咖啡壶进入下层。"], "board-from": ["另一间厨房 · 取出木砧板甲", "board-from.mp4", 105, 10, [[106, "离开原处"], [110, "到黑色台面"]], "从微波炉上方取出木砧板。留意台面上较浅的木色，后面要查的是这一块。"], "board-sink": ["木砧板甲 · 最后一次移动", "board-sink.mp4", 1027, 10, [[1029, "拿起甲"], [1031, "水槽"]], "看台面的木板被移到窗下水槽。最后有记录的位置是水槽，取出时的台面已经过时。"], "board-back": ["放回的是蓝砧板乙", "board-back.mp4", 1859, 10, [[1860, "水槽起点"], [1863, "看右下角"], [1864, "回到原处"]], "从水槽方向拿回的是蓝色板乙。它回到原处并不能把木砧板甲从待找清单里划掉。"], "case01": ["第 01 题 · 筋膜枪", "case01.mp4", 0, 15, [[17, "17 取出原球头"], [59, "59 装入另一球头"], [74, "74 清点"]], "盯住右手的黑球。装第二个球头时，原球头还在桌上。 截至第 74 帧，正确答案为原球头（17–20 帧）。"], "case02": ["第 02 题 · 耳机盒甲", "case02.mp4", 0, 15, [[48, "48 取出耳机甲"], [93, "93 取出耳机乙"], [156, "156 装入耳机甲"], [183, "183 装入耳机乙"], [189, "189 清点"]], "只查下方手里的白盒。两只耳机先后取出，又按原顺序放了回去。 截至第 189 帧，正确答案为空清单。"], "case04": ["第 04 题 · 电动卷笔刀", "case04.mp4", 0, 15, [[12, "12 取出圆环"], [69, "69 取出碎屑盒"], [153, "153 装入碎屑盒"], [203, "203 清点"]], "看黄色桌面。先取下顶端圆环，再取下透明碎屑盒。装回碎屑盒时，圆环留在机器左侧。 截至第 203 帧，正确答案为圆环（12–28 帧）。"], "case05": ["第 05 题 · 摇摇杯", "case05.mp4", 0, 15, [[11, "11 取出吸管"], [47, "47 取出杯盖"], [136, "136 装入杯盖"], [196, "196 装入吸管"], [216, "216 清点"]], "只核对吸管和杯盖。这两件都归位了。额外加入的搅拌球不在本题取出清单里。 截至第 216 帧，正确答案为空清单。"], "case06": ["第 06 题 · 蓝色记号笔", "case06.mp4", 0, 15, [[45, "45 取出蓝笔帽"], [261, "261 装入黑笔帽"], [279, "279 清点"]], "只查蓝色笔。蓝帽被取下，最后套上了黑帽。蓝帽套在别的笔上也不算回到蓝笔。 截至第 279 帧，正确答案为蓝笔帽（45–57 帧）。"], "case07": ["第 07 题 · 电动牙刷", "case07.mp4", 0, 15, [[43, "43 取出原刷头"], [120, "120 装入另一刷头"], [142, "142 清点"]], "看洗手池右侧，原刷头已经放下，手里拿起另一支刷头。 截至第 142 帧，正确答案为原刷头（43–48 帧）。"], "case08": ["第 08 题 · 耳机盒乙", "case08.mp4", 0, 15, [[38, "38 取出耳机甲"], [72, "72 取出耳机乙"], [136, "136 装入耳机乙"], [171, "171 装入耳机甲"], [186, "186 清点"]], "只看下方手里的白盒。先取出的耳机最后放回，顺序反过来也算两只都回来了。 截至第 186 帧，正确答案为空清单。"], "case09": ["第 09 题 · 积木人偶", "case09.mp4", 0, 15, [[96, "96 取出蓝色外套"], [121, "121 取出黄色头部"], [188, "188 装入另一头部"], [226, "226 装入黄色外套"], [239, "239 清点"]], "只清点绿色身体的积木人偶。蓝色外套和头部都换了。两个头都呈黄色，需按物体编号核对。 截至第 239 帧，正确答案为蓝色外套（96–104 帧）、黄色头部（121–135 帧）。"], "case10": ["第 10 题 · 蛋白粉罐", "case10.mp4", 0, 15, [[8, "8 取出罐盖"], [63, "63 取出量勺"], [188, "188 装入量勺"], [216, "216 装入罐盖"], [253, "253 清点"]], "看黑色量勺和黑色罐盖。量勺落回罐内，随后盖好原来的盖子。 截至第 253 帧，正确答案为空清单。"], "case11": ["第 11 题 · 手机", "case11.mp4", 0, 15, [[100, "100 取出原手机壳"], [405, "405 装入另一手机壳"], [434, "434 清点"]], "只跟着先拆壳的手机看。原来的亮面壳给了另一部手机，这部装上了黑色壳。 截至第 434 帧，正确答案为原手机壳（100–124 帧）。"], "case12": ["第 12 题 · 手表", "case12.mp4", 0, 15, [[17, "17 取出深色带甲"], [90, "90 取出深色带乙"], [155, "155 装入浅色带甲"], [208, "208 装入浅色带乙"], [229, "229 清点"]], "看第三格左边，两截深色带都在桌上。手拿的是浅色带。最后手表戴得上，两截原表带都没装回。 截至第 229 帧，正确答案为深色带甲（17–37 帧）、深色带乙（90–96 帧）。"], "case13": ["第 13 题 · 眼镜盒", "case13.mp4", 0, 15, [[60, "60 取出原太阳镜"], [306, "306 装入另一太阳镜"], [328, "328 清点"]], "只核对第一个眼镜盒里的太阳镜。原眼镜去了另一个盒子，装入第一盒的是另一副。 截至第 328 帧，正确答案为原太阳镜（60–68 帧）。"], "case14": ["第 14 题 · 耳机盒丙", "case14.mp4", 0, 15, [[72, "72 取出左耳机"], [133, "133 取出右耳机"], [188, "188 装入右耳机"], [241, "241 装入左耳机"], [248, "248 清点"]], "看画面下方的白盒。只查盒中的左右耳机，上方的遥控器与本题无关。 截至第 248 帧，正确答案为空清单。"], "case15": ["第 15 题 · 黑笔", "case15.mp4", 0, 15, [[138, "138 取出原笔芯"], [171, "171 装入另一笔芯"], [177, "177 清点"]], "看桌面上的黑色细杆。拆下的笔芯留在桌上，笔里换进了另一支。 截至第 177 帧，正确答案为原笔芯（138–143 帧）。"], "case16": ["第 16 题 · 遥控器", "case16.mp4", 0, 15, [[20, "20 取出电池盖"], [63, "63 取出电池"], [136, "136 装入电池"], [178, "178 装入电池盖"], [199, "199 清点"]], "只核对电池盖和取出的那节电池。先放回电池，再装回同一个盖子。 截至第 199 帧，正确答案为空清单。"]};
+const media={"overhead": ["玩具车 · 俯视查询", "../camera_overhead_browser.mp4", 0, 10, [[20, "20 秒 · 找 Q"]], "看桌面右下方的轮子。Q 是上一页标出的查询轮。切到侧视第 2 秒，查它原来在哪。"], "side": ["玩具车 · 侧视候选", "../camera_side_browser.mp4", 0, 10, [[2, "2 秒 · 看四个候选"]], "桌上两只对应 W1、W2，车上两只对应 W3、W4。看位置能缩小范围，无法保证中途没有交换。"], "wheel": ["真实汽车 · 换胎", "wheel.mp4", 0, 15, [[50, "50 拆下"], [99, "99 原轮离车"], [156, "156 看地面"], [230, "230 安装"], [295, "295 对照两轮"]], "拆下的是 5 号轮。看第 295 帧左下角的原轮，再看右边车轴上有黄标的 4 号轮。两只在同一画面。"], "earbuds": ["耳机 · 同时出现的两只", "earbuds.mp4", 0, 15, [[50, "50 取出"], [74, "74 取出结束"], [85, "85 原位置"], [110, "110 看右侧"], [121, "121 放入完成"]], "看第 85 帧右侧桌面上的耳机。第 110 帧，手中的另一只正在靠近盒子，右侧的原物仍在。编号 1 离盒，编号 2 入盒。"], "take-bowls": ["取出白碗、刨丝器、大碗", "take-bowls.mp4", 334, 10, [[336, "白碗"], [338, "刨丝器"], [344, "大碗"]], "留意两只手。左手取出白碗，右手拿的是深色长方形刨丝器，随后又取出大碗。前两个动作在时间上重叠。"], "take-jug": ["咖啡壶、小碗与奶锅", "take-jug.mp4", 381, 10, [[382, "咖啡壶"], [390, "小碗"], [397, "奶锅入机"]], "看台面左侧的黑柄玻璃咖啡壶，再看手中较小的碗。奶锅来自灶台，这段只保留它入机前后的画面，不能用它抵消原来的取出物。"], "take-board": ["取出白色绿边砧板", "take-board.mp4", 412, 10, [[413, "开始取出"], [416, "看绿边"], [419, "移往台面"]], "详细看白色长方板两端的绿边。与机内其他白色餐具区分开。放到外侧台面后，取出待找名单已有六件。"], "return-bowls": ["白碗和小碗归位 · 6 → 4", "return-bowls.mp4", 450, 10, [[451, "开始"], [454, "白碗"], [456, "小碗"]], "看双手从台面把两只碗先后放入碗架，剩下刨丝器、大碗、咖啡壶、砧板。"], "return-board": ["砧板归位 · 4 → 3", "return-board.mp4", 487, 10, [[488, "开始"], [493, "看右手"], [495, "已归位"]], "看右手的白色绿边砧板，放回下层碗架后只剩刨丝器、大碗和咖啡壶。"], "adjust-board": ["机内调整 · 仍有 3 件", "adjust-board.mp4", 498, 10, [[499, "看碗架"], [503, "核对位置"]], "此处只有机内调整，标注的起点和终点都是洗碗机。不能再划掉一件。"], "return-jug": ["最后三件归位 · 3 → 0", "return-jug.mp4", 506, 10, [[507, "开始"], [511, "刨丝器"], [515, "大碗"], [522, "咖啡壶"]], "看左手的大碗和右手的刨丝器。动作有重叠，按完成顺序先后划掉刨丝器和大碗。最后看黑柄咖啡壶进入下层。"], "board-from": ["另一间厨房 · 取出木砧板甲", "board-from.mp4", 105, 10, [[106, "离开原处"], [110, "到黑色台面"]], "从微波炉上方取出木砧板。留意台面上较浅的木色，后面要查的是这一块。"], "board-sink": ["木砧板甲 · 最后一次移动", "board-sink.mp4", 1027, 10, [[1029, "拿起甲"], [1031, "水槽"]], "看台面的木板被移到窗下水槽。最后有记录的位置是水槽，取出时的台面已经过时。"], "board-back": ["放回的是蓝砧板乙", "board-back.mp4", 1859, 10, [[1860, "水槽起点"], [1863, "看右下角"], [1864, "回到原处"]], "从水槽方向拿回的是蓝色板乙。它回到原处并不能把木砧板甲从待找名单里删掉。"], "case01": ["第 01 题 · 筋膜枪", "case01.mp4", 0, 15, [[17, "17 取出原球头"], [59, "59 装入另一球头"], [74, "74 清点"]], "盯住右手的黑球。装第二个球头时，原球头还在桌上。 截至第 74 帧，正确答案为原球头（17–20 帧）。"], "case02": ["第 02 题 · 耳机盒甲", "case02.mp4", 0, 15, [[48, "48 取出耳机甲"], [93, "93 取出耳机乙"], [156, "156 装入耳机甲"], [183, "183 装入耳机乙"], [189, "189 清点"]], "只查下方手里的白盒。两只耳机先后取出，又按原顺序放了回去。 截至第 189 帧，正确答案为无待找原件（指定部件都已回到设备；不返回取出片段）。"], "case04": ["第 04 题 · 电动卷笔刀", "case04.mp4", 0, 15, [[12, "12 取出圆环"], [69, "69 取出碎屑盒"], [153, "153 装入碎屑盒"], [203, "203 清点"]], "看黄色桌面。先取下顶端圆环，再取下透明碎屑盒。装回碎屑盒时，圆环留在机器左侧。 截至第 203 帧，正确答案为圆环（12–28 帧）。"], "case05": ["第 05 题 · 摇摇杯", "case05.mp4", 0, 15, [[11, "11 取出吸管"], [47, "47 取出杯盖"], [136, "136 装入杯盖"], [196, "196 装入吸管"], [216, "216 清点"]], "只核对吸管和杯盖。这两件都归位了。额外加入的搅拌球不在本题取出清单里。 截至第 216 帧，正确答案为无待找原件（指定部件都已回到设备；不返回取出片段）。"], "case06": ["第 06 题 · 蓝色记号笔", "case06.mp4", 0, 15, [[45, "45 取出蓝笔帽"], [261, "261 装入黑笔帽"], [279, "279 清点"]], "只查蓝色笔。蓝帽被取下，最后套上了黑帽。蓝帽套在别的笔上也不算回到蓝笔。 截至第 279 帧，正确答案为蓝笔帽（45–57 帧）。"], "case07": ["第 07 题 · 电动牙刷", "case07.mp4", 0, 15, [[43, "43 取出原刷头"], [120, "120 装入另一刷头"], [142, "142 清点"]], "看洗手池右侧，原刷头已经放下，手里拿起另一支刷头。 截至第 142 帧，正确答案为原刷头（43–48 帧）。"], "case08": ["第 08 题 · 耳机盒乙", "case08.mp4", 0, 15, [[38, "38 取出耳机甲"], [72, "72 取出耳机乙"], [136, "136 装入耳机乙"], [171, "171 装入耳机甲"], [186, "186 清点"]], "只看下方手里的白盒。先取出的耳机最后放回，顺序反过来也算两只都回来了。 截至第 186 帧，正确答案为无待找原件（指定部件都已回到设备；不返回取出片段）。"], "case09": ["第 09 题 · 积木人偶", "case09.mp4", 0, 15, [[96, "96 取出蓝色外套"], [121, "121 取出黄色头部"], [188, "188 装入另一头部"], [226, "226 装入黄色外套"], [239, "239 清点"]], "只清点绿色身体的积木人偶。蓝色外套和头部都换了。两个头都呈黄色，需按物体编号核对。 截至第 239 帧，正确答案为蓝色外套（96–104 帧）、黄色头部（121–135 帧）。"], "case10": ["第 10 题 · 蛋白粉罐", "case10.mp4", 0, 15, [[8, "8 取出罐盖"], [63, "63 取出量勺"], [188, "188 装入量勺"], [216, "216 装入罐盖"], [253, "253 清点"]], "看黑色量勺和黑色罐盖。量勺落回罐内，随后盖好原来的盖子。 截至第 253 帧，正确答案为无待找原件（指定部件都已回到设备；不返回取出片段）。"], "case11": ["第 11 题 · 手机", "case11.mp4", 0, 15, [[100, "100 取出原手机壳"], [405, "405 装入另一手机壳"], [434, "434 清点"]], "只跟着先拆壳的手机看。原来的亮面壳给了另一部手机，这部装上了黑色壳。 截至第 434 帧，正确答案为原手机壳（100–124 帧）。"], "case12": ["第 12 题 · 手表", "case12.mp4", 0, 15, [[17, "17 取出深色带甲"], [90, "90 取出深色带乙"], [155, "155 装入浅色带甲"], [208, "208 装入浅色带乙"], [229, "229 清点"]], "看第三格左边，两截深色带都在桌上。手拿的是浅色带。最后手表戴得上，两截原表带都没装回。 截至第 229 帧，正确答案为深色带甲（17–37 帧）、深色带乙（90–96 帧）。"], "case13": ["第 13 题 · 眼镜盒", "case13.mp4", 0, 15, [[60, "60 取出原太阳镜"], [306, "306 装入另一太阳镜"], [328, "328 清点"]], "只核对第一个眼镜盒里的太阳镜。原眼镜去了另一个盒子，装入第一盒的是另一副。 截至第 328 帧，正确答案为原太阳镜（60–68 帧）。"], "case14": ["第 14 题 · 耳机盒丙", "case14.mp4", 0, 15, [[72, "72 取出左耳机"], [133, "133 取出右耳机"], [188, "188 装入右耳机"], [241, "241 装入左耳机"], [248, "248 清点"]], "看画面下方的白盒。只查盒中的左右耳机，上方的遥控器与本题无关。 截至第 248 帧，正确答案为无待找原件（指定部件都已回到设备；不返回取出片段）。"], "case15": ["第 15 题 · 黑笔", "case15.mp4", 0, 15, [[138, "138 取出原笔芯"], [171, "171 装入另一笔芯"], [177, "177 清点"]], "看桌面上的黑色细杆。拆下的笔芯留在桌上，笔里换进了另一支。 截至第 177 帧，正确答案为原笔芯（138–143 帧）。"], "case16": ["第 16 题 · 遥控器", "case16.mp4", 0, 15, [[20, "20 取出电池盖"], [63, "63 取出电池"], [136, "136 装入电池"], [178, "178 装入电池盖"], [199, "199 清点"]], "只核对电池盖和取出的那节电池。先放回电池，再装回同一个盖子。 截至第 199 帧，正确答案为无待找原件（指定部件都已回到设备；不返回取出片段）。"]};
 const $=s=>document.getElementById(s), slides=['toy','wheel','taskview','ear','cases','results','kitchen','movie','research','notion'];
 const pg=[0,0,0,1,2,3,4,4,5,6],pane=[0,3,4,5,6,8,9];
 let curr=-1,timer=null,at=0;
@@ -1609,7 +1544,7 @@ if(location.protocol==='file:'){
  document.querySelector('.top .offline').textContent='离线演示 · '+Object.keys(media).length+' 段';
  document.querySelector('.top .offline').removeAttribute('href');
  for(const el of document.querySelectorAll('a[href$="offline.zip"]'))el.hidden=true;
- document.querySelector('.copybox div:nth-child(2)').textContent='当前为离线版。视频、图文和清单可直接查看。复制到 Notion 请用联网版，论文原文需联网。';
+ document.querySelector('.copybox div:nth-child(2)').textContent='当前为离线版。视频、图文和待找名单可直接查看。复制到 Notion 请用联网版，论文原文需联网。';
 }
 const V=$('shot'), dlg=$('viewer'), keys=Object.keys(media);
 let key,frameMode=false,generation=0;
@@ -1622,7 +1557,7 @@ function update(){
  $('now').textContent=frameMode?'原序列第 '+frame+' 帧':'原片 '+timeLabel(time);
  const note=key==='return-bowls'?(time<454.4?'两只碗分开记，第一只尚未完成归位。':time<456.4?'白碗已回，小碗正在放入。':'两只碗都已回来，剩 4 件。'):
  key==='return-board'?(time<494.8334?'砧板还没放稳，完成后再划掉。':'白色绿边砧板已归位，剩 3 件。'):
- key==='return-jug'?(time<512.734?'刨丝器、大碗和咖啡壶还在清单中。':time<516.034?'刨丝器已归位，还剩大碗和咖啡壶。':time<522.667?'只差咖啡壶，留意黑色手柄。':'本次取出的六件全部归位。'):
+ key==='return-jug'?(time<512.734?'刨丝器、大碗和咖啡壶还在待找名单中。':time<516.034?'刨丝器已归位，还剩大碗和咖啡壶。':time<522.667?'只差咖啡壶，留意黑色手柄。':'这六件原物都已回到洗碗机。'):
  key==='wheel'?(frame<99?'先看拆下的 5 号轮。':frame<230?'原轮 5 已取下。':'车轴旁是 4 号轮，5 号轮在左下角。'):
  key==='earbuds'?(frame<74?'先确认原耳机从哪个盒子拿出。':frame<110?'记住右边原物的位置。':'同时核对手中与桌面上的耳机。'):'';
  $('caution').textContent=note;

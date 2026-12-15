@@ -1,6 +1,6 @@
 # 未归位原件检索｜从视频里找出还没放回的原物
 
-[播放组会演示](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/)　[查看 16 道实拍题](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#cases)　[逐件回放洗碗机清单](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#kitchen)　[下载离线演示包](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/offline.zip)
+[播放组会演示](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/)　[查看 16 道实拍题](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#cases)　[逐件回放洗碗机待找名单](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#kitchen)　[下载离线演示包](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/offline.zip)
 
 ## 01　从追踪一只车轮，到找全拆下后没装回的原件
 
@@ -23,79 +23,89 @@
 
 [暂停在第 295 帧](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-wheel~295)。换胎很正常，但旧轮要送检，仍得找出 A。按编号借还的仪器也有同样的需求。
 
-## 03　输入指定设备和时间，输出未归位原件及其视频证据
+## 03　任务答案怎么读：还要找回哪些原件
 
-**输入**　给一段录像，圈定设备或提供参考图，配一句请求。“清点这块手表从开始到第 229 帧，列出拆下后还没装回的原件。”
+本文中说的“清单”就是“待找原件名单”。它不是设备的全部零件，也不是视频里出现过的所有东西，只列一件事：**在用户指定的设备和截止时刻，哪些原来的零件已经拿出来、但同一件还没有回到这台设备。** 一件、多件都可能在名单里，也可能一件都没有。名单里的每一项代表一件原物，并附上它被拿出来时的录像，方便人找到它。
 
-![手表第 229 帧。左上角两截深色带仍在桌上，手里拿着新装了浅色带的手表](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/watch-end.jpg)
+![手表第 229 帧。桌上两截深色表带还没装回，手中是换了浅色表带的手表](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/watch-end.jpg)
 
-**输出**　[暂停看第 229 帧](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~229)，两截深色原表带都在桌上。系统应列出这两件，附上各自的拆下片段。若后来又移动过，还要附上最后一次移动的片段和地点。全回就交空清单，看不清的单列为待核实。
+例如[暂停在手表第 229 帧](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~229)，两截深色原表带还在桌上，因此要返回[第一截表带拆下的录像](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~17)和[第二截表带拆下的录像](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~90)。这两段视频就是系统找到两截原表带后给出的证据。
 
-**归位规则**　同一件回到原设备，才划掉它的取出片段。视频里的一帧就是一张画面，帧号用来精确定位。
+**“清单为空”或“没有待找原件”**表示题目里要查的原件都已经回到指定设备，所以不需要再找，也没有拆卸片段要返回。这不是录像为空、没有画面或程序没作答，而是一个明确结论。比如[第 02 题：两只原耳机都已回到盒子](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case02)。
 
-## 04　验证一｜回看桌面，纠正了耳机已经归还的误判
+**归还的判断**只有同一件零件回到指定设备，才算归还。外形一样的新零件不能抵消旧零件。
 
-![先看第 85 帧桌上的 A，再看第 110 帧同一画面中手里的 B 和桌上的 A](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/ear.jpg)
+**完整任务的输入和输出**　输入是一段录像、要检查的设备和清点的起止时刻。输出是还没回去的原件名单；名单每一项附有“原件被拿出的录像”和“它最后一次被看到移动的录像”，让人既知道要找谁，也知道从哪段录像开始找。当前 16 题的先导实验范围更窄：录像里的取出和装入动作、小图已经整理好，程序只判断哪些取出物还没回去，并返回对应的取出片段。它没有从整段长录像里自动找动作，也没有完整评估最后去向；这些仍是后续要做的部分。
 
-只比耳机小图，程序把放入的 B 当成取出的 A，报了空清单。[第 85 帧](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~85)先记住桌面右侧的 A。[第 110 帧](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~110)再看右侧，A 还在，手里却另有一只 B。两只同时出现，原来的配对就错了。
+## 04　两只耳机长得像，装回去的也可能是另一只
 
-程序撤销这次配对，重新列出 A，返回[第 50–74 帧的取出片段](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~50)。若桌面被遮住，这条证据就不够，仍需核实。
+![第 85 帧，橙框原耳机 A 在桌面；第 110 帧，蓝框另一只耳机 B 在手里](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/ear.jpg)
 
-## 05　验证二｜16 段实拍录像中，外观匹配加复查答对了 9 题
+[第 85 帧先看 A](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~85)，这是原来从盒里取出的耳机。到[第 110 帧再看桌面和手](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~110)，桌上的 A 仍在，手里的 B 正准备放进盒子。
 
-从 **OmniST 拆装数据集** 选出 16 段实拍，每段只查一台设备。**要找的是还没归位的原件当初被取出的那几段录像。**
+只比外观时，程序错把 B 当成 A，于是回答“没有还没放回的原件”，漏掉了 A 的拆卸录像。回看桌面，看到 A 仍在，才能纠正这个判断。正确答案要返回[A 被取出的视频](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~50)。如果桌面被遮挡，正确做法是说“证据不够，暂时无法判断”。
 
-![三道真实题。橙框看取出，蓝框看装入。手表两件未回，耳机全部放回，卷笔刀只差圆环](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/examples.jpg)
+## 05　用 16 段实拍录像比较三种找原件办法
 
-从左往右看，橙框是取出，蓝框是装入。同一行编号相同才是同一件。图下分列动作范围和截图帧号。
+16 道题来自 OmniST 的真实拆装录像。画面里有人拆卸、装配或替换手表、耳机、卷笔刀等物品。每题指定一台设备和一个暂停时刻，要求返回仍未回到设备的原件被拿出时的录像。16 题里有 10 题确实还有原件没回来，另 6 题核对的原件都已经回来。
 
-- **[手表，返回两段](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case12)**　先拆下两截深色表带，装上两截浅色带。停在[第 229 帧](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~229)，应找回[第 17–37 帧](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~17)和[第 90–96 帧](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~90)。只找到一截也算错。
-- **[耳机盒，返回空清单](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case02)**　同样取出两件、放入两件，但[这次两只原耳机都回盒](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~156)，所以答案是空清单。
-- **[卷笔刀，只返回一段](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case04)**　拆下圆环和碎屑盒，只装回碎屑盒。应只返回[圆环被取下的第 12–28 帧](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case04~12)。连碎屑盒一起报就多了一件。
+![三个真实例子。橙框表示拆下物品，蓝框表示装入物品](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/examples.jpg)
 
-**计分方式**　每题看到指定设备最后一次装入完成为止。先把取放动作和物品小图交给程序，只测它能否选对取出片段。对照作者编号，不多不少才得 1 分。16 题中，10 题有原件未回，6 题已经全回。
+每行从左向右看。橙框对应拆下，蓝框对应装入。同一录像中的编号相同，作者标注的是同一件。题图下方分别写“动作帧”和“图帧”。“动作帧”是动作实际发生的时间范围，“图帧”是从录像中挑出的一张画面，方便看清物品。
 
-四行分别代表四种做法。第一种装入一件就划掉最早取出的一件。第二种比外观，第三种再回看原位置，第四种只根据取放次数猜答案。
+这轮交给程序的是整理好的取出、装入动作和物品小图。程序只挑出仍需寻找的取出片段。作者标注的物体编号只用来核对答案，程序看不到。因此这轮测的是“给了动作和图片后，能不能认出是不是同一件”，还不是从头读完整视频的全自动系统。
 
-| 判断办法（每行 16 题） | 清单全对 | 没放全却报齐 | 已放全却报缺 | 发现缺件但选错 |
-| --- | --- | --- | --- | --- |
-| 按顺序划掉 | 6 | 9 | 0 | 1 |
-| 只比外观 | 8 | 1 | 5 | 2 |
-| 外观＋复查原位 | 9 | 0 | 5 | 2 |
-| 只按次数猜 | 13 | 2 | 0 | 1 |
+**为什么选这三种办法？** 任务里容易取得的线索有三类：动作先后、物品外观、物品原来所在的位置。我们把它们做成三种简单对照，便于逐项看线索是否有帮助。这些对照是本研究为先导实验自己定义的，不是 OmniST 官方指定的方法，也不是领域最强模型。以后还要和完整视频跟踪等更强方法比较。
 
-**看“外观＋复查原位”这一行**　9 题全对。没有一次漏掉整份清单。5 题早已全回，程序还让人去找。另 2 题选错了，[卷笔刀多报了碎屑盒](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case04)，[积木人偶漏报了头部](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case09)。合计 16 题。
+- **只看取出和放入的先后**　每看到一次装入，就把最早拿出来的原件当作已回来，从待找名单里删掉，不看两件是不是同一件。比如 A 先取出、B 后取出，后来放进去的是 B，这个办法仍会先删 A。它检查只靠先后顺序猜身份会不会出错。
+- **只比物品外观**　每次看到装入，就用已经训练好的 CLIP 图片模型比较装入物和还没配对的取出物小图，把最像的那件配起来。相似度没达到门槛就不算归还。本轮用现成模型，没有训练它；相似度只表示外观接近，不代表身份相同。
+- **比外观后再看原位置**　先按外观配对，再回看原件被拿出的位置。如果装入之后仍能看到原件，就取消这次配对，把原件留在待找名单里。这是检查原位置能不能揭穿同款替换。当前只做局部图片核对，在遮挡、镜头移动或背景变化时可能失败。
 
-**结论**　回看原位置只多答对了换耳机这 1 题。只按次数猜也能对 13 题，因为这批录像里，取出一件又装入一件的 7 题恰好全是换件。
+| 比较办法 | 16 题中答案完全正确 | 还有原件没回来，却回答“没有待找原件” | 原件都回来了，却还让人去找 | 只找对一部分，仍有漏报或多报 |
+| --- | ---: | ---: | ---: | ---: |
+| 按取出先后配对 | 6 | 9 | 0 | 1 |
+| 只比物品外观 | 8 | 1 | 5 | 2 |
+| 外观配对后回看原位置 | 9 | 0 | 5 | 2 |
 
-[逐题查看 16 段实拍、答案和程序选择](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#cases)　[切换四种判断办法查看错题](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#results)
+**读表方法**　每行都是 16 道题，每道题只算一种结果，所以四列数字相加是 16。比如最后一行“9、0、5、2”表示：9 题所有该找的片段都找对了；10 道真实未齐题里没有一题被误判为“都回来了”；6 道真实已齐题里有 5 题仍被错误地要求找东西；另外 2 题只找到一部分，或多报了物品。这里“答案完全正确”指该返回的取出片段一个不少，不该返回的一个没有。
 
-## 06　验证三｜洗碗机里的原物陆续放回，待找清单从 6 件减到 0 件
+本批 16 题中，原位置复查只把耳机替换这一题从错改对。它在耳机错例被发现后才加进来，也在这 16 题上选择了图片相似度门槛。因此这里的成绩只是先导观察，不能说明它已经在新录像上稳定有效。
 
-另用 HD-EPIC 厨房录像的移动标注出题。从 05:32 开始，拿出一件就记下，放回同一件才划掉。来自灶台的奶锅不抵数。
+[逐题看 16 段实拍、标准答案和程序的实际选择](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#cases)　[用不同例子查看这三种办法的错误](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#results)
 
-![白碗回到碗架，右手拿着白色绿边砧板，黑柄咖啡壶放回下层](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/kitchen.jpg)
+## 06　洗碗机录像中，六件原物分批放回
 
-[07:31 看两只碗](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-bowls~451)，[08:08 看右手的绿边砧板](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-board~488)，[08:27 看最后三件](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-jug~507)。每件以放回动作结束的时刻为准。
+这段厨房录像单独演示“待找原件名单”会怎样随时间变化。从 05:32 开始，只核对**从洗碗机拿出的六件原物**。每拿出一件，就把它记为还要找；只有同一件回到洗碗机，才把它从待找名单中删去。
 
-| 清点时刻 | 本次变化 | 还没放回的原物 |
+![HD-EPIC 实拍：白碗放回，右手拿白色绿边砧板，黑柄咖啡壶进入下层](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/kitchen.jpg)
+
+依次看[07:31 两只碗放回](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-bowls~451)、[08:08 砧板放回](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-board~488)、[08:27 最后三件归位](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-jug~507)。下面的表里，“还没回到洗碗机的原物”就是当时还要找的东西。
+
+| 暂停时刻 | 刚才发生的事 | 还没回到洗碗机的原物 |
 | --- | --- | --- |
-| 07:30 | 取出 6 件 | 白碗、刨丝器、大碗、咖啡壶、小碗、砧板 |
-| 07:37 | 放回白碗、小碗，剩 4 件 | 刨丝器、大碗、咖啡壶、砧板 |
-| 08:26 | 砧板放回，剩 3 件 | 刨丝器、大碗、咖啡壶 |
-| 08:43 | 其余 3 件放回 | 无，清单为空 |
+| 07:30 | 从洗碗机拿出 6 件 | 白碗、刨丝器、大碗、咖啡壶、小碗、砧板 |
+| 07:37 | 白碗、小碗回到机器，剩 4 件 | 刨丝器、大碗、咖啡壶、砧板 |
+| 08:26 | 原砧板回到机器，剩 3 件 | 刨丝器、大碗、咖啡壶 |
+| 08:43 | 刨丝器、大碗和咖啡壶也回到机器 | 没有；六件原物都已放回 |
 
-![按真实移动标注绘制的四次清点。橙色仍在外，绿色已归位](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/checklist.gif)
+![四个时刻的待找原件名单。橙色表示还没回到洗碗机，绿色表示已经回去](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/checklist.gif)
 
-07:30 应返回[取出砧板的画面](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-board~413)。08:26 砧板已放回，同一段就要退出检索结果。
+奶锅是从灶台拿进来的，不是从这台洗碗机拿出去的六件之一，所以不能用它抵消其中任何一件。砧板在洗碗机里面挪位置也不代表它又被拿出或放回。
 
-## 07　下一步｜固定取放次数，单独检验程序能否认出原件
+对照[07:30 的砧板拆卸片段](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-board~413)和[08:26 的清点时刻](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-jug~506)。07:30 砧板尚未归还，搜索结果应包含它被拿出的录像。到 08:26，它已回到洗碗机，搜索结果应删去这段。这说明同一段视频在不同截止时刻，正确答案可能改变。
+
+这项厨房演示根据 HD-EPIC 已有的物品移动标注整理。它不属于 OmniST 的 16 道实验题，也没有拿来算上面的 9/16。
+
+
+## 07　下一步｜让取放次数相同，只改变放回的是哪一件
 
 借鉴 [DeepImageSearch](https://arxiv.org/abs/2602.10809) 用前后画面判断相关性，借鉴 [VHop](https://arxiv.org/abs/2609.38743) 分步检索。下一组录像尽量保持次数、路线和位置相同，只改变放回的是原件还是同款替代品。比较按需检索与全程跟踪的准确率和查看帧数。
 
 ## 备查一｜洗碗机里六件原物的取出、去向和归还时间
 
 原片编号 P03-20240216-205923，全长约 24 分 23 秒。下面只看从 05:32 到 08:43 的清点。每行从左往右读，点时间可看相应动作。台面编号用于区分厨房里的不同位置。
+
+**一张简单表格的例子。** 最左边记录某时刻的状态，中间写刚发生了什么，最右边写还没回来的原件。最右边写“没有”表示这六件都已回到洗碗机，不再需要找。
 
 | 从洗碗机取出的原物 | 取出片段 | 放到了哪儿 | 同一件放回片段 |
 | --- | --- | --- | --- |
@@ -106,83 +116,114 @@
 | 小碗 | [06:30–06:36](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-jug~390) | 台面 1 | [07:34–07:37](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-bowls~454) |
 | 砧板 | [06:53–07:01](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-board~413) | 台面 2 | [08:08–08:15](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-return-board~488) |
 
-**以砧板为例**　从洗碗机拿到台面后，它进入待找清单。放回完成后就删去。[08:19 的再次挪动](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-adjust-board~499)全程在机内，清单不变。[约 06:40 放入的奶锅](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-jug~397)从灶台过来，不属于这六件。
+**以砧板为例**　砧板从洗碗机拿到台面后，就成为要找回的原件。放回完成后才从名单里删去。[08:19 的再次挪动](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-adjust-board~499)全程在机内，名单不变。[约 06:40 放入的奶锅](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-take-jug~397)从灶台过来，不属于这六件。
 
-**时间的读法**　表中向外取整到整秒，方便定位。实际按动作结束时间更新。最后三件动作有重叠，刨丝器约 08:32.7 放好，大碗约 08:36.0 放好，咖啡壶约 08:42.7 放好。因此 08:43 清单为空。
+**时间的读法**　表中向外取整到整秒，方便定位。实际按动作结束时间更新。最后三件动作有重叠，刨丝器约 08:32.7 放好，大碗约 08:36.0 放好，咖啡壶约 08:42.7 放好。因此 08:43 没有要找的原件。
 
-## 备查二｜16 道实拍题的标准答案和错题说明
+## 备查二｜16 道题的正确答案和计分方法
 
-### 从原录像到一道检索题
+### 题目如何从录像中构造？
 
-从先前抽取的 18 段 OmniST 拆装录像中，沿用这次评分的 16 段。每段只指定一台设备或一个容器，只核对选定的一组部件。换胎、玩具车和厨房录像单独讲解，换耳机计入第 03 题。
+从 OmniST 先前选出的录像中，抽出 16 段。每段只指定一个设备，再核对事先选定的部件。例如[第 12 题手表](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case12)拆下两截深色表带，换上浅色表带，暂停在第 229 帧时原表带还留在桌上。正确答案是两截原表带对应的两段拆卸视频。
 
-以[第 12 题手表](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case12)为例。程序拿到四个动作的起止帧、取出或装入的方向，以及对应的物品小图。前两段拆下表带，是可返回的候选。后两段装上表带，用来核对原件是否回来。到第 229 帧结算一次。原表带编号为 3、4，装入的是 2、1，所以前两段都该返回。作者编号用来评分，程序匹配时看不到。
+程序收到各个取出和装入动作的时间及小图，并选择尚未归还的取出片段。作者的物体编号只用来制作正确答案和评分，程序看不到。
 
-### 逐题查看取出、装回和答案
+### 每题的实拍图应该怎么读？
 
-点题名看带框实拍图，点物品名回放对应动作。编号只在同一段录像内有效。最后一列只列需要找出的片段。空清单表示本题核对的原件都已归位。
+| 图上标记 | 代表什么 |
+| --- | --- |
+| 橙色框 | 从指定设备拆下或拿出的物品 |
+| 蓝色框 | 后来装入设备的物品 |
+| 动作帧 | 动作实际发生的起止范围 |
+| 图帧 | 为了看清物品，额外选出的一张录像画面 |
+| 物体编号 | 同一段录像中作者标注的物品身份。编号相同才是同一件，只用于核对答案 |
+
+图帧可能拍在动作进行中，动作帧才代表整段动作时间。点击题名看标框图，点击物品名称播放取出或装入动作。
+
+### 16 道题的正确答案
 
 | 题号与实拍图 | 先取出（点开录像） | 再装入（点开录像） | 应该返回的取出片段 |
 | --- | --- | --- | --- |
 | [01 筋膜枪](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case01) | [原球头 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case01~17) | [另一球头 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case01~59) | 原球头（17–20 帧） |
-| [02 耳机盒甲](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case02) | [耳机甲 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~48)、[耳机乙 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~93) | [耳机甲 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~156)、[耳机乙 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~183) | 空清单 |
+| [02 耳机盒甲](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case02) | [耳机甲 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~48)、[耳机乙 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~93) | [耳机甲 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~156)、[耳机乙 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case02~183) | 无待找原件（指定部件都已回到设备；不返回取出片段） |
 | [03 换耳机](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case03) | [原耳机 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~50) | [另一耳机 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-earbuds~110) | 原耳机（50–74 帧） |
 | [04 电动卷笔刀](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case04) | [圆环 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case04~12)、[碎屑盒 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case04~69) | [碎屑盒 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case04~153) | 圆环（12–28 帧） |
-| [05 摇摇杯](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case05) | [吸管 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~11)、[杯盖 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~47) | [杯盖 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~136)、[吸管 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~196) | 空清单 |
+| [05 摇摇杯](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case05) | [吸管 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~11)、[杯盖 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~47) | [杯盖 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~136)、[吸管 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case05~196) | 无待找原件（指定部件都已回到设备；不返回取出片段） |
 | [06 蓝色记号笔](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case06) | [蓝笔帽 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case06~45) | [黑笔帽 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case06~261) | 蓝笔帽（45–57 帧） |
 | [07 电动牙刷](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case07) | [原刷头 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case07~43) | [另一刷头 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case07~120) | 原刷头（43–48 帧） |
-| [08 耳机盒乙](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case08) | [耳机甲 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~38)、[耳机乙 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~72) | [耳机乙 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~136)、[耳机甲 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~171) | 空清单 |
+| [08 耳机盒乙](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case08) | [耳机甲 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~38)、[耳机乙 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~72) | [耳机乙 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~136)、[耳机甲 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case08~171) | 无待找原件（指定部件都已回到设备；不返回取出片段） |
 | [09 积木人偶](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case09) | [蓝色外套 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case09~96)、[黄色头部 7号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case09~121) | [另一头部 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case09~188)、[黄色外套 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case09~226) | 蓝色外套（96–104 帧）、黄色头部（121–135 帧） |
-| [10 蛋白粉罐](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case10) | [罐盖 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~8)、[量勺 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~63) | [量勺 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~188)、[罐盖 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~216) | 空清单 |
+| [10 蛋白粉罐](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case10) | [罐盖 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~8)、[量勺 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~63) | [量勺 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~188)、[罐盖 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case10~216) | 无待找原件（指定部件都已回到设备；不返回取出片段） |
 | [11 手机](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case11) | [原手机壳 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case11~100) | [另一手机壳 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case11~405) | 原手机壳（100–124 帧） |
 | [12 手表](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case12) | [深色带甲 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~17)、[深色带乙 4号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~90) | [浅色带甲 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~155)、[浅色带乙 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case12~208) | 深色带甲（17–37 帧）、深色带乙（90–96 帧） |
 | [13 眼镜盒](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case13) | [原太阳镜 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case13~60) | [另一太阳镜 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case13~306) | 原太阳镜（60–68 帧） |
-| [14 耳机盒丙](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case14) | [左耳机 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~72)、[右耳机 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~133) | [右耳机 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~188)、[左耳机 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~241) | 空清单 |
+| [14 耳机盒丙](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case14) | [左耳机 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~72)、[右耳机 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~133) | [右耳机 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~188)、[左耳机 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case14~241) | 无待找原件（指定部件都已回到设备；不返回取出片段） |
 | [15 黑笔](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case15) | [原笔芯 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case15~138) | [另一笔芯 3号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case15~171) | 原笔芯（138–143 帧） |
-| [16 遥控器](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case16) | [电池盖 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~20)、[电池 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~63) | [电池 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~136)、[电池盖 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~178) | 空清单 |
+| [16 遥控器](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#case16) | [电池盖 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~20)、[电池 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~63) | [电池 1号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~136)、[电池盖 2号](https://pandaxiong-jingzhao.github.io/video-object-provenance-demo/originals/#v-case16~178) | 无待找原件（指定部件都已回到设备；不返回取出片段） |
 
-### 每道题只记在下面一栏
+“没有待找原件”表示这道题里核对的部件全部回到指定设备，所以不返回拆卸视频。该返回的取出录像一个不少、不该返回的一个没有，才算答对。
 
-| 成绩表里的列名 | 对照标准答案 | 真实例子 |
+### 四种计分结果分别是什么意思
+
+| 结果名称 | 具体意思 | 实例 |
 | --- | --- | --- |
-| 清单全对 | 不多一件，也不少一件 | 第 12 题，外观加复查找到了两截原表带 |
-| 没放全却报齐 | 有原件没回，却报全回 | 第 03 题，只看外观把另一只耳机当成原耳机 |
-| 已放全却报缺 | 原件全回了，却还报有东西没回 | 第 02 题，两只都已放回，外观加复查仍列两只 |
-| 发现缺件但选错 | 确实有原件没回，但多选、少选或选错了 | 第 04 题多选碎屑盒，第 09 题少选头部 |
+| 完全正确 | 该找的拆卸录像都找到了，多余的录像一段也没有。 | 手表题必须返回两截深色原表带的拆卸录像。 |
+| 漏掉所有还没回来的原件 | 录像里有原件没回来，程序却回答“没有东西要找”，一个拆卸片段也没给。 | 换耳机题里，桌上的原耳机 A 仍在，程序却把手里的 B 当成 A 已经回来。 |
+| 东西已经回来，程序还叫人去找 | 指定原件都回到设备了，程序仍返回拆卸录像，造成白找。 | 耳机盒甲的两只原耳机都回盒了，程序却仍报有耳机缺失。 |
+| 找对一部分，但还有多报或漏报 | 有些拆卸录像选对了，但还漏掉一件或多报一件。 | 卷笔刀题正确答案只有圆环，程序还把已经装回的碎屑盒也报出来。 |
 
-### 同一批题，改变判断办法后的成绩
+每题只会计入其中一种结果。以两件原表带为例，如果程序只返回一段拆卸视频，就叫“找对一部分但仍有漏报”：一段找对了，另一段还没找出来。
 
-| 判断办法（每行 16 题） | 清单全对 | 没放全却报齐 | 已放全却报缺 | 发现缺件但选错 |
-| --- | --- | --- | --- | --- |
-| 按顺序划掉 | 6 | 9 | 0 | 1 |
-| 只比外观 | 8 | 1 | 5 | 2 |
-| 外观＋复查原位 | 9 | 0 | 5 | 2 |
-| 只按次数猜 | 13 | 2 | 0 | 1 |
-| 所有原件都没回 | 9 | 0 | 6 | 1 |
-| 所有原件都已回 | 6 | 10 | 0 | 0 |
-| 只比位置 | 7 | 4 | 3 | 2 |
-| 只比颜色 | 10 | 1 | 3 | 2 |
-| 颜色＋复查原位 | 11 | 0 | 3 | 2 |
-| 位置＋复查原位 | 7 | 4 | 3 | 2 |
+### 三种参照办法分别在检查什么？
 
-每行是同一批 16 题，四种结果相加等于 16。第一列成绩越高越好，后三列分别记录三种错误。比如“所有原件都没回”也能对 9 题，却把 6 道已归位题全部报错。只看总分就会忽略这种差别。
+“对照办法”就是给同一道题用的简单参照做法，像先用几把简单尺子量一遍，方便看新线索有没有帮助。这里依次检查动作先后、物品外观和原处现场：
 
-| 办法 | 程序实际做的事 |
-| --- | --- |
-| 按顺序划掉 | 每放入一件，就划掉最早取出的那一件，不管它是谁。 |
-| 只比外观 | CLIP 把局部图片转成数字，选最像且达到门槛的原物，判它已回。 |
-| 外观＋复查原位 | 先比外观。若原位置仍有相似图块，同时手里另有一件，就撤销这次归还匹配。 |
-| 只按次数猜 | 只数取出和装入的次数。在其他 15 题中找次数相同的题，照最常见的答案选第几段。没有同类题就全选。 |
-| 所有原件都没回 | 始终返回每件取出物，检验“从不报齐”是否有用。 |
-| 所有原件都已回 | 始终返回空清单。 |
-| 只比位置 | 比较取出与放入时物体框中心的距离，近的优先匹配。 |
-| 只比颜色 | 比较物品小图中各种颜色所占的比例，颜色越像，越倾向于配成一对。 |
-| 颜色＋复查原位 | 先比颜色，再用相同的原位核验排除错配。 |
-| 位置＋复查原位 | 先比位置，再用相同的原位核验排除错配。 |
+| 对照办法 | 每题具体怎么做 | 想检查什么 |
+| --- | --- | --- |
+| 只看取出和放入的先后 | 按时间排好取出的原件。每出现一次装入，就把最早取出的那件当成已经回来并删掉，不看装入的是否真是同一件。比如 A 先取出、B 后取出，后来放入 B，这个办法仍先删掉 A。 | 只用“先拿的先回来”能不能认对原件？ |
+| 只比物品外观 | 用预训练的 CLIP 图片模型比较取出物和装入物的小图。对每次装入，挑目前未配对的取出物里最像的一件；相似度达到门槛才认作同一件。 | 看起来相像，能不能说明就是同一件？ |
+| 比外观后再看原位置 | 先用外观配对，再查看放入后原物取出位置附近的画面。如果还能看到原物，就取消这次配对。 | 再看一眼原处，能不能发现放回的是同款替代品？ |
 
-**只按次数猜中 13 题的原因**　7 道一出一入全是换件，猜原件未回，答对 7 题。8 道两出两入中，6 道全回，猜都回来了，答对 6 题，错过换表带和换积木。剩下的卷笔刀题有两次取出、一次装回，猜两件都没回也错。这是看过样本后补做的检查，用来发现出题偏差。
+这三种办法是我们为先导实验自己定义和实现的简单对照，不是 OmniST 官方提供的方法名单，也不是领域最强模型。选择依据是它们分别代表了三类容易取得的线索，并且可以逐项比较。真正的强对照还要加入完整视频跟踪和近期视频模型。
 
-**耳机复查的做法**　CLIP 把图片转成便于比较的数字。两只耳机小图的相似度是 0.938，表示长得像。程序随后拿第 85 帧的耳机小图，在第 110 帧桌面原位置周围 12 像素内寻找，排除手中区域。灰度匹配得分 0.881，高于设定的 0.80，就撤销归还。门槛调到 0.90，这题就纠不回来。两种分数都不能当作身份概率。
+**具体怎么执行？** 第一种只按时间删最早取出的原件，装入的小图和它的身份都不检查。第二种按每次装入的时间，在尚未配对的取出小图中选 CLIP 相似度最高的一张；分数没到门槛，就不算归还。门槛用其他录像上的标注试出来，目标录像本身不参加门槛选择。第三种在第二种的基础上，用灰度小图检查原位置周围 12 像素范围；找到相似度超过 0.80 的原物图块，就撤销对应的归还判断。本地位置检查是在看到耳机错例后才加进去的，容易受遮挡、镜头移动和背景相似影响，所以这些结果只能作探索。
+
+### 三种主要办法在 16 道题里的结果
+
+| 对照办法 | 16 题答案完全正确 | 10 道未齐题中错答“没有待找原件” | 6 道已齐题中仍报缺件 | 16 题中只找对一部分 |
+| --- | ---: | ---: | ---: | ---: |
+| 按取出先后配对 | 6 | 9 | 0 | 1 |
+| 只比物品外观 | 8 | 1 | 5 | 2 |
+| 外观配对后回看原位置 | 9 | 0 | 5 | 2 |
+
+每一行四项相加为 16。例如，外观配对后回看原位置，9 题答案完全正确；10 道确实未齐的题中没有一题被误报成“都回来了”；6 道已经收齐的题中有 5 题仍被误报缺件；另有 2 题只找对一部分。回看原位置只把本批换耳机例子从错改对。因此这结果不能证明复查规则在新录像中稳定有效。
+
+### 额外的简单参照，以及它们的用途
+
+| 辅助参照 | 怎么做 | 想检查什么 | 16 题中返回结果完全正确 |
+| --- | --- | --- | ---: |
+| 不管发生什么，都说拆下的全没回来 | 把每个取出片段都列进待找名单，完全不检查有没有装回。 | “只怕漏报、从不怕多报”会让人白找多少次？ | 9/16 |
+| 不管发生什么，都说东西已经回来 | 每题都返回“没有待找原件”，一个取出片段都不给。 | “什么都不找”会漏掉多少题？ | 6/16 |
+| 只按画面位置配对 | 比较取出和装入时标记框的中心点，配对离得最近的一对。 | 如果只知道画面上两件东西离得近，能不能认出原件？ | 7/16 |
+| 只按颜色配对 | 比较取出和装入小图里不同颜色所占的比例，配对颜色分布最接近的一对。 | 颜色线索单独使用够不够？ | 10/16 |
+
+这些辅助项用于查看简单规则和图像特征，不应和前三种主对照混成一组。前三种分别检查动作先后、物品外观、现场复查会带来什么变化。
+
+### 按取放次数猜中 13 题，为什么不算成绩？
+
+另做过一个只检查出题规律的尝试：先看同一批其他录像的正确答案，再挑出取出件数和装入件数相同的题，照着最常见的正确答案猜本题。本批刚好有 7 道“一件拿出、一件装入”的题都发生了替换；8 道“两件拿出、两件装入”的题里有 6 道两件都已回来。这样猜可以答对 13/16。
+
+这相当于考试时先偷看了同一份试卷里其他题的答案，再来答当前题，所以叫**答案泄漏**。13/16 不是模型成绩，不能和前三种办法公平比较。它只是提醒我们：如果不同题目的拿出和放入数量有固定规律，系统可能靠数数猜答案。正式测试必须把不同录像分到开发组和测试组，并且答测试题时不能看到测试组的答案。
+
+### 成绩为什么只能当先导观察？
+
+CLIP 的图片相似度门槛参考了本批其他录像的标注，原位置检查又是在看过耳机错例后才加入。我们没有留出一组从未用于设定门槛或规则的新录像。因此当前结果只说明在这 16 道演示题上出现了哪些情况，不能证明系统已经可靠。
+
+正式验证时要先固定规则，再按完整原始录像划分开发集和测试集。测试集的答案不能用于调门槛或改方法，最后才一次性计分。
+
+### CLIP 和相似分数的解释
+
+CLIP 是已经用大量图片训练好的图像模型。它可以把小图片变成数字表示，再比较两张图有多像。本实验只用了图像比较功能，没有使用文字功能，也没有重新训练 CLIP。相似度分数只表示“两张图看上去有多像”，**不表示**“它们是同一件物品的概率”。
 
 ## 备查三｜从录像找最后去向，以及本轮验证的范围
 
@@ -200,18 +241,18 @@
 
 ### 已经完成的检查和能解释的结论
 
-| 检查 | 实际结果 | 能说明什么 |
+| 检查 | 实际结果 | 这个结果实际说明什么 |
 | --- | --- | --- |
 | 上次的玩具车 | A、B 是桌上的 W1、W2，C、D 是车上的 W3、W4。两个机位拍的是同一次操作 | 外观会把 Q 指向 A。排除桌上两只还需要假设它们没被交换，车上两只仍分不清 |
 | 16 道实拍题 | 已给取放动作和物体区域，外观加复查整单答对 9 题 | 测到的是原件匹配和片段选择。从文字和完整录像自动发现动作、找最后去向还没一起测 |
 | 暂时拿掉一条身份依据 | 另在 20 个设备或容器上模拟 30 次，23 次需要保留待核实项，7 次靠其他线索仍能判断 | 这是用作者编号做的逻辑模拟。23 次表示证据不足，不能算成纠错成功 |
-| 另取 50 道厨房题 | 已知类别、时间和地点后，只凭地点衔接最近的移动，清单对了 50 题，连最后移动片段也对的有 46 题 | 这批题没有空清单，地点提示太强。需要增加原件和替换件经过相同地点的题 |
+| 另取 50 道厨房题 | 已知类别、时间和地点后，只凭地点衔接最近的移动，50 题的待找原件名单都对，连最后移动片段也给对的有 46 题 | 这批题没有“没有待找原件”的情况，地点提示又很强，不能说明系统认出了原物。需要增加原件和替换件经过相同地点的题 |
 
-**研究区别**　已有工作能追踪零件、按使用经历找物品、跨录像关联身份。这里从一台设备出发，由系统确定要找哪些原件和几段证据，再按后续归还情况更新答案。截至 2026 年 12 月 14 日的文献核对尚未确认完全相同的组合评测，检索覆盖有限。下一步与全程跟踪后查询记录的方法作同条件比较。
+**研究区别**　已有工作能追踪零件、按使用经历找物品、跨录像关联身份。这里从一台设备出发，由系统指出未归还的原件，并返回能证明这一判断的录像。新动作发生后，系统还要更新结果。截至 2026 年 12 月 14 日的文献核对中尚未确认有完全相同的组合评测，但这不等于已经证明无人做过。下一步与全程跟踪后查询记录的方法作同条件比较。
 
-## 备查四｜论文、数据集与方法对照
+## 备查四｜这些论文、数据集和方法分别做什么
 
-数据集提供录像和标注。评测基准还规定怎么出题、什么算答对。方法是用来解题的程序或模型。点击英文论文名可打开原文页面。
+数据集提供录像及其原有标注。评测基准还规定题目、标准答案和计分办法。方法是解题的程序或模型。同一研究可以发布数据集和基准，也可以提出一种方法。点击论文名可打开原文页面。
 
 | 名称和类型 | 对应论文（点击原文） | 这项工作和本次汇报的关系 |
 | --- | --- | --- |
@@ -227,6 +268,6 @@
 | RetractBench · 评测基准 | [RetractBench: Measuring, Explaining, and Repairing Answer Retraction Failures in Streaming Video MLLMs](https://arxiv.org/abs/2612.12398) | 研究后续画面改变原判断时能否撤回答案。 |
 | EgoIDK · 评测基准 | [EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos](https://arxiv.org/abs/2612.11598) | 研究视觉依据不足时能否回答不知道。 |
 
-**数据与素材来源**　[Assembly101](https://assembly-101.github.io/) · [OmniST 拆装录像与标注](https://huggingface.co/datasets/ch3ryllam/OmniST) · [HD-EPIC 移动记录](https://github.com/hd-epic/hd-epic-annotations/tree/9a47a428a90d83a2fd5d87356afe97bef5649989/scene-and-object-movements) · [DISBench](https://github.com/RUC-NLPIR/DeepImageSearch/tree/main/DISBench)
+**数据与素材来源**　[Assembly101（小车）](https://assembly-101.github.io/) · [OmniST（16 道拆装题和换胎录像）](https://huggingface.co/datasets/ch3ryllam/OmniST) · [HD-EPIC（厨房物品移动录像）](https://github.com/hd-epic/hd-epic-annotations/tree/9a47a428a90d83a2fd5d87356afe97bef5649989/scene-and-object-movements) · [DeepImageSearch 的 DISBench（检索任务参考）](https://github.com/RUC-NLPIR/DeepImageSearch/tree/main/DISBench)
 
-小车来自 Assembly101 双机位样片。换胎序列为 0KDMdYww4VE，耳机替换序列为 swap_earbuds。OmniST 演示视频静音并按帧号定位，从 0 开始计数。取放框和中文清单是讲解标记。[HD-EPIC 团队](https://hd-epic.github.io/site/) 的厨房录像按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 用于非商业研究展示，已节选、缩小、降帧并静音。
+小车来自 Assembly101 双机位录像。换胎序列为 0KDMdYww4VE，耳机题来自 swap_earbuds。OmniST 视频已静音，播放器按帧号定位，从 0 开始计数。图片里的橙蓝框和中文提示是汇报中添加的讲解标记，不是数据集作者标注。[HD-EPIC 团队](https://hd-epic.github.io/site/) 的厨房录像按 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/) 用于非商业研究展示，已节选、缩小、降帧并静音。
